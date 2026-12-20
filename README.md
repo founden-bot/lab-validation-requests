@@ -1,0 +1,59 @@
+# Lab validation requests: published findings that need a wet lab, and US labs that take outside projects
+
+Computational biology keeps producing predictions (a structure from AlphaFold3, a binding affinity from a deep-learning model, a mechanism from molecular dynamics) whose own authors write that they still need to be tested in a lab. This repository lists those requests, with the authors' own words and the published record, beside US core facilities whose official pages invite projects from outside institutions.
+
+It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Both are rechecked every six hours, and a row whose source changes is withdrawn until it is reviewed again.
+
+**Last export: 2026-12-20** · 5 findings · 14 labs
+
+## Published findings that need lab validation
+
+Each request comes from a paper where the authors say the result is untested in the lab. To offer to run the experiment, open the request on Labweave: it prepares an email to the corresponding author from your own mail app, after rechecking the address against the paper.
+
+| Request | Paper | Offer to test it |
+|---|---|---|
+| Test a model's prediction about what sets a neuron's spike-rate adaptation | [Meng et al., iScience, 2026](https://doi.org/10.1016/j.isci.2026.117712) | [Open request](https://labweave.founden.co/projects/sra-patch-nyu) |
+| Confirm a deep-learning prediction about estrogen and androgen receptor cross-reactivity | [Yamazaki & Reddy, iScience, 2026](https://doi.org/10.1016/j.isci.2026.117289) | [Open request](https://labweave.founden.co/projects/nr-buffer-upenn) |
+| Validate a simulated 'force gate' in the cell's nuclear-cytoskeletal link | [Domkam et al., Nucleus, 2026](https://doi.org/10.1080/19491034.2026.2756751) | [Open request](https://labweave.founden.co/projects/linc-gate-berkeley) |
+| Confirm an AlphaFold3 model of how apoptosis is switched on in the fly | [Rai & Bergmann, Cell Communication and Signaling, 2026](https://doi.org/10.1186/s12964-026-02869-1) | [Open request](https://labweave.founden.co/projects/iap-af3-umasschan) |
+| Test simulated binding sites on the enzyme that clears blood fats | [Lietzke et al., Cell Reports Physical Science, 2026](https://doi.org/10.1016/j.xcrp.2026.103562) | [Open request](https://labweave.founden.co/projects/lpl-lid-cuboulder) |
+
+The authors' own words and the lab work each needs are in [`data/findings.json`](data/findings.json) (fields `authors_words` and `lab_work_needed`).
+
+## US labs that run experiments for outside projects
+
+Core facilities that state on their own page that they take work from other institutions or companies.
+
+| Lab | Institution | State | Experiment types | Details |
+|---|---|---|---|---|
+| [Molecular Screening Shared Resource (MSSR)](https://www.mssr.ucla.edu/) | University of California, Los Angeles | CA | Compound & genetic screens, CRISPR cell models, Organoids & 3D models | [View on Labweave](https://labweave.founden.co/labs/ucla-mssr) |
+| [High-Throughput Screening (HTS) Core, Vanderbilt Institute of Chemical Biology](https://medschool.vanderbilt.edu/hts/) | Vanderbilt University | TN | Compound & genetic screens | [View on Labweave](https://labweave.founden.co/labs/vanderbilt-hts) |
+| [Yale hESC/iPSC Core (CRISPR/Cas9 genome editing)](https://research.yale.edu/cores/genome-editing-using-crisprcas9-technique) | Yale University | CT | CRISPR cell models | [View on Labweave](https://labweave.founden.co/labs/yale-stem-crispr) |
+| [High Throughput Screening Center (HTSC), WashU Medicine](https://htsc.wustl.edu/) | Washington University in St. Louis | MO | Compound & genetic screens | [View on Labweave](https://labweave.founden.co/labs/washu-htsc) |
+| [PATh PDX/CDX & Surgical Facility (College of Veterinary Medicine)](https://www.vet.cornell.edu/departments-centers-and-institutes/biomedical-and-translational-sciences/core-facilities/path-pdxcdx-surgical-facility) | Cornell University | NY | Animal efficacy models | [View on Labweave](https://labweave.founden.co/labs/cornell-path-pdx) |
+| [Precision Cancer Modeling (PCM) Center, Yale Cancer Center Shared Resource](https://research.yale.edu/cores/pcm) | Yale University | CT | Animal efficacy models | [View on Labweave](https://labweave.founden.co/labs/yale-pcm) |
+| [Single Cell Analysis Core (Sulzberger Columbia Genome Center)](https://systemsbiology.columbia.edu/genome-center/single-cell-analysis-core) | Columbia University | NY | Single-cell & sequencing | [View on Labweave](https://labweave.founden.co/labs/columbia-single-cell) |
+| [Quantitative Proteomics Core](https://wi.mit.edu/core-facilities/proteomics) | Whitehead Institute (MIT) | MA | Proteomics & mass spec | [View on Labweave](https://labweave.founden.co/labs/whitehead-proteomics) |
+| [Genomics and Bioinformatics Core Facility](https://www.slu.edu/medicine/medical-education/graduate-programs/biomedical-sciences/biochemistry-molecular-biology/facilities/genomics-bioinformatics-core-facility.php) | Saint Louis University | MO | Single-cell & sequencing | [View on Labweave](https://labweave.founden.co/labs/slu-genomics) |
+| [Mass Spectrometry and Proteomics Core Facility](https://wertheim.scripps.ufl.edu/cores-and-technologies/mass-spectrometry-and-proteomics/) | University of Florida (Herbert Wertheim UF Scripps Institute) | FL | Proteomics & mass spec | [View on Labweave](https://labweave.founden.co/labs/ufl-wertheim-ms) |
+| [Tissue Sciences Facility](https://www.unmc.edu/pathology/research/resources/tissue_sciences_biospecimen_resources_facility/tissue_sciences_facility.html) | University of Nebraska Medical Center | NE | Histology & IHC, Spatial & multiplex imaging | [View on Labweave](https://labweave.founden.co/labs/unmc-tissue) |
+| [Cell Sciences Imaging Facility (CSIF), Multiplexed Spatial Proteomics (PhenoCycler/CODEX)](https://microscopy.stanford.edu/resources-and-reservation/multiplexed-spatial-proteomics-services-phenocycler-aka-codex) | Stanford University | CA | Spatial & multiplex imaging | [View on Labweave](https://labweave.founden.co/labs/stanford-csif-spatial) |
+| [Research Histology Core (RHC)](https://rhc.uic.edu/) | University of Illinois Chicago | IL | Histology & IHC, Spatial & multiplex imaging | [View on Labweave](https://labweave.founden.co/labs/uic-histology) |
+| [Molecular Histopathology Core Laboratory (HSS Research Institute Histopathology Service)](https://www.hss.edu/histopathology-core.asp) | Hospital for Special Surgery | NY | Histology & IHC | [View on Labweave](https://labweave.founden.co/labs/hss-histopath) |
+
+## Data files
+
+| File | Rows |
+|---|---|
+| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 5 published findings awaiting lab validation |
+| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 14 US labs that take outside projects |
+
+## Add a finding or a lab
+
+- **You published a computational finding that needs a lab?** Post it as a project on [Labweave](https://labweave.founden.co/projects), or open an issue here with the DOI.
+- **Your lab or company runs experiments for outside clients?** See [how labs receive validation projects](https://labweave.founden.co/labs/for-providers).
+- **Something here is out of date?** Open an issue. Rows are withdrawn automatically when their source changes.
+
+## License
+
+The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quoted sentences are short excerpts from open-access papers, each attributed to its authors and linked to its DOI; the papers keep their own licenses.

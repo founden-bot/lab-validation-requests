@@ -1,0 +1,72 @@
+[
+  {
+    "id": "sra-patch-nyu",
+    "request": "Test a model's prediction about what sets a neuron's spike-rate adaptation",
+    "finding": "Using a Patch-seq dataset of the visual cortex, the team found that genes upstream of the SK current, not the SK genes themselves, track spike-rate adaptation. Their Hodgkin-Huxley model makes a specific, blockable prediction about Nav, SK and Kv3 channels.",
+    "authors_words": "This prediction can be tested experimentally by sequentially blocking Nav channels with tetrodotoxin (TTX) and SK channels with apamin.",
+    "lab_work_needed": "An electrophysiology group that can run sequential channel-block recordings (TTX, apamin, TEA). The prediction is correlational until a lab tests it.",
+    "team": "Wang Lab, NYU Center for Neural Science",
+    "citation": "Meng et al., iScience, 2026",
+    "journal": "iScience",
+    "published": "2026-10-08",
+    "doi": "https://doi.org/10.1016/j.isci.2026.117712",
+    "labweave_page": "https://labweave.founden.co/projects/sra-patch-nyu",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "nr-buffer-upenn",
+    "request": "Confirm a deep-learning prediction about estrogen and androgen receptor cross-reactivity",
+    "finding": "A Boltz-2 survey of endogenous hormones across human nuclear receptors predicted that estradiol is broadly compatible with several receptors while other steroids are not. The team proposes this as an evolutionary buffer and says the pattern needs assays to confirm.",
+    "authors_words": "Predicted affinity alone does not determine transcriptional output, emphasizing the need for experimental validation in defined cofactor and mutation contexts.",
+    "lab_work_needed": "A molecular-pharmacology group that can run ligand-binding and receptor-transcription assays in defined cofactor and mutation contexts.",
+    "team": "Reddy Lab, Univ. of Pennsylvania",
+    "citation": "Yamazaki & Reddy, iScience, 2026",
+    "journal": "iScience",
+    "published": "2026-08-19",
+    "doi": "https://doi.org/10.1016/j.isci.2026.117289",
+    "labweave_page": "https://labweave.founden.co/projects/nr-buffer-upenn",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "linc-gate-berkeley",
+    "request": "Validate a simulated 'force gate' in the cell's nuclear-cytoskeletal link",
+    "finding": "Molecular-dynamics simulations of the LINC complex point to a disulfide bond and a beta-strand network that act as distinct mechanical elements carrying force across the SUN-KASH interface. The framework predicts how targeted mutations should change force magnitude versus engagement duration.",
+    "authors_words": "The force-gate framework yields concrete, testable predictions:",
+    "lab_work_needed": "A biophysics or structural group that can test mechanical transmission across the SUN-KASH interface (single-molecule force, mutagenesis, or related methods).",
+    "team": "Mofrad Lab, UC Berkeley",
+    "citation": "Domkam et al., Nucleus, 2026",
+    "journal": "Nucleus",
+    "published": "2026-11-08",
+    "doi": "https://doi.org/10.1080/19491034.2026.2756751",
+    "labweave_page": "https://labweave.founden.co/projects/linc-gate-berkeley",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "iap-af3-umasschan",
+    "request": "Confirm an AlphaFold3 model of how apoptosis is switched on in the fly",
+    "finding": "Using AlphaFold3, the team modeled full-length IAP antagonists (Reaper, Hid, Grim and others) with DIAP1 and predict that Reaper uniquely engages both BIR1 and BIR2 domains, cooperatively modulating DIAP1's E3 ligase activity.",
+    "authors_words": "Collectively, these structural models generate several testable predictions.",
+    "lab_work_needed": "A structural-biology group that can resolve these interactions by cryo-EM, NMR or X-ray crystallography.",
+    "team": "Bergmann Lab, UMass Chan Medical School",
+    "citation": "Rai & Bergmann, Cell Communication and Signaling, 2026",
+    "journal": "Cell Communication and Signaling",
+    "published": "2026-04-10",
+    "doi": "https://doi.org/10.1186/s12964-026-02869-1",
+    "labweave_page": "https://labweave.founden.co/projects/iap-af3-umasschan",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "lpl-lid-cuboulder",
+    "request": "Test simulated binding sites on the enzyme that clears blood fats",
+    "finding": "Microscale molecular-dynamics simulations of lipoprotein lipase (LPL) with an ApoC-II mimetic peptide point to a flexible lid that gates lipid access and a roughly 180-degree flip of the C-terminal domain. Biochemical and cellular assays support the picture but specific sites remain untested.",
+    "authors_words": "We also identify potential binding sites between LPL and ApoC-II-P without experimental validation.",
+    "lab_work_needed": "A group that can run site-directed mutagenesis or HDX-MS with LPL activity assays to test the predicted sites and conformation.",
+    "team": "Sprenger Lab, CU Boulder",
+    "citation": "Lietzke et al., Cell Reports Physical Science, 2026",
+    "journal": "Cell Reports Physical Science",
+    "published": "2026-09-19",
+    "doi": "https://doi.org/10.1016/j.xcrp.2026.103562",
+    "labweave_page": "https://labweave.founden.co/projects/lpl-lid-cuboulder",
+    "last_verified": "2026-12-20"
+  }
+]
