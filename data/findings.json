@@ -414,5 +414,37 @@
     "authors_page": "https://labweave.founden.co/projects/antibody-cdr-ucr/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "indomethacin-encap-nmsu",
+    "request": "Test simulated encapsulation matrices for an anti-inflammatory drug",
+    "finding": "Molecular dynamics, solubility-parameter and Flory-Huggins calculations compare cottonseed flour protein with maltodextrin as matrices for microencapsulating indomethacin, and find the protein interacts less unfavorably with the drug.",
+    "authors_words": "Accordingly, the present workflow should be regarded as an exploratory computational pre-screening approach, and the relative interaction trends identified here require subsequent experimental validation using actual microencapsulated formulations.",
+    "lab_work_needed": "A food-science or pharmaceutics lab that can prepare the microencapsulated formulations, for example by spray drying, and measure encapsulation efficiency and drug release.",
+    "team": "Delgado Lab, New Mexico State University",
+    "citation": "Vargas Rubio et al., Molecules, 2026",
+    "journal": "Molecules",
+    "published": "2026-10-14",
+    "doi": "https://doi.org/10.3390/molecules31203674",
+    "labweave_page": "https://labweave.founden.co/projects/indomethacin-encap-nmsu",
+    "authors_page": "https://labweave.founden.co/projects/indomethacin-encap-nmsu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "tio2-protein-ltu",
+    "request": "Test how surface roughness shapes protein adsorption on titanium oxide",
+    "finding": "A physics-informed materials-informatics framework, built on 354 published measurements and a computed design space across 11 proteins, models protein adsorption on titanium and titanium oxide surfaces.",
+    "authors_words": "Accordingly, the findings support prioritizing roughness for further experimental and computational investigation rather than concluding that roughness has a universal or necessarily monotonic effect on protein adsorption.",
+    "lab_work_needed": "A biomaterials or surface-science lab that can make titanium oxide surfaces of controlled roughness and measure protein adsorption, for example by QCM-D, ellipsometry or fluorescence.",
+    "team": "Bukaita Lab, Lawrence Technological University",
+    "citation": "Bukaita & Misra, Bioengineering, 2026",
+    "journal": "Bioengineering",
+    "published": "2026-10-23",
+    "doi": "https://doi.org/10.3390/bioengineering13111253",
+    "labweave_page": "https://labweave.founden.co/projects/tio2-protein-ltu",
+    "authors_page": "https://labweave.founden.co/projects/tio2-protein-ltu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]

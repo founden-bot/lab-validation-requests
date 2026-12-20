@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-20** · 26 findings · 13 labs
+**Last export: 2026-12-20** · 28 findings · 39 labs
 
 ## Published findings that need lab validation
 
@@ -38,6 +38,8 @@ Each request comes from a paper where the authors say the result is untested in 
 | Test predicted antiviral natural-product compounds | [Tjegbe et al., BMC Pharmacology and Toxicology, 2026](https://doi.org/10.1186/s40360-026-01264-3) | [Open request](https://labweave.founden.co/projects/natprod-antiviral-delval) |
 | Confirm machine-learned microbiome metabolites that inhibit HDAC | [Chung et al., ACS Omega, 2026](https://doi.org/10.1021/acsomega.5c12875) | [Open request](https://labweave.founden.co/projects/hdac-metabolite-duke) |
 | Test protein-language-model-designed antibody candidates | [Ashraf et al., PLOS Computational Biology, 2026](https://doi.org/10.1371/journal.pcbi.1014924) | [Open request](https://labweave.founden.co/projects/antibody-cdr-ucr) |
+| Test simulated encapsulation matrices for an anti-inflammatory drug | [Vargas Rubio et al., Molecules, 2026](https://doi.org/10.3390/molecules31203674) | [Open request](https://labweave.founden.co/projects/indomethacin-encap-nmsu) |
+| Test how surface roughness shapes protein adsorption on titanium oxide | [Bukaita & Misra, Bioengineering, 2026](https://doi.org/10.3390/bioengineering13111253) | [Open request](https://labweave.founden.co/projects/tio2-protein-ltu) |
 
 The authors' own words and the lab work each needs are in [`data/findings.json`](data/findings.json) (fields `authors_words` and `lab_work_needed`).
 
@@ -60,13 +62,39 @@ Core facilities that state on their own page that they take work from other inst
 | [Cell Sciences Imaging Facility (CSIF), Multiplexed Spatial Proteomics (PhenoCycler/CODEX)](https://microscopy.stanford.edu/resources-and-reservation/multiplexed-spatial-proteomics-services-phenocycler-aka-codex) | Stanford University | CA | Spatial & multiplex imaging | [View on Labweave](https://labweave.founden.co/labs/stanford-csif-spatial) |
 | [Research Histology Core (RHC)](https://rhc.uic.edu/) | University of Illinois Chicago | IL | Histology & IHC, Spatial & multiplex imaging | [View on Labweave](https://labweave.founden.co/labs/uic-histology) |
 | [Molecular Histopathology Core Laboratory (HSS Research Institute Histopathology Service)](https://www.hss.edu/histopathology-core.asp) | Hospital for Special Surgery | NY | Histology & IHC | [View on Labweave](https://labweave.founden.co/labs/hss-histopath) |
+| [High Throughput Screening Laboratory](https://hts.ku.edu/about) | University of Kansas | KS | Compound & genetic screens | [View on Labweave](https://labweave.founden.co/labs/ku-hts-lab) |
+| [Quellos High-Throughput Screening Core](https://iscrm.uw.edu/research/core-resources/quellos-high-throughput-screening-core/) | University of Washington | WA | Compound & genetic screens | [View on Labweave](https://labweave.founden.co/labs/uw-iscrm-quellos-hts) |
+| [High Throughput Screening Shared Resource (Simmons Cancer Center)](https://www.utsouthwestern.edu/departments/simmons/research/shared-resources/high-throughput-screening.html) | UT Southwestern Medical Center | TX | Compound & genetic screens, CRISPR cell models | [View on Labweave](https://labweave.founden.co/labs/utsw-simmons-hts) |
+| [Genomics & Molecular Biology Shared Resource (Custom CRISPR Library)](https://geiselmed.dartmouth.edu/gsr/custom-crispr-library/) | Dartmouth College (Geisel School of Medicine) | NH | Compound & genetic screens | [View on Labweave](https://labweave.founden.co/labs/dartmouth-gmbsr-crispr) |
+| [Histo Pathology Core](https://www.utsouthwestern.edu/research/core-facilities/histo-pathology/) | UT Southwestern Medical Center | TX | Histology & IHC, Spatial & multiplex imaging | [View on Labweave](https://labweave.founden.co/labs/utsw-histo-pathology-core) |
+| [Experimental Histopathology](https://www.fredhutch.org/en/research/shared-resources/core-facilities/experimental-histopathology.html) | Fred Hutchinson Cancer Center | WA | Histology & IHC, Spatial & multiplex imaging | [View on Labweave](https://labweave.founden.co/labs/fredhutch-experimental-histopathology) |
+| [Cancer Tissue and Pathology Shared Resource](https://winshipcancer.emory.edu/research/shared-resources/cancer-tissue-pathology.php) | Emory University (Winship Cancer Institute) | GA | Histology & IHC, Spatial & multiplex imaging | [View on Labweave](https://labweave.founden.co/labs/emory-winship-cancer-tissue-pathology) |
+| [Imaging and Histology Core](https://cores.research.utdallas.edu/imaging-and-histology-core) | University of Texas at Dallas | TX | Histology & IHC | [View on Labweave](https://labweave.founden.co/labs/utdallas-imaging-histology-core) |
+| [Histology Core](https://www.mmri.edu/histology-core/) | Masonic Medical Research Institute | NY | Histology & IHC | [View on Labweave](https://labweave.founden.co/labs/mmri-histology-core) |
+| [Histology Core](https://umc.edu/som/Departments%20and%20Offices/SOM%20Departments/Physiology/Research/Core-Facilities/Histology%20Core/Histology-Core1.html) | University of Mississippi Medical Center | MS | Histology & IHC | [View on Labweave](https://labweave.founden.co/labs/ummc-physiology-histology-core) |
+| [Advanced Spatial Genomics Core](https://www.mdanderson.org/research/research-resources/core-facilities/advanced-spatial-genomics-core.html) | The University of Texas MD Anderson Cancer Center | TX | Spatial & multiplex imaging | [View on Labweave](https://labweave.founden.co/labs/mdanderson-advanced-spatial-genomics-core) |
+| [BU Spatial Biology Core](https://www.bumc.bu.edu/camed/research-impact/cores/spatial-biology-core) | Boston University | MA | Spatial & multiplex imaging | [View on Labweave](https://labweave.founden.co/labs/bu-spatial-biology-core) |
+| [Greehey CCRI Xenograft & Cell-Lines Core](https://gccri.uthscsa.edu/services/pdx) | UT Health San Antonio (Greehey Children's Cancer Research Institute) | TX | Animal efficacy models | [View on Labweave](https://labweave.founden.co/labs/uthscsa-greehey-xenograft) |
+| [Preclinical Cancer Models (PCM) Shared Resource](https://uofuhealth.utah.edu/huntsman/shared-resources/preclinical-cancer-models/xenograft) | University of Utah (Huntsman Cancer Institute) | UT | Animal efficacy models, Organoids & 3D models | [View on Labweave](https://labweave.founden.co/labs/utah-huntsman-pcm) |
+| [Cancer Animal Models Shared Resource](https://winshipcancer.emory.edu/research/shared-resources/cancer-animal-models.php) | Emory University (Winship Cancer Institute) | GA | Animal efficacy models | [View on Labweave](https://labweave.founden.co/labs/emory-winship-animal-models) |
+| [Human Therapeutic Organoid Core (HTOC)](https://zhoulab.weill.cornell.edu/node/107) | Weill Cornell Medicine | NY | Organoids & 3D models | [View on Labweave](https://labweave.founden.co/labs/weillcornell-htoc) |
+| [NUSeq Core](https://www.cgm.northwestern.edu/cores/nuseq/) | Northwestern University | IL | Single-cell & sequencing | [View on Labweave](https://labweave.founden.co/labs/northwestern-nuseq) |
+| [Genomics Core](https://www.umb.edu/genomicscore/) | University of Massachusetts Boston | MA | Single-cell & sequencing | [View on Labweave](https://labweave.founden.co/labs/umass-boston-genomics) |
+| [DNA Facility](https://www.dna.iastate.edu/) | Iowa State University | IA | Single-cell & sequencing | [View on Labweave](https://labweave.founden.co/labs/iowastate-dna-facility) |
+| [CCIB DNA Core](https://dnacore.mgh.harvard.edu/new-cgi-bin/site/pages/index.jsp) | Massachusetts General Hospital | MA | Single-cell & sequencing | [View on Labweave](https://labweave.founden.co/labs/mgh-dna-core) |
+| [Proteomics Service Center](https://www.bumc.bu.edu/camed/research-impact/cores/proteomics/) | Boston University | MA | Proteomics & mass spec | [View on Labweave](https://labweave.founden.co/labs/bu-proteomics-service-center) |
+| [Proteomics Shared Resource](https://sbpdiscovery.org/research/shared-resources/proteomics/) | Sanford Burnham Prebys Medical Discovery Institute | CA | Proteomics & mass spec | [View on Labweave](https://labweave.founden.co/labs/sbp-proteomics) |
+| [Mass Spectrometry Facility](https://www.utmb.edu/MSF) | University of Texas Medical Branch | TX | Proteomics & mass spec | [View on Labweave](https://labweave.founden.co/labs/utmb-mass-spec) |
+| [Biotechnology Center Mass Spectrometry Core Facility](https://biotech.wisc.edu/services/massspec) | University of Wisconsin-Madison | WI | Proteomics & mass spec | [View on Labweave](https://labweave.founden.co/labs/uwisc-biotech-mass-spec) |
+| [Center for Metabolomics and Mass Spectrometry](https://masspec.scripps.edu/) | Scripps Research | CA | Proteomics & mass spec | [View on Labweave](https://labweave.founden.co/labs/scripps-metabolomics-mass-spec) |
+| [Proteomics Shared Resource](https://www.ohsu.edu/proteomics-shared-resource) | Oregon Health & Science University | OR | Proteomics & mass spec | [View on Labweave](https://labweave.founden.co/labs/ohsu-proteomics) |
 
 ## Data files
 
 | File | Rows |
 |---|---|
-| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 26 published findings awaiting lab validation |
-| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 13 US labs that take outside projects |
+| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 28 published findings awaiting lab validation |
+| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 39 US labs that take outside projects |
 
 ## Add a finding or a lab
 
