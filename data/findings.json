@@ -510,5 +510,21 @@
     "authors_page": "https://labweave.founden.co/projects/sorghum-mapk-usda/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "vdr-aml-llu",
+    "request": "Test a proposed vitamin D mechanism in leukemia cells",
+    "finding": "Experiments and modeling suggest that calcitriol enhances FLT3-targeted therapy in acute myeloid leukemia by modulating DNA replication through the vitamin D receptor, proposing a mechanism the authors say needs direct confirmation.",
+    "authors_words": "Together with the promoter-reporter and transcriptional data, these observations support this mechanistic model but require further experimental validation in AML cells to establish direct VDR occupancy and causality.",
+    "lab_work_needed": "A cancer-biology or hematology lab that can test the proposed mechanism in AML cells, for example by chromatin-occupancy assays and functional knockdowns.",
+    "team": "Xu Lab, Loma Linda University",
+    "citation": "Wasnik et al., Nutrients, 2026",
+    "journal": "Nutrients",
+    "published": "2026-12-07",
+    "doi": "https://doi.org/10.3390/nu18234118",
+    "labweave_page": "https://labweave.founden.co/projects/vdr-aml-llu",
+    "authors_page": "https://labweave.founden.co/projects/vdr-aml-llu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]
