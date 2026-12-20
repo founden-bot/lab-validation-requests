@@ -606,5 +606,21 @@
     "authors_page": "https://labweave.founden.co/projects/pros1-tumor-lsu/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "tyrosinase-active-site-nei",
+    "request": "Test a computational map of an enzyme's substrate recognition",
+    "finding": "Molecular dynamics and active-site mapping describe how human tyrosinase, the melanin-making enzyme, recognizes different substrates and how disease-associated mutations may alter that recognition.",
+    "authors_words": "However, these computational findings now require experimental validation.",
+    "lab_work_needed": "An enzymology or biochemistry lab that can test the predicted substrate-recognition and mutation effects, for example by activity assays on tyrosinase variants.",
+    "team": "Sergeev Lab, National Eye Institute (NIH)",
+    "citation": "Dolinska & Sergeev, Int. J. Mol. Sci., 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-02-18",
+    "doi": "https://doi.org/10.3390/ijms27041937",
+    "labweave_page": "https://labweave.founden.co/projects/tyrosinase-active-site-nei",
+    "authors_page": "https://labweave.founden.co/projects/tyrosinase-active-site-nei/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]
