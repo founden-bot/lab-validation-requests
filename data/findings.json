@@ -558,5 +558,21 @@
     "authors_page": "https://labweave.founden.co/projects/pak4-nampt-rutgers/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "hif-endothelial-jhu",
+    "request": "Test a computational model of a low-oxygen signaling pathway",
+    "finding": "A mechanistic computational model of the HIF signaling pathway in endothelial cells simulates how the cells respond to low oxygen, producing predictions about the pathway's behavior.",
+    "authors_words": "These simulations are presented as model predictions and require experimental validation.",
+    "lab_work_needed": "A vascular-biology or cell-signaling lab that can test the model's predictions in endothelial cells, for example by measuring HIF-pathway responses under controlled oxygen.",
+    "team": "Popel Lab, Johns Hopkins University",
+    "citation": "de Melo Oliveira et al., iScience, 2026",
+    "journal": "iScience",
+    "published": "2026-06-02",
+    "doi": "https://doi.org/10.1016/j.isci.2026.116195",
+    "labweave_page": "https://labweave.founden.co/projects/hif-endothelial-jhu",
+    "authors_page": "https://labweave.founden.co/projects/hif-endothelial-jhu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]
