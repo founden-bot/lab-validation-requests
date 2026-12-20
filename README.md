@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-20** · 36 findings · 39 labs
+**Last export: 2026-12-20** · 38 findings · 39 labs
 
 ## Published findings that need lab validation
 
@@ -48,6 +48,8 @@ Each request comes from a paper where the authors say the result is untested in 
 | Test repurposed drug candidates for a pain-signaling channel | [Abdelsayed et al., Int. J. Mol. Sci., 2026](https://doi.org/10.3390/ijms27146476) | [Open request](https://labweave.founden.co/projects/nav17-repurpose-lankenau) |
 | Test computationally identified dual-target kinase inhibitors | [Wang et al., Int. J. Mol. Sci., 2026](https://doi.org/10.3390/ijms27177706) | [Open request](https://labweave.founden.co/projects/pak4-nampt-rutgers) |
 | Test a computational model of a low-oxygen signaling pathway | [de Melo Oliveira et al., iScience, 2026](https://doi.org/10.1016/j.isci.2026.116195) | [Open request](https://labweave.founden.co/projects/hif-endothelial-jhu) |
+| Test a predicted combination therapy for an aggressive brain tumor | [Chen et al., Int. J. Mol. Sci., 2026](https://doi.org/10.3390/ijms27219635) | [Open request](https://labweave.founden.co/projects/nans-gbm-moffitt) |
+| Test tumor gene networks linked to a survival marker | [Prouse et al., Int. J. Mol. Sci., 2026](https://doi.org/10.3390/ijms27219613) | [Open request](https://labweave.founden.co/projects/pros1-tumor-lsu) |
 
 The authors' own words and the lab work each needs are in [`data/findings.json`](data/findings.json) (fields `authors_words` and `lab_work_needed`).
 
@@ -101,7 +103,7 @@ Core facilities that state on their own page that they take work from other inst
 
 | File | Rows |
 |---|---|
-| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 36 published findings awaiting lab validation |
+| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 38 published findings awaiting lab validation |
 | [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 39 US labs that take outside projects |
 
 ## Add a finding or a lab

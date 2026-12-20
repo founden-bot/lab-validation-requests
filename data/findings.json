@@ -574,5 +574,37 @@
     "authors_page": "https://labweave.founden.co/projects/hif-endothelial-jhu/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "nans-gbm-moffitt",
+    "request": "Test a predicted combination therapy for an aggressive brain tumor",
+    "finding": "Integrative single-cell and radiomics analysis links N-acetylneuraminate synthase (NANS) to the glioblastoma tumor microenvironment, proposing that macrophage-reprogramming combined with targeted agents could help in NANS-high tumors.",
+    "authors_words": "These findings raise the possibility that macrophage-directed reprogramming strategies could be combined with PI3K/mTOR- or MAPK/ERK-targeted agents in NANS-high GBM, although this hypothesis requires experimental validation.",
+    "lab_work_needed": "A neuro-oncology or cancer-biology lab that can test the proposed combination in glioblastoma models, for example in patient-derived cells or xenografts.",
+    "team": "Etame Lab, Moffitt Cancer Center",
+    "citation": "Chen et al., Int. J. Mol. Sci., 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-10-28",
+    "doi": "https://doi.org/10.3390/ijms27219635",
+    "labweave_page": "https://labweave.founden.co/projects/nans-gbm-moffitt",
+    "authors_page": "https://labweave.founden.co/projects/nans-gbm-moffitt/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "pros1-tumor-lsu",
+    "request": "Test tumor gene networks linked to a survival marker",
+    "finding": "A transcriptomic analysis finds that high intratumoral PROS1 expression is associated with better survival and specific co-expression networks across tumor subtypes, pointing to candidate causal mechanisms.",
+    "authors_words": "Therefore, the findings should be interpreted as evidence of tumor-subtype-specific co-expression networks associated with PROS1 expression, which require experimental validation to establish causal mechanisms.",
+    "lab_work_needed": "A cancer-biology lab that can test the proposed PROS1 co-expression mechanisms, for example by perturbing PROS1 in the relevant tumor-subtype cell models.",
+    "team": "Majumder Lab, LSU Health Sciences Center",
+    "citation": "Prouse et al., Int. J. Mol. Sci., 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-10-27",
+    "doi": "https://doi.org/10.3390/ijms27219613",
+    "labweave_page": "https://labweave.founden.co/projects/pros1-tumor-lsu",
+    "authors_page": "https://labweave.founden.co/projects/pros1-tumor-lsu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]
