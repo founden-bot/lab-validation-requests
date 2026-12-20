@@ -348,5 +348,19 @@
     "doi": "https://doi.org/10.1021/acsomega.5c12875",
     "labweave_page": "https://labweave.founden.co/projects/hdac-metabolite-duke",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "antibody-cdr-ucr",
+    "request": "Test protein-language-model-designed antibody candidates",
+    "finding": "An antigen-specific protein language model guides optimization of antibody complementarity-determining regions (CDRs), nominating optimized antibody candidates across several seed lineages.",
+    "authors_words": "Experimental validation is currently restricted to a single optimized candidate (Ab-14-SA-PSSM-6), and expanding validation across additional candidates and all three seed lineages remains an important next step.",
+    "lab_work_needed": "An antibody-engineering or immunology lab that can test the designed candidates, for example by expression and antigen-binding assays.",
+    "team": "Lonardi Lab, University of California, Riverside",
+    "citation": "Ashraf et al., PLOS Computational Biology, 2026",
+    "journal": "PLOS Computational Biology",
+    "published": "2026-11-11",
+    "doi": "https://doi.org/10.1371/journal.pcbi.1014924",
+    "labweave_page": "https://labweave.founden.co/projects/antibody-cdr-ucr",
+    "last_verified": "2026-12-20"
   }
 ]
