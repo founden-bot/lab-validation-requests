@@ -670,5 +670,37 @@
     "authors_page": "https://labweave.founden.co/projects/clec5a-dynamics-gsu/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "transcriptomic-clocks-yale",
+    "request": "Test whether aging-clock genes play a causal role",
+    "finding": "A network analysis of transcriptomic aging clocks in the human prefrontal cortex finds the clock genes converge on biologically plausible aging pathways and associate with mental disorders.",
+    "authors_words": "Our network analyses provide evidence that clock genes converge on biologically plausible aging pathways, suggesting they may represent more than purely correlative markers, though whether they play causal roles requires experimental validation.",
+    "lab_work_needed": "A neuroscience or molecular-aging lab that can test whether the implicated clock genes play causal roles, for example by perturbing them in neural or cellular aging models.",
+    "team": "Montalvo-Ortiz Lab, Yale University",
+    "citation": "Martínez-Magaña et al., iScience, 2026",
+    "journal": "iScience",
+    "published": "2026-07-02",
+    "doi": "https://doi.org/10.1016/j.isci.2026.116439",
+    "labweave_page": "https://labweave.founden.co/projects/transcriptomic-clocks-yale",
+    "authors_page": "https://labweave.founden.co/projects/transcriptomic-clocks-yale/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "trf-targets-rutgers",
+    "request": "Test predicted targets of a regulatory RNA fragment",
+    "finding": "A comparative analysis of the tRNA-derived fragment tRF-Glu-CTC across diseases compiles its reported gene targets and binding regions, proposing candidate regulatory interactions.",
+    "authors_words": "Sequence similarity of a candidate binding region was not considered evidence of functional tRF-mRNA interaction without direct experimental validation.",
+    "lab_work_needed": "An RNA-biology lab that can test the predicted tRF-mRNA interactions, for example by reporter or binding assays on the candidate targets.",
+    "team": "Grigoriev Lab, Rutgers University",
+    "citation": "Gulati et al., Biomolecules, 2026",
+    "journal": "Biomolecules",
+    "published": "2026-09-10",
+    "doi": "https://doi.org/10.3390/biom16091313",
+    "labweave_page": "https://labweave.founden.co/projects/trf-targets-rutgers",
+    "authors_page": "https://labweave.founden.co/projects/trf-targets-rutgers/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]
