@@ -2,7 +2,7 @@
 
 Computational biology keeps producing predictions (a structure from AlphaFold3, a binding affinity from a deep-learning model, a mechanism from molecular dynamics) whose own authors write that they still need to be tested in a lab. This repository lists those requests, with the authors' own words and the published record, beside US core facilities whose official pages invite projects from outside institutions.
 
-It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Both are rechecked every six hours, and a row whose source changes is withdrawn until it is reviewed again.
+It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
 **Last export: 2026-12-20** · 5 findings · 14 labs
 
