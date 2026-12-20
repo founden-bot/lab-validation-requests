@@ -446,5 +446,21 @@
     "authors_page": "https://labweave.founden.co/projects/tio2-protein-ltu/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "hk1-gck-hba1c-wustl",
+    "request": "Test a predicted gene interaction behind a diabetes biomarker",
+    "finding": "A statistical analysis of the Long Life Family Study, replicated in two independent cohorts, finds that variants in HK1 and GCK interact to influence HbA1c levels, pointing to a molecular mechanism in glucose metabolism.",
+    "authors_words": "However, these associations do not establish effects on erythrocyte lifespan or turnover, and the proposed mechanisms require experimental validation",
+    "lab_work_needed": "A molecular or cell-biology lab that can test how the implicated HK1 and GCK variants interact, for example in hepatocyte or beta-cell models with enzyme-activity assays.",
+    "team": "Wang Lab, Washington University in St. Louis",
+    "citation": "Wang et al., Int. J. Mol. Sci., 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-10-31",
+    "doi": "https://doi.org/10.3390/ijms27219797",
+    "labweave_page": "https://labweave.founden.co/projects/hk1-gck-hba1c-wustl",
+    "authors_page": "https://labweave.founden.co/projects/hk1-gck-hba1c-wustl/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]

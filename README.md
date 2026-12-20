@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-20** · 28 findings · 39 labs
+**Last export: 2026-12-20** · 29 findings · 39 labs
 
 ## Published findings that need lab validation
 
@@ -40,6 +40,7 @@ Each request comes from a paper where the authors say the result is untested in 
 | Test protein-language-model-designed antibody candidates | [Ashraf et al., PLOS Computational Biology, 2026](https://doi.org/10.1371/journal.pcbi.1014924) | [Open request](https://labweave.founden.co/projects/antibody-cdr-ucr) |
 | Test simulated encapsulation matrices for an anti-inflammatory drug | [Vargas Rubio et al., Molecules, 2026](https://doi.org/10.3390/molecules31203674) | [Open request](https://labweave.founden.co/projects/indomethacin-encap-nmsu) |
 | Test how surface roughness shapes protein adsorption on titanium oxide | [Bukaita & Misra, Bioengineering, 2026](https://doi.org/10.3390/bioengineering13111253) | [Open request](https://labweave.founden.co/projects/tio2-protein-ltu) |
+| Test a predicted gene interaction behind a diabetes biomarker | [Wang et al., Int. J. Mol. Sci., 2026](https://doi.org/10.3390/ijms27219797) | [Open request](https://labweave.founden.co/projects/hk1-gck-hba1c-wustl) |
 
 The authors' own words and the lab work each needs are in [`data/findings.json`](data/findings.json) (fields `authors_words` and `lab_work_needed`).
 
@@ -93,7 +94,7 @@ Core facilities that state on their own page that they take work from other inst
 
 | File | Rows |
 |---|---|
-| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 28 published findings awaiting lab validation |
+| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 29 published findings awaiting lab validation |
 | [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 39 US labs that take outside projects |
 
 ## Add a finding or a lab
