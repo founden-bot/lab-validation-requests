@@ -718,5 +718,37 @@
     "authors_page": "https://labweave.founden.co/projects/chemo-brain-network-uams/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "no-microelectrode-model-uark",
+    "request": "Test the predicted spatial discrimination of a nitric-oxide microelectrode array",
+    "finding": "A flexible nano-platinum microelectrode array for spatially resolved nitric-oxide monitoring, with a model predicting how well it can discriminate sources in space.",
+    "authors_words": "However, the predicted spatial discrimination remains dependent on the assumed source geometry, NO production rate, diffusion coefficients, and consumption kinetics, and will require experimental validation through simultaneous measurements across multiple electrode sites.",
+    "lab_work_needed": "A lab that can run simultaneous nitric-oxide measurements across multiple electrode sites to test the model's predicted spatial discrimination.",
+    "team": "Castagnola Lab, University of Arkansas",
+    "citation": "Siwakoti et al., Biosensors, 2026",
+    "journal": "Biosensors",
+    "published": "2026-11-14",
+    "doi": "https://doi.org/10.3390/bios16110654",
+    "labweave_page": "https://labweave.founden.co/projects/no-microelectrode-model-uark",
+    "authors_page": "https://labweave.founden.co/projects/no-microelectrode-model-uark/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "olaparib-qsar-lankenau",
+    "request": "Test repurposing candidates flagged by QSAR and molecular dynamics",
+    "finding": "A computational drug-repurposing study using QSAR-guided virtual screening and molecular dynamics that flags Olaparib and other approved drugs as candidate leads against alpha-synuclein aggregation.",
+    "authors_words": "This mechanism remains computational and requires direct experimental validation.",
+    "lab_work_needed": "A lab that can run thioflavin-T fluorescence or NMR assays to test whether the flagged repurposing candidates hold up experimentally.",
+    "team": "Abdelsayed Lab, Lankenau Institute for Medical Research",
+    "citation": "Abdelsayed et al., Int. J. Mol. Sci., 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-08-05",
+    "doi": "https://doi.org/10.3390/ijms27157025",
+    "labweave_page": "https://labweave.founden.co/projects/olaparib-qsar-lankenau",
+    "authors_page": "https://labweave.founden.co/projects/olaparib-qsar-lankenau/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]

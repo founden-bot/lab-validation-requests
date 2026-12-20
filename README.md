@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-20** · 45 findings · 39 labs
+**Last export: 2026-12-20** · 47 findings · 39 labs
 
 ## Published findings that need lab validation
 
@@ -57,6 +57,8 @@ Each request comes from a paper where the authors say the result is untested in 
 | Test whether aging-clock genes play a causal role | [Martínez-Magaña et al., iScience, 2026](https://doi.org/10.1016/j.isci.2026.116439) | [Open request](https://labweave.founden.co/projects/transcriptomic-clocks-yale) |
 | Test predicted targets of a regulatory RNA fragment | [Gulati et al., Biomolecules, 2026](https://doi.org/10.3390/biom16091313) | [Open request](https://labweave.founden.co/projects/trf-targets-rutgers) |
 | Test predicted signaling changes behind chemo-related cognitive effects | [Stanton et al., Int. J. Mol. Sci., 2026](https://doi.org/10.3390/ijms272310723) | [Open request](https://labweave.founden.co/projects/chemo-brain-network-uams) |
+| Test the predicted spatial discrimination of a nitric-oxide microelectrode array | [Siwakoti et al., Biosensors, 2026](https://doi.org/10.3390/bios16110654) | [Open request](https://labweave.founden.co/projects/no-microelectrode-model-uark) |
+| Test repurposing candidates flagged by QSAR and molecular dynamics | [Abdelsayed et al., Int. J. Mol. Sci., 2026](https://doi.org/10.3390/ijms27157025) | [Open request](https://labweave.founden.co/projects/olaparib-qsar-lankenau) |
 
 The authors' own words and the lab work each needs are in [`data/findings.json`](data/findings.json) (fields `authors_words` and `lab_work_needed`).
 
@@ -110,7 +112,7 @@ Core facilities that state on their own page that they take work from other inst
 
 | File | Rows |
 |---|---|
-| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 45 published findings awaiting lab validation |
+| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 47 published findings awaiting lab validation |
 | [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 39 US labs that take outside projects |
 
 ## Add a finding or a lab
