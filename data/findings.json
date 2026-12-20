@@ -250,5 +250,47 @@
     "doi": "https://doi.org/10.1016/j.bbrep.2026.102764",
     "labweave_page": "https://labweave.founden.co/projects/ccdc82-variant-umaryland",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "msh3-mut-howard",
+    "request": "Test flagged destabilizing mutations in a DNA-repair gene",
+    "finding": "Integrative bioinformatics analysis of MSH3 missense mutations predicts structural destabilization of this DNA mismatch-repair protein and prioritizes specific mutations.",
+    "authors_words": "Such tools can help prioritize mutations for experimental validation and guide future functional studies.",
+    "lab_work_needed": "A protein-biochemistry or cancer-biology lab that can test the flagged mutations, for example by stability and mismatch-repair functional assays.",
+    "team": "Ashktorab Lab, Howard University",
+    "citation": "Buhari et al., Cancer Informatics, 2026",
+    "journal": "Cancer Informatics",
+    "published": "2026-12-04",
+    "doi": "https://doi.org/10.1177/11769351261512016",
+    "labweave_page": "https://labweave.founden.co/projects/msh3-mut-howard",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "tktl1-struct-pvamu",
+    "request": "Test a computational model of a cancer metabolism enzyme",
+    "finding": "Structural and computational analysis distinguishes transketolase-like 1 (TKTL-1), a protein implicated in cancer metabolism, from the related transketolase, proposing structural features that set it apart.",
+    "authors_words": "Most importantly, the complete lack of experimental validation means that all results remain predictive and require empirical confirmation.",
+    "lab_work_needed": "A structural-biology or enzymology lab that can test the proposed features, for example by recombinant expression, activity assays and structural methods.",
+    "team": "Abdelwahed Lab, Prairie View A&M University",
+    "citation": "Junaid et al., Molecules, 2025",
+    "journal": "Molecules",
+    "published": "2025-09-27",
+    "doi": "https://doi.org/10.3390/molecules30193905",
+    "labweave_page": "https://labweave.founden.co/projects/tktl1-struct-pvamu",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "hubgenes-virome-tamusa",
+    "request": "Test predicted immune hub genes from a single-cell analysis",
+    "finding": "Integrative single-cell transcriptomic analysis nominates immunomodulatory hub genes and candidate regulators in a viral infection context.",
+    "authors_words": "However, all proposed mechanisms are based on in silico predictions and requires further experimental validation to confirm their biological significance.",
+    "lab_work_needed": "A cell-biology or immunology lab that can test the nominated hub genes, for example by expression and functional perturbation experiments.",
+    "team": "Teufel Lab, Texas A&M University-San Antonio",
+    "citation": "Hasan et al., Virology Journal, 2025",
+    "journal": "Virology Journal",
+    "published": "2025-12-20",
+    "doi": "https://doi.org/10.1186/s12985-025-03030-z",
+    "labweave_page": "https://labweave.founden.co/projects/hubgenes-virome-tamusa",
+    "last_verified": "2026-12-20"
   }
 ]
