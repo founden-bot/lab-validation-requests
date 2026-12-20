@@ -292,5 +292,47 @@
     "doi": "https://doi.org/10.1186/s12985-025-03030-z",
     "labweave_page": "https://labweave.founden.co/projects/hubgenes-virome-tamusa",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "mpro-inhib-liu",
+    "request": "Test computationally prioritized SARS-CoV-2 protease inhibitors",
+    "finding": "Pharmacophore modeling and docking nominate candidate small-molecule inhibitors of the SARS-CoV-2 main protease (MPro), ranking Lig-1, Lig-3 and Lig-2 as the most promising.",
+    "authors_words": "The identified lead compounds were prioritized using computational approaches, and therefore require experimental biochemical and antiviral validation to confirm their inhibitory activity.",
+    "lab_work_needed": "A biochemistry or virology lab that can test the nominated compounds, for example by protease inhibition and antiviral assays.",
+    "team": "Hemida Lab, Long Island University",
+    "citation": "Khan et al., International Journal of Molecular Sciences, 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-08-27",
+    "doi": "https://doi.org/10.3390/ijms27177684",
+    "labweave_page": "https://labweave.founden.co/projects/mpro-inhib-liu",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "collagen-ligand-asu",
+    "request": "Test computationally designed ligands for a collagen site",
+    "finding": "Using unique protein conformations, the team designs ligands predicted to preferentially dock a specific allosteric site on collagen-bound targets, nominating candidate selective modulators.",
+    "authors_words": "Such dynamic, site-selective docking strategies may support future efforts to develop more selective allosteric modulators, pending experimental validation.",
+    "lab_work_needed": "A biochemistry or structural-biology lab that can test the designed ligands, for example by binding and selectivity assays.",
+    "team": "Sarkar Lab, Arizona State University",
+    "citation": "Nash et al., Biology, 2026",
+    "journal": "Biology",
+    "published": "2026-07-16",
+    "doi": "https://doi.org/10.3390/biology15141169",
+    "labweave_page": "https://labweave.founden.co/projects/collagen-ligand-asu",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "natprod-antiviral-delval",
+    "request": "Test predicted antiviral natural-product compounds",
+    "finding": "Computational docking and analogue generation of pan-African natural products (oleanolic acid, poinsettifolin B and others) nominate candidate antivirals against SARS-CoV-2 and related coronaviruses.",
+    "authors_words": "Computational docking and analogue generation remain predictive and require experimental validation.",
+    "lab_work_needed": "A virology or medicinal-chemistry lab that can test the nominated compounds, for example by antiviral activity assays.",
+    "team": "Tietjen Lab, Delaware Valley University",
+    "citation": "Tjegbe et al., BMC Pharmacology and Toxicology, 2026",
+    "journal": "BMC Pharmacology and Toxicology",
+    "published": "2026-10-21",
+    "doi": "https://doi.org/10.1186/s40360-026-01264-3",
+    "labweave_page": "https://labweave.founden.co/projects/natprod-antiviral-delval",
+    "last_verified": "2026-12-20"
   }
 ]
