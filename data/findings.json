@@ -654,5 +654,21 @@
     "authors_page": "https://labweave.founden.co/projects/adar-editing-covid-kent/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "clec5a-dynamics-gsu",
+    "request": "Test the predicted role of an immune receptor's dynamics",
+    "finding": "A single-cell and big-data analysis maps how the innate immune receptor CLEC5A changes across human cells, tissues and disease states, raising hypotheses about its role in inflammation.",
+    "authors_words": "Whether this decrease of CLEC5A reflects immune escape, loss of proinflammatory myeloid populations, or tissue remodeling remains unclear and will require functional validation.",
+    "lab_work_needed": "An immunology or cell-biology lab that can test the role of CLEC5A, for example by perturbing it in macrophage or disease models.",
+    "team": "Ding Lab, Georgia State University",
+    "citation": "Bai et al., Nanotheranostics, 2026",
+    "journal": "Nanotheranostics",
+    "published": "2026-07-30",
+    "doi": "https://doi.org/10.7150/ntno.135045",
+    "labweave_page": "https://labweave.founden.co/projects/clec5a-dynamics-gsu",
+    "authors_page": "https://labweave.founden.co/projects/clec5a-dynamics-gsu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]
