@@ -622,5 +622,37 @@
     "authors_page": "https://labweave.founden.co/projects/tyrosinase-active-site-nei/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "mll-binding-motif-cuanschutz",
+    "request": "Test predicted protein partners of a chromatin enzyme",
+    "finding": "The authors describe a tryptophan-phenylalanine binding motif that the histone methyltransferases MLL3 and MLL4 use to recognize partner proteins, predicting additional interactors from the motif.",
+    "authors_words": "Although clearly all potential interactions require experimental validation, the association of MLL4/MLL3 with the MPB motif derived from five proteins characterized in this work suggests that the identification of additional interactors is likely.",
+    "lab_work_needed": "A chromatin-biology or biochemistry lab that can test the predicted MLL3/MLL4 interactions, for example by binding assays with the candidate partner proteins.",
+    "team": "Kutateladze Lab, University of Colorado Anschutz",
+    "citation": "Biswas et al., J. Biol. Chem., 2026",
+    "journal": "Journal of Biological Chemistry",
+    "published": "2026-01-23",
+    "doi": "https://doi.org/10.1016/j.jbc.2026.111189",
+    "labweave_page": "https://labweave.founden.co/projects/mll-binding-motif-cuanschutz",
+    "authors_page": "https://labweave.founden.co/projects/mll-binding-motif-cuanschutz/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "adar-editing-covid-kent",
+    "request": "Test predicted RNA-editing changes in viral infection",
+    "finding": "A computational analysis finds that SARS-CoV-2 infection is associated with distinct changes in ADAR RNA-editing patterns, predicting downstream regulatory consequences.",
+    "authors_words": "While delineating the specific aspects of whether such regulatory changes occur and to what extent would require experimental validation in patient samples, a broader question of the downstream consequences of the editing changes across different miRNA binding sites should receive attention in future studies.",
+    "lab_work_needed": "A virology or RNA-biology lab that can test the predicted editing changes, for example by measuring ADAR editing in infected cells or patient samples.",
+    "team": "Piontkivska Lab, Kent State University",
+    "citation": "Mukundan Nair et al., Int. J. Mol. Sci., 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-07-29",
+    "doi": "https://doi.org/10.3390/ijms27156809",
+    "labweave_page": "https://labweave.founden.co/projects/adar-editing-covid-kent",
+    "authors_page": "https://labweave.founden.co/projects/adar-editing-covid-kent/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]
