@@ -526,5 +526,37 @@
     "authors_page": "https://labweave.founden.co/projects/vdr-aml-llu/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "nav17-repurpose-lankenau",
+    "request": "Test repurposed drug candidates for a pain-signaling channel",
+    "finding": "A computational screen repurposes FDA-approved drugs as candidate modulators of the Nav1.7 sodium channel, a target in pain signaling, nominating compounds for experimental testing.",
+    "authors_words": "Finally, the in silico predictions reported here require experimental validation through electrophysiological assays and binding studies to confirm Nav1.7 inhibitory activity and selectivity of the identified candidates.",
+    "lab_work_needed": "An electrophysiology or pharmacology lab that can test the candidates against Nav1.7, for example by patch-clamp and binding assays.",
+    "team": "Abdelsayed Lab, Lankenau Institute for Medical Research",
+    "citation": "Abdelsayed et al., Int. J. Mol. Sci., 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-07-21",
+    "doi": "https://doi.org/10.3390/ijms27146476",
+    "labweave_page": "https://labweave.founden.co/projects/nav17-repurpose-lankenau",
+    "authors_page": "https://labweave.founden.co/projects/nav17-repurpose-lankenau/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "pak4-nampt-rutgers",
+    "request": "Test computationally identified dual-target kinase inhibitors",
+    "finding": "A computational screen identifies candidate compounds predicted to inhibit both PAK4 and NAMPT, two cancer targets, proposing dual inhibitors for experimental testing.",
+    "authors_words": "While in silico predictions require experimental validation, these results suggest that a wider pool of dual inhibitors may be advantageous and enable the identification of more effective and safer compounds.",
+    "lab_work_needed": "A medicinal-chemistry or cancer-biology lab that can test the predicted dual inhibitors, for example by enzyme-inhibition and cell-viability assays.",
+    "team": "Minden Lab, Rutgers University",
+    "citation": "Wang et al., Int. J. Mol. Sci., 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-08-28",
+    "doi": "https://doi.org/10.3390/ijms27177706",
+    "labweave_page": "https://labweave.founden.co/projects/pak4-nampt-rutgers",
+    "authors_page": "https://labweave.founden.co/projects/pak4-nampt-rutgers/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]
