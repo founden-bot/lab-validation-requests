@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-20** · 5 findings · 14 labs
+**Last export: 2026-12-20** · 9 findings · 12 labs
 
 ## Published findings that need lab validation
 
@@ -17,6 +17,10 @@ Each request comes from a paper where the authors say the result is untested in 
 | Validate a simulated 'force gate' in the cell's nuclear-cytoskeletal link | [Domkam et al., Nucleus, 2026](https://doi.org/10.1080/19491034.2026.2756751) | [Open request](https://labweave.founden.co/projects/linc-gate-berkeley) |
 | Confirm an AlphaFold3 model of how apoptosis is switched on in the fly | [Rai & Bergmann, Cell Communication and Signaling, 2026](https://doi.org/10.1186/s12964-026-02869-1) | [Open request](https://labweave.founden.co/projects/iap-af3-umasschan) |
 | Test simulated binding sites on the enzyme that clears blood fats | [Lietzke et al., Cell Reports Physical Science, 2026](https://doi.org/10.1016/j.xcrp.2026.103562) | [Open request](https://labweave.founden.co/projects/lpl-lid-cuboulder) |
+| Test a computer-designed CRISPR system built to cut an HPV cancer gene | [Boren et al., International Journal of Molecular Sciences, 2026](https://doi.org/10.3390/ijms27021054) | [Open request](https://labweave.founden.co/projects/cas12j2-hpv-ttu) |
+| Test predicted regulators of how cancer cells die | [Yin & Chen, NAR Cancer, 2026](https://doi.org/10.1093/narcan/zcag031) | [Open request](https://labweave.founden.co/projects/xnnpcd-pcd-usc) |
+| Probe predicted RNA shapes in the RSV genome | [Dabiri et al., NAR Genomics and Bioinformatics, 2025](https://doi.org/10.1093/nargab/lqaf193) | [Open request](https://labweave.founden.co/projects/rsv-rna-iastate) |
+| Test a simulated mechanism for how a bacterial fluoride channel works | [Montalvillo Ortega et al., Nature Communications, 2026](https://doi.org/10.1038/s41467-026-78935-6) | [Open request](https://labweave.founden.co/projects/fluc-channel-utdallas) |
 
 The authors' own words and the lab work each needs are in [`data/findings.json`](data/findings.json) (fields `authors_words` and `lab_work_needed`).
 
@@ -26,7 +30,6 @@ Core facilities that state on their own page that they take work from other inst
 
 | Lab | Institution | State | Experiment types | Details |
 |---|---|---|---|---|
-| [Molecular Screening Shared Resource (MSSR)](https://www.mssr.ucla.edu/) | University of California, Los Angeles | CA | Compound & genetic screens, CRISPR cell models, Organoids & 3D models | [View on Labweave](https://labweave.founden.co/labs/ucla-mssr) |
 | [High-Throughput Screening (HTS) Core, Vanderbilt Institute of Chemical Biology](https://medschool.vanderbilt.edu/hts/) | Vanderbilt University | TN | Compound & genetic screens | [View on Labweave](https://labweave.founden.co/labs/vanderbilt-hts) |
 | [Yale hESC/iPSC Core (CRISPR/Cas9 genome editing)](https://research.yale.edu/cores/genome-editing-using-crisprcas9-technique) | Yale University | CT | CRISPR cell models | [View on Labweave](https://labweave.founden.co/labs/yale-stem-crispr) |
 | [High Throughput Screening Center (HTSC), WashU Medicine](https://htsc.wustl.edu/) | Washington University in St. Louis | MO | Compound & genetic screens | [View on Labweave](https://labweave.founden.co/labs/washu-htsc) |
@@ -35,7 +38,6 @@ Core facilities that state on their own page that they take work from other inst
 | [Single Cell Analysis Core (Sulzberger Columbia Genome Center)](https://systemsbiology.columbia.edu/genome-center/single-cell-analysis-core) | Columbia University | NY | Single-cell & sequencing | [View on Labweave](https://labweave.founden.co/labs/columbia-single-cell) |
 | [Quantitative Proteomics Core](https://wi.mit.edu/core-facilities/proteomics) | Whitehead Institute (MIT) | MA | Proteomics & mass spec | [View on Labweave](https://labweave.founden.co/labs/whitehead-proteomics) |
 | [Genomics and Bioinformatics Core Facility](https://www.slu.edu/medicine/medical-education/graduate-programs/biomedical-sciences/biochemistry-molecular-biology/facilities/genomics-bioinformatics-core-facility.php) | Saint Louis University | MO | Single-cell & sequencing | [View on Labweave](https://labweave.founden.co/labs/slu-genomics) |
-| [Mass Spectrometry and Proteomics Core Facility](https://wertheim.scripps.ufl.edu/cores-and-technologies/mass-spectrometry-and-proteomics/) | University of Florida (Herbert Wertheim UF Scripps Institute) | FL | Proteomics & mass spec | [View on Labweave](https://labweave.founden.co/labs/ufl-wertheim-ms) |
 | [Tissue Sciences Facility](https://www.unmc.edu/pathology/research/resources/tissue_sciences_biospecimen_resources_facility/tissue_sciences_facility.html) | University of Nebraska Medical Center | NE | Histology & IHC, Spatial & multiplex imaging | [View on Labweave](https://labweave.founden.co/labs/unmc-tissue) |
 | [Cell Sciences Imaging Facility (CSIF), Multiplexed Spatial Proteomics (PhenoCycler/CODEX)](https://microscopy.stanford.edu/resources-and-reservation/multiplexed-spatial-proteomics-services-phenocycler-aka-codex) | Stanford University | CA | Spatial & multiplex imaging | [View on Labweave](https://labweave.founden.co/labs/stanford-csif-spatial) |
 | [Research Histology Core (RHC)](https://rhc.uic.edu/) | University of Illinois Chicago | IL | Histology & IHC, Spatial & multiplex imaging | [View on Labweave](https://labweave.founden.co/labs/uic-histology) |
@@ -45,8 +47,8 @@ Core facilities that state on their own page that they take work from other inst
 
 | File | Rows |
 |---|---|
-| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 5 published findings awaiting lab validation |
-| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 14 US labs that take outside projects |
+| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 9 published findings awaiting lab validation |
+| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 12 US labs that take outside projects |
 
 ## Add a finding or a lab
 

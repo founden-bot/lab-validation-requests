@@ -68,5 +68,61 @@
     "doi": "https://doi.org/10.1016/j.xcrp.2026.103562",
     "labweave_page": "https://labweave.founden.co/projects/lpl-lid-cuboulder",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "cas12j2-hpv-ttu",
+    "request": "Test a computer-designed CRISPR system built to cut an HPV cancer gene",
+    "finding": "Using AlphaFold2 modeling and docking, the team rationally engineered a Cas12j2 fusion protein with a dual-gRNA cassette meant to knock out the HPV E6 oncogene, and designed an expression vector for it, all computationally.",
+    "authors_words": "This study serves as a computational framework to guide the design and evaluation of CRISPR-Cas systems, prior to in vitro validation.",
+    "lab_work_needed": "A molecular-biology or genome-editing lab that can express the construct in mammalian cells and measure editing of the E6 target.",
+    "team": "Gollahon Lab, Texas Tech University",
+    "citation": "Boren et al., International Journal of Molecular Sciences, 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-01-21",
+    "doi": "https://doi.org/10.3390/ijms27021054",
+    "labweave_page": "https://labweave.founden.co/projects/cas12j2-hpv-ttu",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "xnnpcd-pcd-usc",
+    "request": "Test predicted regulators of how cancer cells die",
+    "finding": "Their model, xNNPCD, integrates perturbation transcriptomes with cancer dependency profiles to nominate new regulators of programmed cell death (apoptosis, ferroptosis, pyroptosis and autophagy) beyond annotated databases.",
+    "authors_words": "These predictions remain hypothesis-generating and require pathway-specific experimental validation.",
+    "lab_work_needed": "A functional-genomics lab that can perturb the nominated genes (for example by CRISPR knockout or knockdown) and measure the predicted cell-death pathway response.",
+    "team": "Chen Lab, University of Southern California",
+    "citation": "Yin & Chen, NAR Cancer, 2026",
+    "journal": "NAR Cancer",
+    "published": "2026-10-26",
+    "doi": "https://doi.org/10.1093/narcan/zcag031",
+    "labweave_page": "https://labweave.founden.co/projects/xnnpcd-pcd-usc",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "rsv-rna-iastate",
+    "request": "Probe predicted RNA shapes in the RSV genome",
+    "finding": "Combining four RNA-structure prediction methods with covariation analysis, the team predicts eleven conserved structured elements in the RSV antigenome/mRNA and one in the genome, proposed to matter for transcription, replication and host interactions.",
+    "authors_words": "Our findings fill a critical knowledge gap in RNA secondary structure in RSV biology, providing a foundational framework for future experimental validation.",
+    "lab_work_needed": "An RNA-biology or virology lab that can probe these structures experimentally, for example by SHAPE chemical probing or structure-guided mutagenesis.",
+    "team": "Moss Lab, Iowa State University",
+    "citation": "Dabiri et al., NAR Genomics and Bioinformatics, 2025",
+    "journal": "NAR Genomics and Bioinformatics",
+    "published": "2025-12-17",
+    "doi": "https://doi.org/10.1093/nargab/lqaf193",
+    "labweave_page": "https://labweave.founden.co/projects/rsv-rna-iastate",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "fluc-channel-utdallas",
+    "request": "Test a simulated mechanism for how a bacterial fluoride channel works",
+    "finding": "Using long-timescale computational electrophysiology simulations and Markov state modeling, the team proposes how the Fluc fluoride channel reaches its selectivity and the transporting role of a central sodium ion.",
+    "authors_words": "In this theoretical study, we used long-timescale CompEL simulations combined with MSM to address these questions, offering mechanistic insights that can guide future experimental validation.",
+    "lab_work_needed": "An electrophysiology or structural-biology lab that can test the proposed mechanism, for example by site-directed mutagenesis and single-channel recording.",
+    "team": "Torabifard Lab, UT Dallas",
+    "citation": "Montalvillo Ortega et al., Nature Communications, 2026",
+    "journal": "Nature Communications",
+    "published": "2026-10-24",
+    "doi": "https://doi.org/10.1038/s41467-026-78935-6",
+    "labweave_page": "https://labweave.founden.co/projects/fluc-channel-utdallas",
+    "last_verified": "2026-12-20"
   }
 ]

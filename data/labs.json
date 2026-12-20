@@ -1,20 +1,5 @@
 [
   {
-    "id": "ucla-mssr",
-    "core": "Molecular Screening Shared Resource (MSSR)",
-    "institution": "University of California, Los Angeles",
-    "state": "CA",
-    "experiment_types": [
-      "Compound & genetic screens",
-      "CRISPR cell models",
-      "Organoids & 3D models"
-    ],
-    "services": "Runs chemical and genetic (CRISPR) screens, high-content and 3D imaging, and clonal knockout cell lines for academic and company labs.",
-    "official_page": "https://www.mssr.ucla.edu/",
-    "labweave_page": "https://labweave.founden.co/labs/ucla-mssr",
-    "last_verified": "2026-12-19"
-  },
-  {
     "id": "vanderbilt-hts",
     "core": "High-Throughput Screening (HTS) Core, Vanderbilt Institute of Chemical Biology",
     "institution": "Vanderbilt University",
@@ -25,7 +10,7 @@
     "services": "Runs small-molecule, cell-based and whole-genome functional-genomic screens, with assay development and high-content imaging.",
     "official_page": "https://medschool.vanderbilt.edu/hts/",
     "labweave_page": "https://labweave.founden.co/labs/vanderbilt-hts",
-    "last_verified": "2026-12-19"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "yale-stem-crispr",
@@ -38,7 +23,7 @@
     "services": "Builds CRISPR/Cas9 knockout, knock-in and point-mutation lines in stem cells or your own cell lines.",
     "official_page": "https://research.yale.edu/cores/genome-editing-using-crisprcas9-technique",
     "labweave_page": "https://labweave.founden.co/labs/yale-stem-crispr",
-    "last_verified": "2026-12-19"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "washu-htsc",
@@ -51,7 +36,7 @@
     "services": "Runs plate-based small-molecule and siRNA screens for cell-based and biochemical assays, with automation and imaging.",
     "official_page": "https://htsc.wustl.edu/",
     "labweave_page": "https://labweave.founden.co/labs/washu-htsc",
-    "last_verified": "2026-12-19"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "cornell-path-pdx",
@@ -64,7 +49,7 @@
     "services": "Builds patient-derived xenograft (PDX) tumor models in mice and runs in vivo drug-sensitivity studies with imaging.",
     "official_page": "https://www.vet.cornell.edu/departments-centers-and-institutes/biomedical-and-translational-sciences/core-facilities/path-pdxcdx-surgical-facility",
     "labweave_page": "https://labweave.founden.co/labs/cornell-path-pdx",
-    "last_verified": "2026-12-19"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "yale-pcm",
@@ -77,7 +62,7 @@
     "services": "Designs and runs in vivo cancer studies in PDX, CDX, syngeneic and genetically engineered mouse models.",
     "official_page": "https://research.yale.edu/cores/pcm",
     "labweave_page": "https://labweave.founden.co/labs/yale-pcm",
-    "last_verified": "2026-12-19"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "columbia-single-cell",
@@ -90,7 +75,7 @@
     "services": "Runs single-cell RNA-seq and ATAC-seq on the 10x platform, with experimental and computational support.",
     "official_page": "https://systemsbiology.columbia.edu/genome-center/single-cell-analysis-core",
     "labweave_page": "https://labweave.founden.co/labs/columbia-single-cell",
-    "last_verified": "2026-12-19"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "whitehead-proteomics",
@@ -103,7 +88,7 @@
     "services": "Runs quantitative proteomics and post-translational-modification analysis on Orbitrap mass spectrometers.",
     "official_page": "https://wi.mit.edu/core-facilities/proteomics",
     "labweave_page": "https://labweave.founden.co/labs/whitehead-proteomics",
-    "last_verified": "2026-12-19"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "slu-genomics",
@@ -116,20 +101,7 @@
     "services": "Runs single-cell RNA-seq and immune profiling on the 10x Chromium platform, with bioinformatics.",
     "official_page": "https://www.slu.edu/medicine/medical-education/graduate-programs/biomedical-sciences/biochemistry-molecular-biology/facilities/genomics-bioinformatics-core-facility.php",
     "labweave_page": "https://labweave.founden.co/labs/slu-genomics",
-    "last_verified": "2026-12-19"
-  },
-  {
-    "id": "ufl-wertheim-ms",
-    "core": "Mass Spectrometry and Proteomics Core Facility",
-    "institution": "University of Florida (Herbert Wertheim UF Scripps Institute)",
-    "state": "FL",
-    "experiment_types": [
-      "Proteomics & mass spec"
-    ],
-    "services": "Runs fee-for-service mass-spectrometry proteomics: protein identification and TMT/SILAC quantification.",
-    "official_page": "https://wertheim.scripps.ufl.edu/cores-and-technologies/mass-spectrometry-and-proteomics/",
-    "labweave_page": "https://labweave.founden.co/labs/ufl-wertheim-ms",
-    "last_verified": "2026-12-19"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "unmc-tissue",
@@ -143,7 +115,7 @@
     "services": "Runs histology, immunohistochemistry, multiplex IHC/IF, tissue microarrays and pathology support for animal and human tissue.",
     "official_page": "https://www.unmc.edu/pathology/research/resources/tissue_sciences_biospecimen_resources_facility/tissue_sciences_facility.html",
     "labweave_page": "https://labweave.founden.co/labs/unmc-tissue",
-    "last_verified": "2026-12-19"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "stanford-csif-spatial",
@@ -156,7 +128,7 @@
     "services": "Runs highly multiplexed spatial proteomics (CODEX/PhenoCycler) with custom panel development and image analysis.",
     "official_page": "https://microscopy.stanford.edu/resources-and-reservation/multiplexed-spatial-proteomics-services-phenocycler-aka-codex",
     "labweave_page": "https://labweave.founden.co/labs/stanford-csif-spatial",
-    "last_verified": "2026-12-19"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "uic-histology",
@@ -170,7 +142,7 @@
     "services": "Runs chromogenic IHC, multiplex immunofluorescence and RNAscope in situ hybridization on FFPE and frozen tissue.",
     "official_page": "https://rhc.uic.edu/",
     "labweave_page": "https://labweave.founden.co/labs/uic-histology",
-    "last_verified": "2026-12-19"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "hss-histopath",
@@ -183,6 +155,6 @@
     "services": "Runs histology and immunohistochemistry: processing, sectioning, routine and special stains, and slide scanning.",
     "official_page": "https://www.hss.edu/histopathology-core.asp",
     "labweave_page": "https://labweave.founden.co/labs/hss-histopath",
-    "last_verified": "2026-12-19"
+    "last_verified": "2026-12-20"
   }
 ]
