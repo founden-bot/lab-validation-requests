@@ -194,5 +194,19 @@
     "doi": "https://doi.org/10.1007/s12672-026-04931-3",
     "labweave_page": "https://labweave.founden.co/projects/lgals3-gi-mdanderson",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "lncrna-ddr-clemson",
+    "request": "Test predicted long non-coding RNAs in the DNA damage response",
+    "finding": "From gene-expression patterns analyzed with a graph-based method, the team predicts long non-coding RNAs likely involved in the DNA damage response and ranks the highest-confidence candidates.",
+    "authors_words": "After performing the prediction, we designed a strategy to prioritize the candidate lncRNAs for future experimental validation.",
+    "lab_work_needed": "A molecular-biology lab that can test the top candidates, for example by knockdown or overexpression and DNA-damage response assays.",
+    "team": "Wang Lab, Clemson University",
+    "citation": "Shah et al., Bioinformatics Advances, 2026",
+    "journal": "Bioinformatics Advances",
+    "published": "2026-04-26",
+    "doi": "https://doi.org/10.1093/bioadv/vbag119",
+    "labweave_page": "https://labweave.founden.co/projects/lncrna-ddr-clemson",
+    "last_verified": "2026-12-20"
   }
 ]
