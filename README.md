@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-20** · 24 findings · 12 labs
+**Last export: 2026-12-20** · 25 findings · 12 labs
 
 ## Published findings that need lab validation
 
@@ -36,6 +36,7 @@ Each request comes from a paper where the authors say the result is untested in 
 | Test computationally prioritized SARS-CoV-2 protease inhibitors | [Khan et al., International Journal of Molecular Sciences, 2026](https://doi.org/10.3390/ijms27177684) | [Open request](https://labweave.founden.co/projects/mpro-inhib-liu) |
 | Test computationally designed ligands for a collagen site | [Nash et al., Biology, 2026](https://doi.org/10.3390/biology15141169) | [Open request](https://labweave.founden.co/projects/collagen-ligand-asu) |
 | Test predicted antiviral natural-product compounds | [Tjegbe et al., BMC Pharmacology and Toxicology, 2026](https://doi.org/10.1186/s40360-026-01264-3) | [Open request](https://labweave.founden.co/projects/natprod-antiviral-delval) |
+| Confirm machine-learned microbiome metabolites that inhibit HDAC | [Chung et al., ACS Omega, 2026](https://doi.org/10.1021/acsomega.5c12875) | [Open request](https://labweave.founden.co/projects/hdac-metabolite-duke) |
 
 The authors' own words and the lab work each needs are in [`data/findings.json`](data/findings.json) (fields `authors_words` and `lab_work_needed`).
 
@@ -62,7 +63,7 @@ Core facilities that state on their own page that they take work from other inst
 
 | File | Rows |
 |---|---|
-| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 24 published findings awaiting lab validation |
+| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 25 published findings awaiting lab validation |
 | [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 12 US labs that take outside projects |
 
 ## Add a finding or a lab

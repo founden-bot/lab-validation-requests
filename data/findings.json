@@ -334,5 +334,19 @@
     "doi": "https://doi.org/10.1186/s40360-026-01264-3",
     "labweave_page": "https://labweave.founden.co/projects/natprod-antiviral-delval",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "hdac-metabolite-duke",
+    "request": "Confirm machine-learned microbiome metabolites that inhibit HDAC",
+    "finding": "A machine-learning model identifies gut-microbiome metabolites predicted to inhibit histone deacetylase (HDAC), nominating candidate metabolite-target pairs.",
+    "authors_words": "Experimental confirmation through biophysical techniques such as surface plasmon resonance or isothermal titration calorimetry would be required to verify direct binding.",
+    "lab_work_needed": "A biochemistry or biophysics lab that can verify the predicted binding, for example by surface plasmon resonance, isothermal titration calorimetry or HDAC activity assays.",
+    "team": "Reker Lab, Duke University",
+    "citation": "Chung et al., ACS Omega, 2026",
+    "journal": "ACS Omega",
+    "published": "2026-09-06",
+    "doi": "https://doi.org/10.1021/acsomega.5c12875",
+    "labweave_page": "https://labweave.founden.co/projects/hdac-metabolite-duke",
+    "last_verified": "2026-12-20"
   }
 ]
