@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-20** · 9 findings · 12 labs
+**Last export: 2026-12-20** · 14 findings · 12 labs
 
 ## Published findings that need lab validation
 
@@ -21,6 +21,11 @@ Each request comes from a paper where the authors say the result is untested in 
 | Test predicted regulators of how cancer cells die | [Yin & Chen, NAR Cancer, 2026](https://doi.org/10.1093/narcan/zcag031) | [Open request](https://labweave.founden.co/projects/xnnpcd-pcd-usc) |
 | Probe predicted RNA shapes in the RSV genome | [Dabiri et al., NAR Genomics and Bioinformatics, 2025](https://doi.org/10.1093/nargab/lqaf193) | [Open request](https://labweave.founden.co/projects/rsv-rna-iastate) |
 | Test a simulated mechanism for how a bacterial fluoride channel works | [Montalvillo Ortega et al., Nature Communications, 2026](https://doi.org/10.1038/s41467-026-78935-6) | [Open request](https://labweave.founden.co/projects/fluc-channel-utdallas) |
+| Test machine-learned contacts that set Wnt signaling specificity | [Callahan et al., Communications Chemistry, 2026](https://doi.org/10.1038/s42004-026-02013-7) | [Open request](https://labweave.founden.co/projects/wnt-wls-ibm) |
+| Test a simulated disease mutation in a potassium channel | [AbuMaziad et al., Molecules, 2026](https://doi.org/10.3390/molecules31111842) | [Open request](https://labweave.founden.co/projects/girk-fh3-arizona) |
+| Test predicted miRNA controls of how brain myelin cells mature | [Barzegar et al., Cells, 2026](https://doi.org/10.3390/cells15151343) | [Open request](https://labweave.founden.co/projects/opc-mirna-jhu) |
+| Test a modeled probiotic role in the gut microbiome | [Scott et al., ISME Communications, 2026](https://doi.org/10.1093/ismeco/ycag077) | [Open request](https://labweave.founden.co/projects/fplautii-model-purdue) |
+| Confirm a bioinformatic signal for a cancer biomarker | [Chiriva-Internati et al., Discover Oncology, 2026](https://doi.org/10.1007/s12672-026-04931-3) | [Open request](https://labweave.founden.co/projects/lgals3-gi-mdanderson) |
 
 The authors' own words and the lab work each needs are in [`data/findings.json`](data/findings.json) (fields `authors_words` and `lab_work_needed`).
 
@@ -47,7 +52,7 @@ Core facilities that state on their own page that they take work from other inst
 
 | File | Rows |
 |---|---|
-| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 9 published findings awaiting lab validation |
+| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 14 published findings awaiting lab validation |
 | [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 12 US labs that take outside projects |
 
 ## Add a finding or a lab
