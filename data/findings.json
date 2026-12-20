@@ -208,5 +208,47 @@
     "doi": "https://doi.org/10.1093/bioadv/vbag119",
     "labweave_page": "https://labweave.founden.co/projects/lncrna-ddr-clemson",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "chromatin-peds-ucsf",
+    "request": "Test machine-learned chromatin hotspots in pediatric tumors",
+    "finding": "A machine-learning model predicts the 3D chromatin organization landscape across pediatric tumors, flagging hotspot loci and candidate causal variants.",
+    "authors_words": "Despite these limitations, our predictions serve to generate new, testable hypotheses about hotspot loci and candidate causal variants that can be evaluated in future laboratory studies.",
+    "lab_work_needed": "A genomics lab that can evaluate the flagged loci and variants experimentally, for example by chromatin conformation assays or variant functional testing in tumor models.",
+    "team": "Pollard Lab, Gladstone Institutes / UCSF",
+    "citation": "Gjoni et al., Scientific Reports, 2026",
+    "journal": "Scientific Reports",
+    "published": "2026-03-28",
+    "doi": "https://doi.org/10.1038/s41598-026-44925-3",
+    "labweave_page": "https://labweave.founden.co/projects/chromatin-peds-ucsf",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "ad-repurpose-msu",
+    "request": "Test computationally repurposed drugs for Alzheimer's targets",
+    "finding": "Using a sheaf-theoretic, population-scale analysis, the team computationally repurposes existing drugs toward Alzheimer's disease targets and nominates candidate compound-target interactions.",
+    "authors_words": "Although these compounds have not yet been experimentally validated for direct interaction with the specific targets proposed in this study, future AD-related investigations may reveal their therapeutic potential.",
+    "lab_work_needed": "A biochemistry or pharmacology lab that can test the nominated compound-target interactions, for example by binding and activity assays.",
+    "team": "Dickson Lab, Michigan State University",
+    "citation": "Cottrell et al., Journal of Medicinal Chemistry, 2026",
+    "journal": "Journal of Medicinal Chemistry",
+    "published": "2026-02-16",
+    "doi": "https://doi.org/10.1021/acs.jmedchem.5c02862",
+    "labweave_page": "https://labweave.founden.co/projects/ad-repurpose-msu",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "ccdc82-variant-umaryland",
+    "request": "Test a predicted loss-of-function brain-disorder gene variant",
+    "finding": "Computational analyses of a recurrent CCDC82 frameshift variant associated with a syndromic neurodevelopmental disorder predict that it causes loss of gene function.",
+    "authors_words": "Together, these computational analyses support the interpretation that the c.373del variant is likely to cause loss of CCDC82 function, although this predicted mechanism requires direct experimental validation",
+    "lab_work_needed": "A cell- or molecular-biology lab that can test the predicted loss of function, for example by expression and functional assays of the variant.",
+    "team": "Riazuddin Lab, University of Maryland School of Medicine",
+    "citation": "Akhter et al., Biochemistry and Biophysics Reports, 2026",
+    "journal": "Biochemistry and Biophysics Reports",
+    "published": "2026-09-01",
+    "doi": "https://doi.org/10.1016/j.bbrep.2026.102764",
+    "labweave_page": "https://labweave.founden.co/projects/ccdc82-variant-umaryland",
+    "last_verified": "2026-12-20"
   }
 ]

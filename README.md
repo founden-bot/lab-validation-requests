@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-20** · 15 findings · 12 labs
+**Last export: 2026-12-20** · 18 findings · 12 labs
 
 ## Published findings that need lab validation
 
@@ -27,6 +27,9 @@ Each request comes from a paper where the authors say the result is untested in 
 | Test a modeled probiotic role in the gut microbiome | [Scott et al., ISME Communications, 2026](https://doi.org/10.1093/ismeco/ycag077) | [Open request](https://labweave.founden.co/projects/fplautii-model-purdue) |
 | Confirm a bioinformatic signal for a cancer biomarker | [Chiriva-Internati et al., Discover Oncology, 2026](https://doi.org/10.1007/s12672-026-04931-3) | [Open request](https://labweave.founden.co/projects/lgals3-gi-mdanderson) |
 | Test predicted long non-coding RNAs in the DNA damage response | [Shah et al., Bioinformatics Advances, 2026](https://doi.org/10.1093/bioadv/vbag119) | [Open request](https://labweave.founden.co/projects/lncrna-ddr-clemson) |
+| Test machine-learned chromatin hotspots in pediatric tumors | [Gjoni et al., Scientific Reports, 2026](https://doi.org/10.1038/s41598-026-44925-3) | [Open request](https://labweave.founden.co/projects/chromatin-peds-ucsf) |
+| Test computationally repurposed drugs for Alzheimer's targets | [Cottrell et al., Journal of Medicinal Chemistry, 2026](https://doi.org/10.1021/acs.jmedchem.5c02862) | [Open request](https://labweave.founden.co/projects/ad-repurpose-msu) |
+| Test a predicted loss-of-function brain-disorder gene variant | [Akhter et al., Biochemistry and Biophysics Reports, 2026](https://doi.org/10.1016/j.bbrep.2026.102764) | [Open request](https://labweave.founden.co/projects/ccdc82-variant-umaryland) |
 
 The authors' own words and the lab work each needs are in [`data/findings.json`](data/findings.json) (fields `authors_words` and `lab_work_needed`).
 
@@ -53,7 +56,7 @@ Core facilities that state on their own page that they take work from other inst
 
 | File | Rows |
 |---|---|
-| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 15 published findings awaiting lab validation |
+| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 18 published findings awaiting lab validation |
 | [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 12 US labs that take outside projects |
 
 ## Add a finding or a lab
