@@ -462,5 +462,21 @@
     "authors_page": "https://labweave.founden.co/projects/hk1-gck-hba1c-wustl/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "cbd-omp-alasu",
+    "request": "Test a predicted antimicrobial binding against Salmonella proteins",
+    "finding": "Molecular docking predicts how cannabidiol binds the outer membrane proteins of Salmonella Typhimurium, nominating OmpX among several targets as a candidate antimicrobial interaction.",
+    "authors_words": "These values represent in silico predictions and require experimental pharmacokinetic and toxicity validation",
+    "lab_work_needed": "A microbiology or biochemistry lab that can test the predicted binding and antimicrobial effect, for example by binding assays and bacterial growth inhibition.",
+    "team": "Ajayi Lab, Alabama State University",
+    "citation": "Ajayi et al., Int. J. Mol. Sci., 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-09-16",
+    "doi": "https://doi.org/10.3390/ijms27188247",
+    "labweave_page": "https://labweave.founden.co/projects/cbd-omp-alasu",
+    "authors_page": "https://labweave.founden.co/projects/cbd-omp-alasu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]
