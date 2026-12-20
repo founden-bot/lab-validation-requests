@@ -702,5 +702,21 @@
     "authors_page": "https://labweave.founden.co/projects/trf-targets-rutgers/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "chemo-brain-network-uams",
+    "request": "Test predicted signaling changes behind chemo-related cognitive effects",
+    "finding": "A study of methotrexate-vincristine chemotherapy in juvenile mice links gut, microbiome and hippocampal changes to cognitive impairment, with a network analysis predicting the signaling changes involved.",
+    "authors_words": "The predicted signaling changes and functional associations require experimental validation and do not establish the occurrence of the disease states annotated within the network.",
+    "lab_work_needed": "A neuroscience or systems-biology lab that can test the network-predicted signaling changes, for example in brain or gut-brain models.",
+    "team": "Allen Lab, University of Arkansas for Medical Sciences",
+    "citation": "Stanton et al., Int. J. Mol. Sci., 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-11-26",
+    "doi": "https://doi.org/10.3390/ijms272310723",
+    "labweave_page": "https://labweave.founden.co/projects/chemo-brain-network-uams",
+    "authors_page": "https://labweave.founden.co/projects/chemo-brain-network-uams/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]
