@@ -478,5 +478,37 @@
     "authors_page": "https://labweave.founden.co/projects/cbd-omp-alasu/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-20"
+  },
+  {
+    "id": "pedhiv-dynamics-psu",
+    "request": "Test model-generated hypotheses about pediatric HIV dynamics",
+    "finding": "Mathematical models of within-host viral dynamics compare acute HIV infection with viral rebound after therapy in pediatric populations, generating hypotheses about the mechanisms of viral control.",
+    "authors_words": "Ultimately, while these findings offer translational insight into pediatric HIV, they primarily serve to generate new mechanistic hypotheses that require further experimental validation.",
+    "lab_work_needed": "A virology or immunology lab working with pediatric HIV models that can test the model-generated hypotheses, for example in longitudinal infection or rebound experiments.",
+    "team": "Conway Lab, Pennsylvania State University",
+    "citation": "Mainou et al., Viruses, 2026",
+    "journal": "Viruses",
+    "published": "2026-09-29",
+    "doi": "https://doi.org/10.3390/v18101076",
+    "labweave_page": "https://labweave.founden.co/projects/pedhiv-dynamics-psu",
+    "authors_page": "https://labweave.founden.co/projects/pedhiv-dynamics-psu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "sorghum-mapk-usda",
+    "request": "Test predicted functions of a sorghum kinase gene family",
+    "finding": "A genome-wide bioinformatic analysis identifies 19 sorghum MAPK genes and classifies them into five subfamilies, predicting the regulatory elements, interactions and structures of a crop stress-signaling pathway.",
+    "authors_words": "Similarly, the cis-regulatory element, transcription factor and protein structural analyses were based on computational predictions that require experimental validation.",
+    "lab_work_needed": "A plant molecular-biology lab that can test the predicted gene functions, for example by expression profiling under stress or targeted gene knockdown.",
+    "team": "Huang Lab, USDA Agricultural Research Service",
+    "citation": "Sadia et al., Plants, 2026",
+    "journal": "Plants",
+    "published": "2026-10-28",
+    "doi": "https://doi.org/10.3390/plants15213342",
+    "labweave_page": "https://labweave.founden.co/projects/sorghum-mapk-usda",
+    "authors_page": "https://labweave.founden.co/projects/sorghum-mapk-usda/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-20"
   }
 ]
