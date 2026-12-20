@@ -1,12 +1,10 @@
 # Lab validation requests: published findings that need a wet lab, and US labs that take outside projects
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25438029.svg)](https://doi.org/10.5281/zenodo.25438029)
-
 Computational biology keeps producing predictions (a structure from AlphaFold3, a binding affinity from a deep-learning model, a mechanism from molecular dynamics) whose own authors write that they still need to be tested in a lab. This repository lists those requests, with the authors' own words and the published record, beside US core facilities whose official pages invite projects from outside institutions.
 
 It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-20** · 26 findings · 12 labs
+**Last export: 2026-12-20** · 26 findings · 13 labs
 
 ## Published findings that need lab validation
 
@@ -49,6 +47,7 @@ Core facilities that state on their own page that they take work from other inst
 
 | Lab | Institution | State | Experiment types | Details |
 |---|---|---|---|---|
+| [Molecular Screening Shared Resource (MSSR)](https://www.mssr.ucla.edu/) | University of California, Los Angeles | CA | Compound & genetic screens, CRISPR cell models, Organoids & 3D models | [View on Labweave](https://labweave.founden.co/labs/ucla-mssr) |
 | [High-Throughput Screening (HTS) Core, Vanderbilt Institute of Chemical Biology](https://medschool.vanderbilt.edu/hts/) | Vanderbilt University | TN | Compound & genetic screens | [View on Labweave](https://labweave.founden.co/labs/vanderbilt-hts) |
 | [Yale hESC/iPSC Core (CRISPR/Cas9 genome editing)](https://research.yale.edu/cores/genome-editing-using-crisprcas9-technique) | Yale University | CT | CRISPR cell models | [View on Labweave](https://labweave.founden.co/labs/yale-stem-crispr) |
 | [High Throughput Screening Center (HTSC), WashU Medicine](https://htsc.wustl.edu/) | Washington University in St. Louis | MO | Compound & genetic screens | [View on Labweave](https://labweave.founden.co/labs/washu-htsc) |
@@ -67,18 +66,15 @@ Core facilities that state on their own page that they take work from other inst
 | File | Rows |
 |---|---|
 | [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 26 published findings awaiting lab validation |
-| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 12 US labs that take outside projects |
+| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 13 US labs that take outside projects |
 
 ## Add a finding or a lab
 
 - **You published a computational finding that needs a lab?** Post it as a project on [Labweave](https://labweave.founden.co/projects), or open an issue here with the DOI.
 - **Your lab or company runs experiments for outside clients?** See [how labs receive validation projects](https://labweave.founden.co/labs/for-providers).
+- **One of these papers is yours?** Its row's `authors_page` is where the authors confirm, correct or withdraw it, or ask labs to take it on. A withdrawn row leaves this dataset at the next refresh.
 - **Something here is out of date?** Open an issue. Rows are withdrawn automatically when their source changes.
 
 ## License
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quoted sentences are short excerpts from open-access papers, each attributed to its authors and linked to its DOI; the papers keep their own licenses.
-
-## How to cite
-
-Labweave (2026). *Published computational-biology findings awaiting independent wet-lab validation* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25438029
