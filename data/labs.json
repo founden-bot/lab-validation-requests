@@ -1,5 +1,20 @@
 [
   {
+    "id": "ucla-mssr",
+    "core": "Molecular Screening Shared Resource (MSSR)",
+    "institution": "University of California, Los Angeles",
+    "state": "CA",
+    "experiment_types": [
+      "Compound & genetic screens",
+      "CRISPR cell models",
+      "Organoids & 3D models"
+    ],
+    "services": "Runs chemical and genetic (CRISPR) screens, high-content and 3D imaging, and clonal knockout cell lines for academic and company labs.",
+    "official_page": "https://www.mssr.ucla.edu/",
+    "labweave_page": "https://labweave.founden.co/labs/ucla-mssr",
+    "last_verified": "2026-12-20"
+  },
+  {
     "id": "vanderbilt-hts",
     "core": "High-Throughput Screening (HTS) Core, Vanderbilt Institute of Chemical Biology",
     "institution": "Vanderbilt University",
