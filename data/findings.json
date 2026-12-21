@@ -1022,5 +1022,53 @@
     "authors_page": "https://labweave.founden.co/projects/af9-dissociation-uwm/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-21"
+  },
+  {
+    "id": "reprogramming-isoforms-umich",
+    "request": "Validate transcript isoforms in hematopoietic reprogramming",
+    "finding": "A transcriptomic map of direct reprogramming toward the hematopoietic lineage, resolving transcript isoforms whose functional roles are predicted from expression.",
+    "authors_words": "Importantly, the functional impact of individual isoforms cannot be inferred from transcriptomic data alone, and targeted experimental validation will be required to determine how specific isoforms contribute to reprogramming efficiency or the stability of a specific cell state.",
+    "lab_work_needed": "A stem-cell or hematopoiesis lab that can functionally test how specific transcript isoforms contribute to reprogramming.",
+    "team": "Muir Lab, University of Michigan",
+    "citation": "Cwycyshyn et al., iScience, 2026",
+    "journal": "iScience",
+    "published": "2026-08-25",
+    "doi": "https://doi.org/10.1016/j.isci.2026.117266",
+    "labweave_page": "https://labweave.founden.co/projects/reprogramming-isoforms-umich",
+    "authors_page": "https://labweave.founden.co/projects/reprogramming-isoforms-umich/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "syntaxin-clustering-miami",
+    "request": "Test a predicted membrane-fusion mechanism for Syntaxin-1",
+    "finding": "A computational and biophysical study of how lipid disorder and PIP2-regulated clustering of Syntaxin-1 JMD-TMD regions govern membrane fusion.",
+    "authors_words": "Such a mechanism may also help to explain previous observations linking Stx1A TMD palmitoylation to support spontaneous neurotransmitter release [28], although direct experimental validation will be required to establish the relationship between palmitoylation-dependent oligomer regulation and exocytotic activity.",
+    "lab_work_needed": "A membrane-biophysics or neuroscience lab that can experimentally test the predicted palmitoylation and clustering mechanism.",
+    "team": "An Lab, University of Miami",
+    "citation": "An et al., Int. J. Mol. Sci., 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-07-27",
+    "doi": "https://doi.org/10.3390/ijms27156673",
+    "labweave_page": "https://labweave.founden.co/projects/syntaxin-clustering-miami",
+    "authors_page": "https://labweave.founden.co/projects/syntaxin-clustering-miami/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "lung-keap1-selection-yale",
+    "request": "Test whether a transcriptional difference drives KEAP1 selection in lung cancer",
+    "finding": "A study of how tobacco smoke alters the evolutionary trajectory of lung adenocarcinoma, including selection for KEAP1 mutations.",
+    "authors_words": "Further computational and experimental validation will be required to determine whether this transcriptional difference contributes mechanistically to the strong selection for KEAP1 mutations in ES-LUAD.",
+    "lab_work_needed": "A cancer-genomics or lung-biology lab that can experimentally test whether the transcriptional difference drives KEAP1 selection.",
+    "team": "Townsend Lab, Yale University",
+    "citation": "Dasari et al., PLoS Genet., 2026",
+    "journal": "PLOS Genetics",
+    "published": "2026-12-17",
+    "doi": "https://doi.org/10.1371/journal.pgen.1012354",
+    "labweave_page": "https://labweave.founden.co/projects/lung-keap1-selection-yale",
+    "authors_page": "https://labweave.founden.co/projects/lung-keap1-selection-yale/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
   }
 ]
