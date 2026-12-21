@@ -926,5 +926,21 @@
     "authors_page": "https://labweave.founden.co/projects/masld-transcriptome-utrgv/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-21"
+  },
+  {
+    "id": "codonmoe-mrna-cmu",
+    "request": "Test mechanistic predictions from a codon mRNA language model",
+    "finding": "CodonMoE, a DNA language-model approach for codon-dependent mRNA prediction, yielding candidate biological interpretations.",
+    "authors_words": "However, these biological interpretations remain hypothetical and would require targeted experimental validation to confirm the underlying mechanisms.",
+    "lab_work_needed": "A molecular-biology lab that can run targeted experiments to confirm the predicted codon-dependent mRNA mechanisms.",
+    "team": "Kingsford Lab, Carnegie Mellon University",
+    "citation": "Du et al., Bioinformatics, 2026",
+    "journal": "Bioinformatics",
+    "published": "2026-05-09",
+    "doi": "https://doi.org/10.1093/bioinformatics/btag285",
+    "labweave_page": "https://labweave.founden.co/projects/codonmoe-mrna-cmu",
+    "authors_page": "https://labweave.founden.co/projects/codonmoe-mrna-cmu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
   }
 ]
