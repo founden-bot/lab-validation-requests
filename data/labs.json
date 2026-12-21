@@ -698,5 +698,31 @@
     "official_page": "https://med.stanford.edu/tktc.html",
     "labweave_page": "https://labweave.co/labs/stanford-tktc",
     "last_verified": "2026-12-21"
+  },
+  {
+    "id": "yale-comparative-pathology-research",
+    "core": "Comparative Pathology Research Core",
+    "institution": "Yale University",
+    "state": "CT",
+    "experiment_types": [
+      "Histology & IHC"
+    ],
+    "services": "Veterinary pathologist review of mouse models, with tissue processing, embedding, sectioning and H&E and special stains for outside research teams.",
+    "official_page": "https://research.yale.edu/cores/cpr",
+    "labweave_page": "https://labweave.co/labs/yale-comparative-pathology-research",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "uchicago-proteomics-platform",
+    "core": "Proteomics Platform (OSRF Core Facilities)",
+    "institution": "University of Chicago",
+    "state": "IL",
+    "experiment_types": [
+      "Proteomics & mass spec"
+    ],
+    "services": "Runs mass spectrometry proteomics, PTM enrichment and quantification for outside academic and commercial teams on Orbitrap instruments.",
+    "official_page": "https://proteomics.bsd.uchicago.edu/",
+    "labweave_page": "https://labweave.co/labs/uchicago-proteomics-platform",
+    "last_verified": "2026-12-21"
   }
 ]
