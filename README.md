@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 [Labweave](https://labweave.co) powers AI-accelerated research by connecting researchers and labs. This is its open data, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-21** · 72 findings · 63 labs · 145 published prices
+**Last export: 2026-12-21** · 72 findings · 63 labs · 146 published prices
 
 ## Published findings that need lab validation
 
@@ -159,7 +159,7 @@ Core facilities that state on their own page that they take work from other inst
 
 ## What these labs charge outside teams
 
-The prices 40 of these labs publish for investigators from other universities and for companies, as each lab's own rate page or rate sheet prints them (internal rates are left out). Labweave rechecks every amount against that page every six hours and drops a lab's prices when its page changes. The same prices, by kind of experiment, are on [Labweave](https://labweave.co/labs/prices). What they show (how much more companies and outside universities pay, and what the same experiment costs at different cores) is in [Labweave's analysis of these prices, read 21 December 2026](https://labweave.co/blog/what-core-facilities-charge-outside-teams).
+The prices 41 of these labs publish for investigators from other universities and for companies, as each lab's own rate page or rate sheet prints them (internal rates are left out). Labweave rechecks every amount against that page every six hours and drops a lab's prices when its page changes. The same prices, by kind of experiment, are on [Labweave](https://labweave.co/labs/prices). What they show (how much more companies and outside universities pay, and what the same experiment costs at different cores) is in [Labweave's analysis of these prices, read 21 December 2026](https://labweave.co/blog/what-core-facilities-charge-outside-teams).
 
 | Lab | Service | Unit | Other universities (USD) | Companies (USD) |
 |---|---|---|---|---|
@@ -308,6 +308,7 @@ The prices 40 of these labs publish for investigators from other universities an
 | [Cell Technologies and Engineering Core (CTEC)](https://labweave.co/labs/salk-ctec) | iPSC reprogramming + QC | per project | 14847 | 18559 |
 | [Cell Technologies and Engineering Core (CTEC)](https://labweave.co/labs/salk-ctec) | CRISPR design | per project | 760 | 950 |
 | [Cell Technologies and Engineering Core (CTEC)](https://labweave.co/labs/salk-ctec) | CRISPR genotyping | per sample | 38 | 48 |
+| [Greehey CCRI Xenograft & Cell-Lines Core](https://labweave.co/labs/uthscsa-greehey-xenograft) | Viably frozen or snap-frozen PDX tumor tissue | per tube | 350 |  |
 
 ## Data files
 
@@ -315,7 +316,7 @@ The prices 40 of these labs publish for investigators from other universities an
 |---|---|
 | [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 72 published findings awaiting lab validation |
 | [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 63 US labs that take outside projects |
-| [`data/prices.json`](data/prices.json) / [`data/prices.csv`](data/prices.csv) | 145 prices those labs publish for outside teams |
+| [`data/prices.json`](data/prices.json) / [`data/prices.csv`](data/prices.csv) | 146 prices those labs publish for outside teams |
 
 ## Add a finding or a lab
 

@@ -2028,5 +2028,19 @@
     "rate_page": "https://www.salk.edu/science/core-facilities/cell-technologies-and-engineering-core/scheduling-and-rates/",
     "labweave_page": "https://labweave.co/labs/salk-ctec",
     "last_verified": "2026-12-21"
+  },
+  {
+    "lab_id": "uthscsa-greehey-xenograft",
+    "core": "Greehey CCRI Xenograft & Cell-Lines Core",
+    "institution": "UT Health San Antonio (Greehey Children's Cancer Research Institute)",
+    "experiment_type": "Animal efficacy models",
+    "service": "Viably frozen or snap-frozen PDX tumor tissue",
+    "unit": "per tube",
+    "price_other_universities_usd": 350,
+    "price_companies_usd": "",
+    "rate_period": "",
+    "rate_page": "https://gccri.uthscsa.edu/services/pdx",
+    "labweave_page": "https://labweave.co/labs/uthscsa-greehey-xenograft",
+    "last_verified": "2026-12-21"
   }
 ]
