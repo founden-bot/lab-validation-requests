@@ -910,5 +910,21 @@
     "authors_page": "https://labweave.founden.co/projects/vte-proteome-etsu/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-21"
+  },
+  {
+    "id": "masld-transcriptome-utrgv",
+    "request": "Functionally validate a transcriptomic map of fatty-liver disease",
+    "finding": "A transcriptomic architecture of metabolic dysfunction-associated steatotic liver disease (MASLD) from a scalable human cell model, mapping associated genes.",
+    "authors_words": "While these in vitro findings await functional validation and validation against organismal phenotypes, this scalable human model provides a high-resolution genetic map of MASLD-associated steatosis risk for targeted therapeutic discovery.",
+    "lab_work_needed": "A liver-biology or metabolism lab that can run functional assays and organismal models to validate the mapped genes.",
+    "team": "Kumar Lab, University of Texas Rio Grande Valley",
+    "citation": "Kumar et al., Cells, 2026",
+    "journal": "Cells",
+    "published": "2026-09-01",
+    "doi": "https://doi.org/10.3390/cells15171592",
+    "labweave_page": "https://labweave.founden.co/projects/masld-transcriptome-utrgv",
+    "authors_page": "https://labweave.founden.co/projects/masld-transcriptome-utrgv/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
   }
 ]
