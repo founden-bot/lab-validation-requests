@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 It is open data from [Labweave](https://labweave.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-21** · 72 findings · 39 labs · 57 published prices
+**Last export: 2026-12-21** · 72 findings · 52 labs · 106 published prices
 
 ## Published findings that need lab validation
 
@@ -132,10 +132,23 @@ Core facilities that state on their own page that they take work from other inst
 | [Biotechnology Center Mass Spectrometry Core Facility](https://biotech.wisc.edu/services/massspec) | University of Wisconsin-Madison | WI | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/uwisc-biotech-mass-spec) |
 | [Center for Metabolomics and Mass Spectrometry](https://masspec.scripps.edu/) | Scripps Research | CA | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/scripps-metabolomics-mass-spec) |
 | [Proteomics Shared Resource](https://www.ohsu.edu/proteomics-shared-resource) | Oregon Health & Science University | OR | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/ohsu-proteomics) |
+| [Translational Pathology](https://www.fredhutch.org/en/research/divisions/translational-science-and-therapeutics-division/translational-pathology/rates-scheduling.html) | Fred Hutchinson Cancer Center | WA | Spatial & multiplex imaging | [View on Labweave](https://labweave.co/labs/fredhutch-translational-pathology) |
+| [Tumor Cartography Core](https://www.hcc.harvard.edu/research-support/core-facilities/tumor-cartography-core) | Harvard Cancer Consortium (Mass General Brigham Cancer Institute) | MA | Spatial & multiplex imaging, Histology & IHC | [View on Labweave](https://labweave.co/labs/harvard-tumor-cartography-core) |
+| [Emory Stem Cell and Organoids Core](https://www.cores.emory.edu/escc/services/index.html) | Emory University | GA | CRISPR cell models, Organoids & 3D models | [View on Labweave](https://labweave.co/labs/emory-stem-cell-organoids) |
+| [Cellular Screening Center](https://voices.uchicago.edu/cscenter/) | University of Chicago | IL | Compound & genetic screens | [View on Labweave](https://labweave.co/labs/uchicago-cellular-screening-center) |
+| [High-Throughput Screening @ The Nucleus](https://med.stanford.edu/htbc.html) | Stanford University | CA | Compound & genetic screens | [View on Labweave](https://labweave.co/labs/stanford-hts-nucleus) |
+| [Mass Spectrometry Core](https://cores.research.utdallas.edu/mass-spec-core/) | The University of Texas at Dallas | TX | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/utdallas-mass-spec) |
+| [Mass Spectrometry & Proteomics Facility](https://massspec.nd.edu/sample-submission/) | University of Notre Dame | IN | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/nd-mass-spec-proteomics) |
+| [Proteomics & Metabolomics Shared Resource](https://www.fredhutch.org/en/research/shared-resources/core-facilities/proteomics-metabolomics/rates-scheduling.html) | Fred Hutchinson Cancer Center | WA | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/fredhutch-proteomics-metabolomics) |
+| [Keck Mass Spectrometry & Proteomics Resource](https://medicine.yale.edu/keck/proteomics/servicesfees) | Yale University | CT | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/yale-keck-ms-proteomics) |
+| [QB3 Genomics](https://qb3.berkeley.edu/facility/qb3-genomics/) | University of California, Berkeley | CA | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/berkeley-qb3-genomics) |
+| [Arizona Genetics Core](https://cores.arizona.edu/facilities/azgc) | University of Arizona | AZ | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/arizona-genetics-core) |
+| [Georgia Genomics and Bioinformatics Core](https://dna.uga.edu/) | University of Georgia | GA | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/uga-genomics-bioinformatics-core) |
+| [Genomics and Cell Characterization Core Facility](https://gc3f.uoregon.edu/) | University of Oregon | OR | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/uoregon-gc3f-genomics) |
 
 ## What these labs charge outside teams
 
-The prices 16 of these labs publish for investigators from other universities and for companies, as each lab's own rate page or rate sheet prints them (internal rates are left out). Labweave rechecks every amount against that page every six hours and drops a lab's prices when its page changes. The same prices, by kind of experiment, are on [Labweave](https://labweave.co/labs/prices).
+The prices 29 of these labs publish for investigators from other universities and for companies, as each lab's own rate page or rate sheet prints them (internal rates are left out). Labweave rechecks every amount against that page every six hours and drops a lab's prices when its page changes. The same prices, by kind of experiment, are on [Labweave](https://labweave.co/labs/prices).
 
 | Lab | Service | Unit | Other universities (USD) | Companies (USD) |
 |---|---|---|---|---|
@@ -196,14 +209,63 @@ The prices 16 of these labs publish for investigators from other universities an
 | [Center for Metabolomics and Mass Spectrometry](https://labweave.co/labs/scripps-metabolomics-mass-spec) | Protein identification (LC-MS/MS) | per sample | 500 | 625 |
 | [Center for Metabolomics and Mass Spectrometry](https://labweave.co/labs/scripps-metabolomics-mass-spec) | PTM analysis (LC-MS/MS) | per sample | 700 | 875 |
 | [Center for Metabolomics and Mass Spectrometry](https://labweave.co/labs/scripps-metabolomics-mass-spec) | LC-MS, standard work | per sample | 150 | 200 |
+| [Translational Pathology](https://labweave.co/labs/fredhutch-translational-pathology) | CODEX stain base charge | per project | 2065.23 | 2346.86 |
+| [Translational Pathology](https://labweave.co/labs/fredhutch-translational-pathology) | CODEX antibody | per antibody | 106.7 | 121.25 |
+| [Translational Pathology](https://labweave.co/labs/fredhutch-translational-pathology) | CODEX image segmentation | each | 113.7 | 129.21 |
+| [Translational Pathology](https://labweave.co/labs/fredhutch-translational-pathology) | Panel optimization base charge | per project | 4091.13 | 4649.01 |
+| [Tumor Cartography Core](https://labweave.co/labs/harvard-tumor-cartography-core) | Tier 1 chromogenic IHC stain | per slide | 169.92 | 206.5 |
+| [Tumor Cartography Core](https://labweave.co/labs/harvard-tumor-cartography-core) | Tier 2 fluorescent IHC, high-plex (4-6 Abs) | per slide | 324 | 393.75 |
+| [Tumor Cartography Core](https://labweave.co/labs/harvard-tumor-cartography-core) | Nanostring GeoMx (WTA) | per run | 21600 | 26250 |
+| [Tumor Cartography Core](https://labweave.co/labs/harvard-tumor-cartography-core) | 10X Xenium | per run | 33840 | 41125 |
+| [Emory Stem Cell and Organoids Core](https://labweave.co/labs/emory-stem-cell-organoids) | KO iPSC line (gene editing in human iPSC) | per line | 6276 |  |
+| [Emory Stem Cell and Organoids Core](https://labweave.co/labs/emory-stem-cell-organoids) | Knock-in point mutation iPSC line | per line | 6083 |  |
+| [Emory Stem Cell and Organoids Core](https://labweave.co/labs/emory-stem-cell-organoids) | iPSC to cerebral organoids (generation) | per generation | 1888 |  |
+| [Emory Stem Cell and Organoids Core](https://labweave.co/labs/emory-stem-cell-organoids) | Biopsy derived intestinal organoids | per service | 5225 |  |
+| [Cellular Screening Center](https://labweave.co/labs/uchicago-cellular-screening-center) | 384-well cell plate screened | per plate | 47.97 | 56.97 |
+| [Cellular Screening Center](https://labweave.co/labs/uchicago-cellular-screening-center) | 96-well cell plate screened | per plate | 25.6 | 30.39 |
+| [Cellular Screening Center](https://labweave.co/labs/uchicago-cellular-screening-center) | Janus liquid handler | per hour | 255.72 | 303.9 |
+| [Cellular Screening Center](https://labweave.co/labs/uchicago-cellular-screening-center) | IncuCyte SX5 live-cell imaging, daily rate | per day | 159.83 | 189.95 |
+| [High-Throughput Screening @ The Nucleus](https://labweave.co/labs/stanford-hts-nucleus) | Automation tech screening fee (compound screen) | per screen | 4000 | 6000 |
+| [High-Throughput Screening @ The Nucleus](https://labweave.co/labs/stanford-hts-nucleus) | Database fee | per screen | 4500 | 6750 |
+| [High-Throughput Screening @ The Nucleus](https://labweave.co/labs/stanford-hts-nucleus) | ImageXpress Micro Confocal | per hour | 64 | 96 |
+| [High-Throughput Screening @ The Nucleus](https://labweave.co/labs/stanford-hts-nucleus) | Assay development scientist | per hour | 125 | 250 |
+| [Mass Spectrometry Core](https://labweave.co/labs/utdallas-mass-spec) | Proteomics without sample preparation | per sample | 154 | 197 |
+| [Mass Spectrometry Core](https://labweave.co/labs/utdallas-mass-spec) | Data analysis service | per hour | 103 | 131 |
+| [Mass Spectrometry Core](https://labweave.co/labs/utdallas-mass-spec) | DESI MSI, 1 cm2 at 150 um | per tissue section | 247 | 316 |
+| [Mass Spectrometry & Proteomics Facility](https://labweave.co/labs/nd-mass-spec-proteomics) | Thermo Q Exactive HF instrument time | per hour | 292 | 376 |
+| [Mass Spectrometry & Proteomics Facility](https://labweave.co/labs/nd-mass-spec-proteomics) | Bruker timsTOF Pro instrument time | per hour | 514 | 530 |
+| [Mass Spectrometry & Proteomics Facility](https://labweave.co/labs/nd-mass-spec-proteomics) | Labor for sample prep and data analysis | per hour | 100 | 100 |
+| [Proteomics & Metabolomics Shared Resource](https://labweave.co/labs/fredhutch-proteomics-metabolomics) | Orbitrap Eclipse instrument time | per hour | 224.45 | 266.61 |
+| [Proteomics & Metabolomics Shared Resource](https://labweave.co/labs/fredhutch-proteomics-metabolomics) | Sample prep | each | 81.6 | 104.29 |
+| [Proteomics & Metabolomics Shared Resource](https://labweave.co/labs/fredhutch-proteomics-metabolomics) | Data analysis | per hour | 159.82 | 193.64 |
+| [Keck Mass Spectrometry & Proteomics Resource](https://labweave.co/labs/yale-keck-ms-proteomics) | LC-MS/MS, medium gradient | per injection | 190 |  |
+| [Keck Mass Spectrometry & Proteomics Resource](https://labweave.co/labs/yale-keck-ms-proteomics) | Sample prep, trypsin | per sample | 90 |  |
+| [Keck Mass Spectrometry & Proteomics Resource](https://labweave.co/labs/yale-keck-ms-proteomics) | Data analysis, protein quantitation | per set | 1531 |  |
+| [QB3 Genomics](https://labweave.co/labs/berkeley-qb3-genomics) | DNAseq by the sample (prep + 150PE data) | per sample | 175 | 175 |
+| [QB3 Genomics](https://labweave.co/labs/berkeley-qb3-genomics) | RNAseq poly-A (prep + 150PE data) | per sample | 236 | 236 |
+| [QB3 Genomics](https://labweave.co/labs/berkeley-qb3-genomics) | 10x 3' library gel bead kit v2 | per sample | 2300 | 2300 |
+| [QB3 Genomics](https://labweave.co/labs/berkeley-qb3-genomics) | 10x single cell chip | per sample | 506 | 506 |
+| [QB3 Genomics](https://labweave.co/labs/berkeley-qb3-genomics) | mRNA library prep only (oligo-dT) | per sample | 173 | 173 |
+| [Arizona Genetics Core](https://labweave.co/labs/arizona-genetics-core) | NGS library prep, complex | per sample | 192 | 240 |
+| [Arizona Genetics Core](https://labweave.co/labs/arizona-genetics-core) | NGS library prep, standard | each | 132 | 165 |
+| [Arizona Genetics Core](https://labweave.co/labs/arizona-genetics-core) | NextSeq550 run (flow cell not included) | per run | 360 | 450 |
+| [Arizona Genetics Core](https://labweave.co/labs/arizona-genetics-core) | Low volume DNA (Sanger) sequencing | per sample | 7.5 | 9.38 |
+| [Georgia Genomics and Bioinformatics Core](https://labweave.co/labs/uga-genomics-bioinformatics-core) | MiSeq v3 flow cell, 150 cycles | per run | 1503 | 1592 |
+| [Georgia Genomics and Bioinformatics Core](https://labweave.co/labs/uga-genomics-bioinformatics-core) | NextSeq 2000 P1 flow cell, 100 cycles | per run | 1454 | 1540 |
+| [Georgia Genomics and Bioinformatics Core](https://labweave.co/labs/uga-genomics-bioinformatics-core) | Library pooling, 2 to 24 samples | per pool | 74.5 | 78.75 |
+| [Georgia Genomics and Bioinformatics Core](https://labweave.co/labs/uga-genomics-bioinformatics-core) | Pre-sequencing QC (Qubit, FA, Kapa) | per library | 149 | 158 |
+| [Genomics and Cell Characterization Core Facility](https://labweave.co/labs/uoregon-gc3f-genomics) | NextSeq 2000 P2 flow cell, 100 cycle | per run | 2449 | 2449 |
+| [Genomics and Cell Characterization Core Facility](https://labweave.co/labs/uoregon-gc3f-genomics) | NovaSeq 6000 SP, 300 cycle | per run | 3158 | 3158 |
+| [Genomics and Cell Characterization Core Facility](https://labweave.co/labs/uoregon-gc3f-genomics) | Stranded RNAseq library prep | per sample | 255 | 255 |
+| [Genomics and Cell Characterization Core Facility](https://labweave.co/labs/uoregon-gc3f-genomics) | Automated whole genome shotgun library prep | per sample | 33 | 33 |
 
 ## Data files
 
 | File | Rows |
 |---|---|
 | [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 72 published findings awaiting lab validation |
-| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 39 US labs that take outside projects |
-| [`data/prices.json`](data/prices.json) / [`data/prices.csv`](data/prices.csv) | 57 prices those labs publish for outside teams |
+| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 52 US labs that take outside projects |
+| [`data/prices.json`](data/prices.json) / [`data/prices.csv`](data/prices.csv) | 106 prices those labs publish for outside teams |
 
 ## Add a finding or a lab
 

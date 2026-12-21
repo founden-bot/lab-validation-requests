@@ -514,5 +514,176 @@
     "official_page": "https://www.ohsu.edu/proteomics-shared-resource",
     "labweave_page": "https://labweave.co/labs/ohsu-proteomics",
     "last_verified": "2026-12-21"
+  },
+  {
+    "id": "fredhutch-translational-pathology",
+    "core": "Translational Pathology",
+    "institution": "Fred Hutchinson Cancer Center",
+    "state": "WA",
+    "experiment_types": [
+      "Spatial & multiplex imaging"
+    ],
+    "services": "Runs high-plex PhenoCycler (CODEX) tissue staining, segmentation and image analysis for outside academic and industry teams.",
+    "official_page": "https://www.fredhutch.org/en/research/divisions/translational-science-and-therapeutics-division/translational-pathology/rates-scheduling.html",
+    "labweave_page": "https://labweave.co/labs/fredhutch-translational-pathology",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "harvard-tumor-cartography-core",
+    "core": "Tumor Cartography Core",
+    "institution": "Harvard Cancer Consortium (Mass General Brigham Cancer Institute)",
+    "state": "MA",
+    "experiment_types": [
+      "Spatial & multiplex imaging",
+      "Histology & IHC"
+    ],
+    "services": "Runs multiplex IHC and RNA staining, GeoMx, CosMx and Xenium spatial runs, and image analysis for outside academic and industry teams.",
+    "official_page": "https://www.hcc.harvard.edu/research-support/core-facilities/tumor-cartography-core",
+    "labweave_page": "https://labweave.co/labs/harvard-tumor-cartography-core",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "emory-stem-cell-organoids",
+    "core": "Emory Stem Cell and Organoids Core",
+    "institution": "Emory University",
+    "state": "GA",
+    "experiment_types": [
+      "CRISPR cell models",
+      "Organoids & 3D models"
+    ],
+    "services": "Reprograms patient cells to iPSCs, edits them with CRISPR, and builds brain, lung, liver and intestinal organoids for outside labs.",
+    "official_page": "https://www.cores.emory.edu/escc/services/index.html",
+    "labweave_page": "https://labweave.co/labs/emory-stem-cell-organoids",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "uchicago-cellular-screening-center",
+    "core": "Cellular Screening Center",
+    "institution": "University of Chicago",
+    "state": "IL",
+    "experiment_types": [
+      "Compound & genetic screens"
+    ],
+    "services": "Runs high throughput small molecule and siRNA screens with live-cell imaging for academic and commercial labs around Chicago.",
+    "official_page": "https://voices.uchicago.edu/cscenter/",
+    "labweave_page": "https://labweave.co/labs/uchicago-cellular-screening-center",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "stanford-hts-nucleus",
+    "core": "High-Throughput Screening @ The Nucleus",
+    "institution": "Stanford University",
+    "state": "CA",
+    "experiment_types": [
+      "Compound & genetic screens"
+    ],
+    "services": "Runs automated compound and whole genome siRNA screens and high-content imaging for outside academic and for-profit teams.",
+    "official_page": "https://med.stanford.edu/htbc.html",
+    "labweave_page": "https://labweave.co/labs/stanford-hts-nucleus",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "utdallas-mass-spec",
+    "core": "Mass Spectrometry Core",
+    "institution": "The University of Texas at Dallas",
+    "state": "TX",
+    "experiment_types": [
+      "Proteomics & mass spec"
+    ],
+    "services": "Runs proteomics, GC-MS, MALDI and DESI mass spectrometry imaging for outside academic and industry teams.",
+    "official_page": "https://cores.research.utdallas.edu/mass-spec-core/",
+    "labweave_page": "https://labweave.co/labs/utdallas-mass-spec",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "nd-mass-spec-proteomics",
+    "core": "Mass Spectrometry & Proteomics Facility",
+    "institution": "University of Notre Dame",
+    "state": "IN",
+    "experiment_types": [
+      "Proteomics & mass spec"
+    ],
+    "services": "Runs small and large molecule mass spectrometry and bottom-up proteomics on Orbitrap, timsTOF and triple quad systems for outside academic and commercial users.",
+    "official_page": "https://massspec.nd.edu/sample-submission/",
+    "labweave_page": "https://labweave.co/labs/nd-mass-spec-proteomics",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "fredhutch-proteomics-metabolomics",
+    "core": "Proteomics & Metabolomics Shared Resource",
+    "institution": "Fred Hutchinson Cancer Center",
+    "state": "WA",
+    "experiment_types": [
+      "Proteomics & mass spec"
+    ],
+    "services": "Staff-run Orbitrap proteomics and LC-MS metabolomics with sample prep and data analysis for external institutions and companies.",
+    "official_page": "https://www.fredhutch.org/en/research/shared-resources/core-facilities/proteomics-metabolomics/rates-scheduling.html",
+    "labweave_page": "https://labweave.co/labs/fredhutch-proteomics-metabolomics",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "yale-keck-ms-proteomics",
+    "core": "Keck Mass Spectrometry & Proteomics Resource",
+    "institution": "Yale University",
+    "state": "CT",
+    "experiment_types": [
+      "Proteomics & mass spec"
+    ],
+    "services": "Fee-for-service proteomics and small molecule mass spectrometry with sample prep, LC-MS/MS and data analysis for external researchers.",
+    "official_page": "https://medicine.yale.edu/keck/proteomics/servicesfees",
+    "labweave_page": "https://labweave.co/labs/yale-keck-ms-proteomics",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "berkeley-qb3-genomics",
+    "core": "QB3 Genomics",
+    "institution": "University of California, Berkeley",
+    "state": "CA",
+    "experiment_types": [
+      "Single-cell & sequencing"
+    ],
+    "services": "Illumina, PacBio and 10x single cell library prep and sequencing for outside academic and industry teams.",
+    "official_page": "https://qb3.berkeley.edu/facility/qb3-genomics/",
+    "labweave_page": "https://labweave.co/labs/berkeley-qb3-genomics",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "arizona-genetics-core",
+    "core": "Arizona Genetics Core",
+    "institution": "University of Arizona",
+    "state": "AZ",
+    "experiment_types": [
+      "Single-cell & sequencing"
+    ],
+    "services": "NGS library prep, NextSeq and AVITI runs, Sanger sequencing and genotyping with separate academic and industry rates.",
+    "official_page": "https://cores.arizona.edu/facilities/azgc",
+    "labweave_page": "https://labweave.co/labs/arizona-genetics-core",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "uga-genomics-bioinformatics-core",
+    "core": "Georgia Genomics and Bioinformatics Core",
+    "institution": "University of Georgia",
+    "state": "GA",
+    "experiment_types": [
+      "Single-cell & sequencing"
+    ],
+    "services": "Sample QC, library prep, Illumina MiSeq and NextSeq sequencing and bioinformatics for university, non-profit and industry researchers.",
+    "official_page": "https://dna.uga.edu/",
+    "labweave_page": "https://labweave.co/labs/uga-genomics-bioinformatics-core",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "uoregon-gc3f-genomics",
+    "core": "Genomics and Cell Characterization Core Facility",
+    "institution": "University of Oregon",
+    "state": "OR",
+    "experiment_types": [
+      "Single-cell & sequencing"
+    ],
+    "services": "Extraction, library prep and Illumina or PacBio sequencing for off-campus academic and industry users at internal and external rates.",
+    "official_page": "https://gc3f.uoregon.edu/",
+    "labweave_page": "https://labweave.co/labs/uoregon-gc3f-genomics",
+    "last_verified": "2026-12-21"
   }
 ]
