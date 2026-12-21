@@ -170,7 +170,7 @@
     "services": "Runs histology and immunohistochemistry: processing, sectioning, routine and special stains, and slide scanning.",
     "official_page": "https://www.hss.edu/histopathology-core.asp",
     "labweave_page": "https://labweave.founden.co/labs/hss-histopath",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "ku-hts-lab",
@@ -183,7 +183,7 @@
     "services": "Fee-for-service biochemical and cell-based compound screens from assay development to hit confirmation, using a library of nearly 400,000 small molecules.",
     "official_page": "https://hts.ku.edu/about",
     "labweave_page": "https://labweave.founden.co/labs/ku-hts-lab",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "uw-iscrm-quellos-hts",
@@ -196,7 +196,7 @@
     "services": "Automated RNAi loss-of-function and chemical screens on cells or biochemical targets, including screens of client-supplied compound collections.",
     "official_page": "https://iscrm.uw.edu/research/core-resources/quellos-high-throughput-screening-core/",
     "labweave_page": "https://labweave.founden.co/labs/uw-iscrm-quellos-hts",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "utsw-simmons-hts",
@@ -210,7 +210,7 @@
     "services": "Chemical screens of a roughly 390,000-compound library plus genome-wide siRNA, arrayed CRISPR and pooled CRISPR screens, with hit follow-up.",
     "official_page": "https://www.utsouthwestern.edu/departments/simmons/research/shared-resources/high-throughput-screening.html",
     "labweave_page": "https://labweave.founden.co/labs/utsw-simmons-hts",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "dartmouth-gmbsr-crispr",
@@ -223,7 +223,7 @@
     "services": "Designs, clones and sequence-verifies custom pooled CRISPR guide libraries for focused screens, with a quote for outside users.",
     "official_page": "https://geiselmed.dartmouth.edu/gsr/custom-crispr-library/",
     "labweave_page": "https://labweave.founden.co/labs/dartmouth-gmbsr-crispr",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "utsw-histo-pathology-core",
@@ -237,7 +237,7 @@
     "services": "Fee-for-service research histology, IHC, tissue microarrays, spatial transcriptomics and proteomics, with pathologist consultation, for academic and pharma clients.",
     "official_page": "https://www.utsouthwestern.edu/research/core-facilities/histo-pathology/",
     "labweave_page": "https://labweave.founden.co/labs/utsw-histo-pathology-core",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "fredhutch-experimental-histopathology",
@@ -251,7 +251,7 @@
     "services": "Histology, IHC/ISH, up to 8-plex Opal multiplex, digital pathology and Xenium, CosMx, Visium and GeoMx spatial biology for internal and external investigators.",
     "official_page": "https://www.fredhutch.org/en/research/shared-resources/core-facilities/experimental-histopathology.html",
     "labweave_page": "https://labweave.founden.co/labs/fredhutch-experimental-histopathology",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "emory-winship-cancer-tissue-pathology",
@@ -265,7 +265,7 @@
     "services": "Winship's pathology core runs histology, chromogenic IHC, multiplex immunofluorescence, whole-slide scanning and HALO image analysis, open to investigators from other institutions.",
     "official_page": "https://winshipcancer.emory.edu/research/shared-resources/cancer-tissue-pathology.php",
     "labweave_page": "https://labweave.founden.co/labs/emory-winship-cancer-tissue-pathology",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "utdallas-imaging-histology-core",
@@ -278,7 +278,7 @@
     "services": "Tissue processing, embedding, sectioning and slide preparation alongside confocal, multiphoton and slide-scanner imaging, available to external users.",
     "official_page": "https://cores.research.utdallas.edu/imaging-and-histology-core",
     "labweave_page": "https://labweave.founden.co/labs/utdallas-imaging-histology-core",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "mmri-histology-core",
@@ -291,7 +291,7 @@
     "services": "Full-service histology at a nonprofit research institute: processing, special stains, immunohistochemistry and fluorescence staining, open to external organizations.",
     "official_page": "https://www.mmri.edu/histology-core/",
     "labweave_page": "https://labweave.founden.co/labs/mmri-histology-core",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "ummc-physiology-histology-core",
@@ -304,7 +304,7 @@
     "services": "Fee-for-service paraffin and frozen histology, special stains, manual and automated IHC and image analysis for external investigators via iLab.",
     "official_page": "https://umc.edu/som/Departments%20and%20Offices/SOM%20Departments/Physiology/Research/Core-Facilities/Histology%20Core/Histology-Core1.html",
     "labweave_page": "https://labweave.founden.co/labs/ummc-physiology-histology-core",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "mdanderson-advanced-spatial-genomics-core",
@@ -317,7 +317,7 @@
     "services": "CPRIT-funded spatial transcriptomics and genomics core offering tissue processing, slide imaging and spatial data analysis to Texas cancer researchers.",
     "official_page": "https://www.mdanderson.org/research/research-resources/core-facilities/advanced-spatial-genomics-core.html",
     "labweave_page": "https://labweave.founden.co/labs/mdanderson-advanced-spatial-genomics-core",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "bu-spatial-biology-core",
@@ -330,7 +330,7 @@
     "services": "Visium CytAssist spatial transcriptomics and imaging mass cytometry (40+ markers) with consultation, with posted rates for external academic and non-academic PIs.",
     "official_page": "https://www.bumc.bu.edu/camed/research-impact/cores/spatial-biology-core",
     "labweave_page": "https://labweave.founden.co/labs/bu-spatial-biology-core",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "uthscsa-greehey-xenograft",
@@ -343,7 +343,7 @@
     "services": "Pediatric PDX biobank plus mouse efficacy, toxicity and PK/PD studies of single agents and combinations for academic and pharma clients.",
     "official_page": "https://gccri.uthscsa.edu/services/pdx",
     "labweave_page": "https://labweave.founden.co/labs/uthscsa-greehey-xenograft",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "utah-huntsman-pcm",
@@ -357,7 +357,7 @@
     "services": "Repository of patient-derived xenografts and organoids, with PDX and PDO drug-treatment studies run on request for outside academic groups.",
     "official_page": "https://uofuhealth.utah.edu/huntsman/shared-resources/preclinical-cancer-models/xenograft",
     "labweave_page": "https://labweave.founden.co/labs/utah-huntsman-pcm",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "emory-winship-animal-models",
@@ -370,7 +370,7 @@
     "services": "Genetically engineered mouse models, patient-derived xenografts and preclinical imaging for cancer studies, open to investigators from other institutions.",
     "official_page": "https://winshipcancer.emory.edu/research/shared-resources/cancer-animal-models.php",
     "labweave_page": "https://labweave.founden.co/labs/emory-winship-animal-models",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "weillcornell-htoc",
@@ -383,7 +383,7 @@
     "services": "Fee-for-service hPSC-derived and primary tissue-derived organoids with consultation on setting up organoid systems, open to external users.",
     "official_page": "https://zhoulab.weill.cornell.edu/node/107",
     "labweave_page": "https://labweave.founden.co/labs/weillcornell-htoc",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "northwestern-nuseq",
@@ -396,7 +396,7 @@
     "services": "Next-generation sequencing core covering bulk and single-cell sequencing for Northwestern and outside academic and commercial groups.",
     "official_page": "https://www.cgm.northwestern.edu/cores/nuseq/",
     "labweave_page": "https://labweave.founden.co/labs/northwestern-nuseq",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "umass-boston-genomics",
@@ -409,7 +409,7 @@
     "services": "Fee-for-service genomics core offering Illumina sequencing and library prep from DNA, RNA or single cell suspensions.",
     "official_page": "https://www.umb.edu/genomicscore/",
     "labweave_page": "https://labweave.founden.co/labs/umass-boston-genomics",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "iowastate-dna-facility",
@@ -422,7 +422,7 @@
     "services": "Sanger and Illumina short- and long-read sequencing, library prep and nucleic acid analysis for academic and company clients.",
     "official_page": "https://www.dna.iastate.edu/",
     "labweave_page": "https://labweave.founden.co/labs/iowastate-dna-facility",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "mgh-dna-core",
@@ -435,7 +435,7 @@
     "services": "Sequencing core for Sanger, next-generation, plasmid, amplicon and CRISPR validation sequencing, open to outside academic and commercial users.",
     "official_page": "https://dnacore.mgh.harvard.edu/new-cgi-bin/site/pages/index.jsp",
     "labweave_page": "https://labweave.founden.co/labs/mgh-dna-core",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "bu-proteomics-service-center",
@@ -448,7 +448,7 @@
     "services": "Label-free and multiplexed proteomics, glycoproteomics and spatial proteomics for BU and external investigators.",
     "official_page": "https://www.bumc.bu.edu/camed/research-impact/cores/proteomics/",
     "labweave_page": "https://labweave.founden.co/labs/bu-proteomics-service-center",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "sbp-proteomics",
@@ -461,7 +461,7 @@
     "services": "Orbitrap-based proteomics with Seer plasma profiling, offered fee-for-service to outside non-profits and companies.",
     "official_page": "https://sbpdiscovery.org/research/shared-resources/proteomics/",
     "labweave_page": "https://labweave.founden.co/labs/sbp-proteomics",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "utmb-mass-spec",
@@ -474,7 +474,7 @@
     "services": "Mass spectrometry service for protein characterization, proteomics, lipidomics and metabolomics for UTMB and external users.",
     "official_page": "https://www.utmb.edu/MSF",
     "labweave_page": "https://labweave.founden.co/labs/utmb-mass-spec",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "uwisc-biotech-mass-spec",
@@ -487,7 +487,7 @@
     "services": "LC/MS and MS/MS core for peptide mapping, sequencing and quantification, taking samples from other academic institutions and industry.",
     "official_page": "https://biotech.wisc.edu/services/massspec",
     "labweave_page": "https://labweave.founden.co/labs/uwisc-biotech-mass-spec",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "scripps-metabolomics-mass-spec",
@@ -500,7 +500,7 @@
     "services": "Metabolomics and mass spectrometry center behind XCMS and METLIN, offering LC/MS, GC/MS, MALDI and proteomics services.",
     "official_page": "https://masspec.scripps.edu/",
     "labweave_page": "https://labweave.founden.co/labs/scripps-metabolomics-mass-spec",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   },
   {
     "id": "ohsu-proteomics",
@@ -513,6 +513,6 @@
     "services": "LC-MS/MS protein identification, quantitative proteomics and PTM analysis for OHSU collaborators and external clients.",
     "official_page": "https://www.ohsu.edu/proteomics-shared-resource",
     "labweave_page": "https://labweave.founden.co/labs/ohsu-proteomics",
-    "last_verified": "2026-12-20"
+    "last_verified": "2026-12-21"
   }
 ]
