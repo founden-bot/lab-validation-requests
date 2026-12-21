@@ -1188,5 +1188,39 @@
     "authors_page": "https://labweave.founden.co/projects/lncpndeep-umich/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-21"
+  },
+  {
+    "id": "ethanol-adam17-gbm-shu",
+    "request": "Test the predicted ethanol-ADAM17 axis in glioblastoma",
+    "finding": "An integrated network and transcriptomic analysis that nominates a candidate ethanol-ADAM17 molecular axis associated with glioblastoma progression.",
+    "authors_words": "Because IPA integrates previously reported molecular relationships rather than directly measuring molecular interactions, the resulting networks are interpreted as hypothesis-generating models that require experimental validation.",
+    "lab_work_needed": "A lab that can experimentally test the nominated axis, for example by perturbing ADAM17 in glioblastoma cell models and measuring the predicted downstream effectors.",
+    "team": "Chang Lab, Seton Hall University",
+    "paper_title": "Integrated Network and Transcriptomic Analyses Identify a Candidate Ethanol–ADAM17 Molecular Axis Associated with Glioblastoma Progression",
+    "citation": "Arumugam et al., Int. J. Mol. Sci., 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-09-01",
+    "doi": "https://doi.org/10.3390/ijms27177837",
+    "labweave_page": "https://labweave.founden.co/projects/ethanol-adam17-gbm-shu",
+    "authors_page": "https://labweave.founden.co/projects/ethanol-adam17-gbm-shu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "arabidopsis-as-proteome-stanford",
+    "request": "Confirm which alternative-splicing isoforms are translated",
+    "finding": "A large-scale proteogenomic analysis of how alternative splicing shapes the Arabidopsis proteome, identifying isoform-specific peptides whose functional impact is still predicted.",
+    "authors_words": "Most of these outcomes, particularly in plants, remain speculative and require experimental validation to determine their actual impact on proteome regulation.",
+    "lab_work_needed": "A lab that can experimentally confirm translation and function of specific isoforms, for example by targeted proteomics or reporter assays in Arabidopsis.",
+    "team": "Xu Lab, Carnegie Institution for Science",
+    "paper_title": "Impact of alternative splicing on Arabidopsis proteome",
+    "citation": "Reyes et al., Nucleic Acids Res., 2026",
+    "journal": "Nucleic Acids Research",
+    "published": "2026-05-04",
+    "doi": "https://doi.org/10.1093/nar/gkag400",
+    "labweave_page": "https://labweave.founden.co/projects/arabidopsis-as-proteome-stanford",
+    "authors_page": "https://labweave.founden.co/projects/arabidopsis-as-proteome-stanford/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
   }
 ]
