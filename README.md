@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 It is open data from [Labweave](https://labweave.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-21** · 72 findings · 55 labs · 116 published prices
+**Last export: 2026-12-21** · 72 findings · 63 labs · 145 published prices
 
 ## Published findings that need lab validation
 
@@ -148,10 +148,18 @@ Core facilities that state on their own page that they take work from other inst
 | [Transgenic, Knockout and Tumor model Center (TKTC)](https://med.stanford.edu/tktc.html) | Stanford University | CA | Animal efficacy models | [View on Labweave](https://labweave.co/labs/stanford-tktc) |
 | [Comparative Pathology Research Core](https://research.yale.edu/cores/cpr) | Yale University | CT | Histology & IHC | [View on Labweave](https://labweave.co/labs/yale-comparative-pathology-research) |
 | [Proteomics Platform (OSRF Core Facilities)](https://proteomics.bsd.uchicago.edu/) | University of Chicago | IL | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/uchicago-proteomics-platform) |
+| [Campus Chemical Instrument Center Mass Spectrometry and Proteomics (MSP) Facility](https://ccic.osu.edu/msp-proteomics) | The Ohio State University | OH | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/osu-ccic-msp) |
+| [Boise State Sequencing Core](https://www.boisestate.edu/sequencing-core/) | Boise State University | ID | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/boisestate-sequencing-core) |
+| [Genome Center](https://cores.research.utdallas.edu/genome-center) | The University of Texas at Dallas | TX | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/utdallas-genome-center) |
+| [Genome Sciences Core](https://genomesciencescore.wayne.edu/pricing) | Wayne State University | MI | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/wayne-state-genome-sciences-core) |
+| [Genome Sequencing Core](https://gsc.ku.edu/) | University of Kansas | KS | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/ku-genome-sequencing-core) |
+| [High-Throughput Screening Facility (School of Chemical Sciences)](https://scs.illinois.edu/high-throughput) | University of Illinois Urbana-Champaign | IL | Compound & genetic screens | [View on Labweave](https://labweave.co/labs/uiuc-chem-htsf) |
+| [QB3 High-Throughput Screening Facility (HTSF)](https://qb3.berkeley.edu/facility/ctaf-htsf/) | University of California, Berkeley | CA | Compound & genetic screens | [View on Labweave](https://labweave.co/labs/berkeley-qb3-htsf) |
+| [Cell Technologies and Engineering Core (CTEC)](https://www.salk.edu/science/core-facilities/cell-technologies-and-engineering-core/) | Salk Institute for Biological Studies | CA | CRISPR cell models | [View on Labweave](https://labweave.co/labs/salk-ctec) |
 
 ## What these labs charge outside teams
 
-The prices 32 of these labs publish for investigators from other universities and for companies, as each lab's own rate page or rate sheet prints them (internal rates are left out). Labweave rechecks every amount against that page every six hours and drops a lab's prices when its page changes. The same prices, by kind of experiment, are on [Labweave](https://labweave.co/labs/prices). What they show (how much more companies and outside universities pay, and what the same experiment costs at different cores) is in [Labweave's analysis of these prices, read 21 December 2026](https://labweave.co/blog/what-core-facilities-charge-outside-teams).
+The prices 40 of these labs publish for investigators from other universities and for companies, as each lab's own rate page or rate sheet prints them (internal rates are left out). Labweave rechecks every amount against that page every six hours and drops a lab's prices when its page changes. The same prices, by kind of experiment, are on [Labweave](https://labweave.co/labs/prices). What they show (how much more companies and outside universities pay, and what the same experiment costs at different cores) is in [Labweave's analysis of these prices, read 21 December 2026](https://labweave.co/blog/what-core-facilities-charge-outside-teams).
 
 | Lab | Service | Unit | Other universities (USD) | Companies (USD) |
 |---|---|---|---|---|
@@ -271,14 +279,43 @@ The prices 32 of these labs publish for investigators from other universities an
 | [Proteomics Platform (OSRF Core Facilities)](https://labweave.co/labs/uchicago-proteomics-platform) | Protein identification / global proteomics | per sample | 400.25 | 480.25 |
 | [Proteomics Platform (OSRF Core Facilities)](https://labweave.co/labs/uchicago-proteomics-platform) | Label-free quantification | per sample | 532.3 | 638.75 |
 | [Proteomics Platform (OSRF Core Facilities)](https://labweave.co/labs/uchicago-proteomics-platform) | Phosphoproteomics: TiO2 or Fe-NTA | per sample | 567 | 680.4 |
+| [Campus Chemical Instrument Center Mass Spectrometry and Proteomics (MSP) Facility](https://labweave.co/labs/osu-ccic-msp) | LC-MS/MS sequencing, high complexity (lysate) | per sample | 300 | 425 |
+| [Campus Chemical Instrument Center Mass Spectrometry and Proteomics (MSP) Facility](https://labweave.co/labs/osu-ccic-msp) | LC-MS/MS sequencing, intermediate (IP samples) | per sample | 250 | 350 |
+| [Campus Chemical Instrument Center Mass Spectrometry and Proteomics (MSP) Facility](https://labweave.co/labs/osu-ccic-msp) | Enzyme digestion (in solution) | per sample | 50 | 80 |
+| [Campus Chemical Instrument Center Mass Spectrometry and Proteomics (MSP) Facility](https://labweave.co/labs/osu-ccic-msp) | Native mass spectrometry | per sample | 60 | 100 |
+| [Boise State Sequencing Core](https://labweave.co/labs/boisestate-sequencing-core) | RNA library prep, total RNA | per sample | 277.34 | 302.92 |
+| [Boise State Sequencing Core](https://labweave.co/labs/boisestate-sequencing-core) | DNA library prep, whole genome | per sample | 147.16 | 160.73 |
+| [Boise State Sequencing Core](https://labweave.co/labs/boisestate-sequencing-core) | NextSeq P2 flow cell, 100 cycle | per run | 4911.47 | 5364.44 |
+| [Boise State Sequencing Core](https://labweave.co/labs/boisestate-sequencing-core) | Single cell RNA-seq, 1-12 samples, 10k cells | per run | 17369.13 | 19106.04 |
+| [Genome Center](https://labweave.co/labs/utdallas-genome-center) | NextSeq 2000 P1 flow cell, 300 bp | per flow cell | 1423.7 | 1609.4 |
+| [Genome Center](https://labweave.co/labs/utdallas-genome-center) | NextSeq 2000 P2 flow cell, 200 bp | per flow cell | 2666.85 | 3014.7 |
+| [Genome Center](https://labweave.co/labs/utdallas-genome-center) | NextSeq 2000 P3 flow cell, 100 bp | per flow cell | 2971.6 | 3359.2 |
+| [Genome Sciences Core](https://labweave.co/labs/wayne-state-genome-sciences-core) | RNA-seq library prep | per sample | 140 | 155 |
+| [Genome Sciences Core](https://labweave.co/labs/wayne-state-genome-sciences-core) | Single cell RNA-seq library prep | per sample | 2200 | 2400 |
+| [Genome Sciences Core](https://labweave.co/labs/wayne-state-genome-sciences-core) | NovaSeq SP flow cell, 200 cycle | per flow cell | 3550 | 3800 |
+| [Genome Sequencing Core](https://labweave.co/labs/ku-genome-sequencing-core) | DNA library prep (labor extra) | per sample | 116 | 225 |
+| [Genome Sequencing Core](https://labweave.co/labs/ku-genome-sequencing-core) | mRNA library prep (labor extra) | per sample | 124 | 240 |
+| [Genome Sequencing Core](https://labweave.co/labs/ku-genome-sequencing-core) | Library or sample quality check | per sample | 19 | 36 |
+| [High-Throughput Screening Facility (School of Chemical Sciences)](https://labweave.co/labs/uiuc-chem-htsf) | Cambridge compound library use (150,000 compounds) | per library use | 4400 |  |
+| [High-Throughput Screening Facility (School of Chemical Sciences)](https://labweave.co/labs/uiuc-chem-htsf) | Marvel, HTSF, NCI compound library use (26,000) | per library use | 400 |  |
+| [High-Throughput Screening Facility (School of Chemical Sciences)](https://labweave.co/labs/uiuc-chem-htsf) | Staff labor | per hour | 56 |  |
+| [High-Throughput Screening Facility (School of Chemical Sciences)](https://labweave.co/labs/uiuc-chem-htsf) | Liquid handler Platemate Plus | per hour | 52 |  |
+| [QB3 High-Throughput Screening Facility (HTSF)](https://labweave.co/labs/berkeley-qb3-htsf) | Opera Phenix automated microscope | per hour (30 min minimum) | 122 |  |
+| [QB3 High-Throughput Screening Facility (HTSF)](https://labweave.co/labs/berkeley-qb3-htsf) | Envision plate reader | per hour (8 min minimum) | 196 |  |
+| [QB3 High-Throughput Screening Facility (HTSF)](https://labweave.co/labs/berkeley-qb3-htsf) | Weekly screening access | per week | 1579 |  |
+| [QB3 High-Throughput Screening Facility (HTSF)](https://labweave.co/labs/berkeley-qb3-htsf) | Staff services | per hour | 176 |  |
+| [Cell Technologies and Engineering Core (CTEC)](https://labweave.co/labs/salk-ctec) | Cellular gene editing | per project | 14926 | 18658 |
+| [Cell Technologies and Engineering Core (CTEC)](https://labweave.co/labs/salk-ctec) | iPSC reprogramming + QC | per project | 14847 | 18559 |
+| [Cell Technologies and Engineering Core (CTEC)](https://labweave.co/labs/salk-ctec) | CRISPR design | per project | 760 | 950 |
+| [Cell Technologies and Engineering Core (CTEC)](https://labweave.co/labs/salk-ctec) | CRISPR genotyping | per sample | 38 | 48 |
 
 ## Data files
 
 | File | Rows |
 |---|---|
 | [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 72 published findings awaiting lab validation |
-| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 55 US labs that take outside projects |
-| [`data/prices.json`](data/prices.json) / [`data/prices.csv`](data/prices.csv) | 116 prices those labs publish for outside teams |
+| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 63 US labs that take outside projects |
+| [`data/prices.json`](data/prices.json) / [`data/prices.csv`](data/prices.csv) | 145 prices those labs publish for outside teams |
 
 ## Add a finding or a lab
 

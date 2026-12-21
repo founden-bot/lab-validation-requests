@@ -724,5 +724,109 @@
     "official_page": "https://proteomics.bsd.uchicago.edu/",
     "labweave_page": "https://labweave.co/labs/uchicago-proteomics-platform",
     "last_verified": "2026-12-21"
+  },
+  {
+    "id": "osu-ccic-msp",
+    "core": "Campus Chemical Instrument Center Mass Spectrometry and Proteomics (MSP) Facility",
+    "institution": "The Ohio State University",
+    "state": "OH",
+    "experiment_types": [
+      "Proteomics & mass spec"
+    ],
+    "services": "Runs LC-MS/MS protein identification, digestion and native mass spectrometry for outside academic and industry teams at published external rates.",
+    "official_page": "https://ccic.osu.edu/msp-proteomics",
+    "labweave_page": "https://labweave.co/labs/osu-ccic-msp",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "boisestate-sequencing-core",
+    "core": "Boise State Sequencing Core",
+    "institution": "Boise State University",
+    "state": "ID",
+    "experiment_types": [
+      "Single-cell & sequencing"
+    ],
+    "services": "Offers extraction, library prep, Illumina NextSeq and Nanopore sequencing, single cell RNA-seq and bioinformatics for outside teams.",
+    "official_page": "https://www.boisestate.edu/sequencing-core/",
+    "labweave_page": "https://labweave.co/labs/boisestate-sequencing-core",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "utdallas-genome-center",
+    "core": "Genome Center",
+    "institution": "The University of Texas at Dallas",
+    "state": "TX",
+    "experiment_types": [
+      "Single-cell & sequencing"
+    ],
+    "services": "Provides sample QC, library prep, NextSeq 2000 sequencing and 10x single cell work for academic and industry users outside UT Dallas.",
+    "official_page": "https://cores.research.utdallas.edu/genome-center",
+    "labweave_page": "https://labweave.co/labs/utdallas-genome-center",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "wayne-state-genome-sciences-core",
+    "core": "Genome Sciences Core",
+    "institution": "Wayne State University",
+    "state": "MI",
+    "experiment_types": [
+      "Single-cell & sequencing"
+    ],
+    "services": "Runs library prep, MiSeq and NovaSeq sequencing, single cell RNA-seq and methylation arrays for non-profit and commercial outside users.",
+    "official_page": "https://genomesciencescore.wayne.edu/pricing",
+    "labweave_page": "https://labweave.co/labs/wayne-state-genome-sciences-core",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "ku-genome-sequencing-core",
+    "core": "Genome Sequencing Core",
+    "institution": "University of Kansas",
+    "state": "KS",
+    "experiment_types": [
+      "Single-cell & sequencing"
+    ],
+    "services": "Supports sequencing projects with library prep, QC and Illumina sequencing for non-Kansas academic and industry investigators.",
+    "official_page": "https://gsc.ku.edu/",
+    "labweave_page": "https://labweave.co/labs/ku-genome-sequencing-core",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "uiuc-chem-htsf",
+    "core": "High-Throughput Screening Facility (School of Chemical Sciences)",
+    "institution": "University of Illinois Urbana-Champaign",
+    "state": "IL",
+    "experiment_types": [
+      "Compound & genetic screens"
+    ],
+    "services": "Runs staff-assisted small molecule library screens with liquid handlers and plate readers for outside research teams.",
+    "official_page": "https://scs.illinois.edu/high-throughput",
+    "labweave_page": "https://labweave.co/labs/uiuc-chem-htsf",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "berkeley-qb3-htsf",
+    "core": "QB3 High-Throughput Screening Facility (HTSF)",
+    "institution": "University of California, Berkeley",
+    "state": "CA",
+    "experiment_types": [
+      "Compound & genetic screens"
+    ],
+    "services": "Runs arrayed siRNA and CRISPR screens with Opera Phenix high-content imaging, plate reading and liquid handling for outside teams.",
+    "official_page": "https://qb3.berkeley.edu/facility/ctaf-htsf/",
+    "labweave_page": "https://labweave.co/labs/berkeley-qb3-htsf",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "salk-ctec",
+    "core": "Cell Technologies and Engineering Core (CTEC)",
+    "institution": "Salk Institute for Biological Studies",
+    "state": "CA",
+    "experiment_types": [
+      "CRISPR cell models"
+    ],
+    "services": "Provides human stem cell lines, iPSC reprogramming and CRISPR gene editing for outside non-profit and company teams.",
+    "official_page": "https://www.salk.edu/science/core-facilities/cell-technologies-and-engineering-core/",
+    "labweave_page": "https://labweave.co/labs/salk-ctec",
+    "last_verified": "2026-12-21"
   }
 ]
