@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-21** · 68 findings · 39 labs
+**Last export: 2026-12-21** · 70 findings · 39 labs
 
 ## Published findings that need lab validation
 
@@ -80,6 +80,8 @@ Each request comes from a paper where the authors say the result is untested in 
 | Test whether a transcriptional difference drives KEAP1 selection in lung cancer | [Dasari et al., PLoS Genet., 2026](https://doi.org/10.1371/journal.pgen.1012354) | [Open request](https://labweave.founden.co/projects/lung-keap1-selection-yale) |
 | Validate predicted variant effects on drug binding | [Ngo et al., iScience, 2026](https://doi.org/10.1016/j.isci.2026.116797) | [Open request](https://labweave.founden.co/projects/boltzomics-variants-ucdavis) |
 | Establish functional causality for spatially prioritized genes | [Ma et al., Bioinformatics, 2026](https://doi.org/10.1093/bioinformatics/btag447) | [Open request](https://labweave.founden.co/projects/segjointgene-spatial-wisc) |
+| Validate predicted functional poly(A) sites | [Saha et al., Comput. Struct. Biotechnol. J., 2025](https://doi.org/10.1016/j.csbj.2025.12.011) | [Open request](https://labweave.founden.co/projects/polya-glm-ucf) |
+| Test the predicted peptide signals in lncRNAs | [Dai et al., Non-coding RNA Res., 2026](https://doi.org/10.1016/j.ncrna.2026.06.004) | [Open request](https://labweave.founden.co/projects/lncpndeep-umich) |
 
 The authors' own words and the lab work each needs are in [`data/findings.json`](data/findings.json) (fields `authors_words` and `lab_work_needed`).
 
@@ -133,7 +135,7 @@ Core facilities that state on their own page that they take work from other inst
 
 | File | Rows |
 |---|---|
-| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 68 published findings awaiting lab validation |
+| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 70 published findings awaiting lab validation |
 | [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 39 US labs that take outside projects |
 
 ## Add a finding or a lab

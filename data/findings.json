@@ -1154,5 +1154,39 @@
     "authors_page": "https://labweave.founden.co/projects/segjointgene-spatial-wisc/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-21"
+  },
+  {
+    "id": "polya-glm-ucf",
+    "request": "Validate predicted functional poly(A) sites",
+    "finding": "PolyA-GLM, a framework that uses genome language models to predict de novo polyadenylation sites across cell types and species.",
+    "authors_words": "The model’s contribution is prioritizing which of the many PAS-containing genomic loci warrant experimental validation as potential functional poly(A) sites.",
+    "lab_work_needed": "A lab that can experimentally test the predicted polyadenylation sites, for example by 3' end RNA sequencing or reporter assays.",
+    "team": "Zhang Lab, University of Central Florida",
+    "paper_title": "PolyA-GLM: A comprehensive framework for De novo polyadenylation site prediction using genome language models",
+    "citation": "Saha et al., Comput. Struct. Biotechnol. J., 2025",
+    "journal": "Computational and Structural Biotechnology Journal",
+    "published": "2025-12-17",
+    "doi": "https://doi.org/10.1016/j.csbj.2025.12.011",
+    "labweave_page": "https://labweave.founden.co/projects/polya-glm-ucf",
+    "authors_page": "https://labweave.founden.co/projects/polya-glm-ucf/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "lncpndeep-umich",
+    "request": "Test the predicted peptide signals in lncRNAs",
+    "finding": "LncPNdeep, a deep-learning framework that classifies long non-coding RNAs by fusing nucleotide and peptide embeddings from masked language models.",
+    "authors_words": "The biological relevance of peptide embeddings, especially for “fake” peptides, requires experimental validation.",
+    "lab_work_needed": "A lab that can test whether the predicted lncRNA-encoded peptides are translated, for example by ribosome profiling or mass spectrometry.",
+    "team": "Sung Lab, University of Michigan",
+    "paper_title": "LncPNdeep: A long non-coding RNA classifier based on large language model with peptide and nucleotide embedding",
+    "citation": "Dai et al., Non-coding RNA Res., 2026",
+    "journal": "Non-coding RNA Research",
+    "published": "2026-08-13",
+    "doi": "https://doi.org/10.1016/j.ncrna.2026.06.004",
+    "labweave_page": "https://labweave.founden.co/projects/lncpndeep-umich",
+    "authors_page": "https://labweave.founden.co/projects/lncpndeep-umich/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
   }
 ]
