@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-21** · 52 findings · 39 labs
+**Last export: 2026-12-21** · 54 findings · 39 labs
 
 ## Published findings that need lab validation
 
@@ -64,6 +64,8 @@ Each request comes from a paper where the authors say the result is untested in 
 | Validate transcriptomic mechanisms in spotty liver disease | [Bommineni et al., PLoS One, 2026](https://doi.org/10.1371/journal.pone.0346466) | [Open request](https://labweave.founden.co/projects/spotty-liver-transcriptome-uf) |
 | Confirm the predicted function of a diversified gene family member | [Ismail et al., Int. J. Mol. Sci., 2026](https://doi.org/10.3390/ijms272310530) | [Open request](https://labweave.founden.co/projects/gene-diversification-famu) |
 | Test proteomic interactions linked to bone marrow aspirate quality | [Jedlicka et al., J. Proteome Res., 2026](https://doi.org/10.1021/acs.jproteome.5c00804) | [Open request](https://labweave.founden.co/projects/bmac-proteome-lehigh) |
+| Test the predicted communication units in an allosteric protein | [Kumutima et al., J. Chem. Inf. Model., 2026](https://doi.org/10.1021/acs.jcim.6c00643) | [Open request](https://labweave.founden.co/projects/allosteric-communication-gsu) |
+| Test a computationally prioritized drug-repurposing candidate | [Appierdo et al., iScience, 2026](https://doi.org/10.1016/j.isci.2026.117963) | [Open request](https://labweave.founden.co/projects/lansoprazole-repurpose-ucsf) |
 
 The authors' own words and the lab work each needs are in [`data/findings.json`](data/findings.json) (fields `authors_words` and `lab_work_needed`).
 
@@ -117,7 +119,7 @@ Core facilities that state on their own page that they take work from other inst
 
 | File | Rows |
 |---|---|
-| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 52 published findings awaiting lab validation |
+| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 54 published findings awaiting lab validation |
 | [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 39 US labs that take outside projects |
 
 ## Add a finding or a lab

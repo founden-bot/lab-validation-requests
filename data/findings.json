@@ -830,5 +830,37 @@
     "authors_page": "https://labweave.founden.co/projects/bmac-proteome-lehigh/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-21"
+  },
+  {
+    "id": "allosteric-communication-gsu",
+    "request": "Test the predicted communication units in an allosteric protein",
+    "finding": "A computational analysis, using molecular dynamics and network partitioning, of how alanine rewires communication pathways during allosteric activation, nominating key communication units.",
+    "authors_words": "While our analysis nominates these communities as key communication units, the specific biological roles of each partition require experimental testing.",
+    "lab_work_needed": "A structural or biochemistry lab that can test the biological roles of the nominated communication units, for example by mutagenesis and activity assays.",
+    "team": "Hamelberg Lab, Georgia State University",
+    "citation": "Kumutima et al., J. Chem. Inf. Model., 2026",
+    "journal": "Journal of Chemical Information and Modeling",
+    "published": "2026-05-26",
+    "doi": "https://doi.org/10.1021/acs.jcim.6c00643",
+    "labweave_page": "https://labweave.founden.co/projects/allosteric-communication-gsu",
+    "authors_page": "https://labweave.founden.co/projects/allosteric-communication-gsu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "lansoprazole-repurpose-ucsf",
+    "request": "Test a computationally prioritized drug-repurposing candidate",
+    "finding": "An integrative transcriptomic drug-repurposing analysis that computationally prioritizes lansoprazole as a therapeutic candidate.",
+    "authors_words": "Therefore, the identification of lansoprazole in our analysis should be viewed as a computationally prioritized candidate that warrants further experimental and clinical investigation rather than confirmation of therapeutic efficacy.",
+    "lab_work_needed": "A lab that can run experimental and preclinical tests of the prioritized repurposing candidate.",
+    "team": "Sirota Lab, University of California, San Francisco",
+    "citation": "Appierdo et al., iScience, 2026",
+    "journal": "iScience",
+    "published": "2026-10-31",
+    "doi": "https://doi.org/10.1016/j.isci.2026.117963",
+    "labweave_page": "https://labweave.founden.co/projects/lansoprazole-repurpose-ucsf",
+    "authors_page": "https://labweave.founden.co/projects/lansoprazole-repurpose-ucsf/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
   }
 ]
