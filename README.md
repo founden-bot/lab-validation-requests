@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 It is open data from [Labweave](https://labweave.founden.co), a US research collaborator network, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-20** · 47 findings · 39 labs
+**Last export: 2026-12-21** · 52 findings · 39 labs
 
 ## Published findings that need lab validation
 
@@ -59,6 +59,11 @@ Each request comes from a paper where the authors say the result is untested in 
 | Test predicted signaling changes behind chemo-related cognitive effects | [Stanton et al., Int. J. Mol. Sci., 2026](https://doi.org/10.3390/ijms272310723) | [Open request](https://labweave.founden.co/projects/chemo-brain-network-uams) |
 | Test the predicted spatial discrimination of a nitric-oxide microelectrode array | [Siwakoti et al., Biosensors, 2026](https://doi.org/10.3390/bios16110654) | [Open request](https://labweave.founden.co/projects/no-microelectrode-model-uark) |
 | Test repurposing candidates flagged by QSAR and molecular dynamics | [Abdelsayed et al., Int. J. Mol. Sci., 2026](https://doi.org/10.3390/ijms27157025) | [Open request](https://labweave.founden.co/projects/olaparib-qsar-lankenau) |
+| Test a factorization method for fluorescence crosstalk correction | [Yu et al., Bioinformatics, 2026](https://doi.org/10.1093/bioinformatics/btag823) | [Open request](https://labweave.founden.co/projects/roof-crosstalk-union) |
+| Test predicted particle-shape effects on neutrophil phagocytosis | [Yang et al., Nano Lett., 2026](https://doi.org/10.1021/acs.nanolett.6c03038) | [Open request](https://labweave.founden.co/projects/phagocytosis-shape-mit) |
+| Validate transcriptomic mechanisms in spotty liver disease | [Bommineni et al., PLoS One, 2026](https://doi.org/10.1371/journal.pone.0346466) | [Open request](https://labweave.founden.co/projects/spotty-liver-transcriptome-uf) |
+| Confirm the predicted function of a diversified gene family member | [Ismail et al., Int. J. Mol. Sci., 2026](https://doi.org/10.3390/ijms272310530) | [Open request](https://labweave.founden.co/projects/gene-diversification-famu) |
+| Test proteomic interactions linked to bone marrow aspirate quality | [Jedlicka et al., J. Proteome Res., 2026](https://doi.org/10.1021/acs.jproteome.5c00804) | [Open request](https://labweave.founden.co/projects/bmac-proteome-lehigh) |
 
 The authors' own words and the lab work each needs are in [`data/findings.json`](data/findings.json) (fields `authors_words` and `lab_work_needed`).
 
@@ -112,7 +117,7 @@ Core facilities that state on their own page that they take work from other inst
 
 | File | Rows |
 |---|---|
-| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 47 published findings awaiting lab validation |
+| [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 52 published findings awaiting lab validation |
 | [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 39 US labs that take outside projects |
 
 ## Add a finding or a lab
