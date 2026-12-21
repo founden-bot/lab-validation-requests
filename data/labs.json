@@ -685,5 +685,18 @@
     "official_page": "https://gc3f.uoregon.edu/",
     "labweave_page": "https://labweave.co/labs/uoregon-gc3f-genomics",
     "last_verified": "2026-12-21"
+  },
+  {
+    "id": "stanford-tktc",
+    "core": "Transgenic, Knockout and Tumor model Center (TKTC)",
+    "institution": "Stanford University",
+    "state": "CA",
+    "experiment_types": [
+      "Animal efficacy models"
+    ],
+    "services": "Runs mouse tumor model and xenograft efficacy studies, PDX models and drug screening for outside academic and company investigators.",
+    "official_page": "https://med.stanford.edu/tktc.html",
+    "labweave_page": "https://labweave.co/labs/stanford-tktc",
+    "last_verified": "2026-12-21"
   }
 ]

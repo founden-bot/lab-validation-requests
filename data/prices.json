@@ -1482,5 +1482,61 @@
     "rate_page": "https://gc3f.uoregon.edu/rates",
     "labweave_page": "https://labweave.co/labs/uoregon-gc3f-genomics",
     "last_verified": "2026-12-21"
+  },
+  {
+    "lab_id": "stanford-tktc",
+    "core": "Transgenic, Knockout and Tumor model Center (TKTC)",
+    "institution": "Stanford University",
+    "experiment_type": "Animal efficacy models",
+    "service": "Study base cost, preclinical oncology service",
+    "unit": "per study",
+    "price_other_universities_usd": 4128.59,
+    "price_companies_usd": "",
+    "rate_period": "",
+    "rate_page": "https://med.stanford.edu/tktc/faq.html",
+    "labweave_page": "https://labweave.co/labs/stanford-tktc",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "lab_id": "stanford-tktc",
+    "core": "Transgenic, Knockout and Tumor model Center (TKTC)",
+    "institution": "Stanford University",
+    "experiment_type": "Animal efficacy models",
+    "service": "Standard tumor cell injection",
+    "unit": "per mouse",
+    "price_other_universities_usd": 65.92,
+    "price_companies_usd": "",
+    "rate_period": "",
+    "rate_page": "https://med.stanford.edu/tktc/faq.html",
+    "labweave_page": "https://labweave.co/labs/stanford-tktc",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "lab_id": "stanford-tktc",
+    "core": "Transgenic, Knockout and Tumor model Center (TKTC)",
+    "institution": "Stanford University",
+    "experiment_type": "Animal efficacy models",
+    "service": "Tumor weight and volume measurement",
+    "unit": "per measurement",
+    "price_other_universities_usd": 15.61,
+    "price_companies_usd": "",
+    "rate_period": "",
+    "rate_page": "https://med.stanford.edu/tktc/faq.html",
+    "labweave_page": "https://labweave.co/labs/stanford-tktc",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "lab_id": "stanford-tktc",
+    "core": "Transgenic, Knockout and Tumor model Center (TKTC)",
+    "institution": "Stanford University",
+    "experiment_type": "Animal efficacy models",
+    "service": "Tumor and tissue collection",
+    "unit": "per mouse",
+    "price_other_universities_usd": 103.21,
+    "price_companies_usd": "",
+    "rate_period": "",
+    "rate_page": "https://med.stanford.edu/tktc/faq.html",
+    "labweave_page": "https://labweave.co/labs/stanford-tktc",
+    "last_verified": "2026-12-21"
   }
 ]
