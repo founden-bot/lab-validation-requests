@@ -143,6 +143,12 @@ Core facilities that state on their own page that they take work from other inst
 - **One of these papers is yours?** Its row's `authors_page` is where the authors confirm, correct or withdraw it, or ask labs to take it on. A withdrawn row leaves this dataset at the next refresh.
 - **Something here is out of date?** Open an issue. Rows are withdrawn automatically when their source changes.
 
+## Cite this dataset
+
+Labweave. *Published computational-biology findings awaiting independent wet-lab validation* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25438028](https://doi.org/10.5281/zenodo.25438028)
+
+This DOI always resolves to the newest archived version; each version on Zenodo also has a DOI of its own.
+
 ## License
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quoted sentences are short excerpts from open-access papers, each attributed to its authors and linked to its DOI; the papers keep their own licenses.
