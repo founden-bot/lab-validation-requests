@@ -942,5 +942,21 @@
     "authors_page": "https://labweave.founden.co/projects/codonmoe-mrna-cmu/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-21"
+  },
+  {
+    "id": "magnum-microbiome-hawaii",
+    "request": "Verify predicted microbiome metabolic pathways in the hen oviduct",
+    "finding": "A study of the hen magnum microbiome across the egg-laying cycle, with 16S-based functional metabolomic predictions of microbial metabolic pathways.",
+    "authors_words": "Functional metabolomic predictions indicated age-associated declines in microbial contributions to albumen-related amino acid biosynthesis, though these findings are based on 16S rRNA composition and would require further experimental verification.",
+    "lab_work_needed": "A microbiology or poultry-science lab that can run metabolomic or functional assays to verify the predicted microbial pathways.",
+    "team": "Mishra Lab, University of Hawaii",
+    "citation": "Vankempen et al., Poult. Sci., 2026",
+    "journal": "Poultry Science",
+    "published": "2026-06-29",
+    "doi": "https://doi.org/10.1016/j.psj.2026.107359",
+    "labweave_page": "https://labweave.founden.co/projects/magnum-microbiome-hawaii",
+    "authors_page": "https://labweave.founden.co/projects/magnum-microbiome-hawaii/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
   }
 ]
