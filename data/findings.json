@@ -862,5 +862,53 @@
     "authors_page": "https://labweave.founden.co/projects/lansoprazole-repurpose-ucsf/authors",
     "authors_confirmed": "",
     "last_verified": "2026-12-21"
+  },
+  {
+    "id": "vaccine-insilico-liu",
+    "request": "Experimentally validate an in-silico-designed vaccine construct",
+    "finding": "A machine-learning and immunoinformatics-guided, in-silico-validated design of a multi-epitope vaccine construct.",
+    "authors_words": "For future studies, the vaccine construct should be experimentally validated, homing in on the study of the protein’s stability, safety and initial efficacy.",
+    "lab_work_needed": "An immunology or vaccine lab that can express the construct and test its stability, safety and initial efficacy.",
+    "team": "Hemida Lab, Long Island University",
+    "citation": "Gazeyoglu et al., Viruses, 2026",
+    "journal": "Viruses",
+    "published": "2026-10-01",
+    "doi": "https://doi.org/10.3390/v18101084",
+    "labweave_page": "https://labweave.founden.co/projects/vaccine-insilico-liu",
+    "authors_page": "https://labweave.founden.co/projects/vaccine-insilico-liu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "esophageal-transcriptome-iu",
+    "request": "Validate candidate genes from esophageal tissue transcriptomics",
+    "finding": "Transcriptomic profiling of laser-capture-microdissected FFPE esophageal tissues, identifying candidate genes and pathways.",
+    "authors_words": "The results of this study provide a valuable data source for the identification of candidate genes and pathways that require independent validation.",
+    "lab_work_needed": "A lab that can run functional or expression assays to independently validate the candidate genes and pathways.",
+    "team": "Hassan Lab, Indiana University School of Medicine",
+    "citation": "Hassan et al., Int. J. Mol. Sci., 2026",
+    "journal": "International Journal of Molecular Sciences",
+    "published": "2026-09-14",
+    "doi": "https://doi.org/10.3390/ijms27188164",
+    "labweave_page": "https://labweave.founden.co/projects/esophageal-transcriptome-iu",
+    "authors_page": "https://labweave.founden.co/projects/esophageal-transcriptome-iu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
+  },
+  {
+    "id": "vte-proteome-etsu",
+    "request": "Validate candidate protein signals in venous thromboembolism",
+    "finding": "A sex-specific plasma proteomic analysis identifying differentially abundant candidate protein signals in venous thromboembolism.",
+    "authors_words": "The mapped targets are therefore interpreted as biologically relevant candidate signals that require independent validation and further mechanistic investigation.",
+    "lab_work_needed": "A lab that can run targeted assays to independently validate the candidate protein signals.",
+    "team": "Zahed Lab, East Tennessee State University",
+    "citation": "Zahed et al., Proteomes, 2026",
+    "journal": "Proteomes",
+    "published": "2026-10-30",
+    "doi": "https://doi.org/10.3390/proteomes14040055",
+    "labweave_page": "https://labweave.founden.co/projects/vte-proteome-etsu",
+    "authors_page": "https://labweave.founden.co/projects/vte-proteome-etsu/authors",
+    "authors_confirmed": "",
+    "last_verified": "2026-12-21"
   }
 ]
