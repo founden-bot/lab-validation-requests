@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 [Labweave](https://labweave.co) powers AI-accelerated research by connecting researchers and labs. This is its open data, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-21** · 72 findings · 63 labs · 146 published prices
+**Last export: 2026-12-22** · 72 findings · 62 labs · 138 published prices
 
 ## Published findings that need lab validation
 
@@ -102,6 +102,7 @@ Core facilities that state on their own page that they take work from other inst
 | [Single Cell Analysis Core (Sulzberger Columbia Genome Center)](https://systemsbiology.columbia.edu/genome-center/single-cell-analysis-core) | Columbia University | NY | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/columbia-single-cell) |
 | [Quantitative Proteomics Core](https://wi.mit.edu/core-facilities/proteomics) | Whitehead Institute (MIT) | MA | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/whitehead-proteomics) |
 | [Genomics and Bioinformatics Core Facility](https://www.slu.edu/medicine/medical-education/graduate-programs/biomedical-sciences/biochemistry-molecular-biology/facilities/genomics-bioinformatics-core-facility.php) | Saint Louis University | MO | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/slu-genomics) |
+| [Mass Spectrometry and Proteomics Core Facility](https://wertheim.scripps.ufl.edu/cores-and-technologies/mass-spectrometry-and-proteomics/) | University of Florida (Herbert Wertheim UF Scripps Institute) | FL | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/ufl-wertheim-ms) |
 | [Tissue Sciences Facility](https://www.unmc.edu/pathology/research/resources/tissue_sciences_biospecimen_resources_facility/tissue_sciences_facility.html) | University of Nebraska Medical Center | NE | Histology & IHC, Spatial & multiplex imaging | [View on Labweave](https://labweave.co/labs/unmc-tissue) |
 | [Cell Sciences Imaging Facility (CSIF), Multiplexed Spatial Proteomics (PhenoCycler/CODEX)](https://microscopy.stanford.edu/resources-and-reservation/multiplexed-spatial-proteomics-services-phenocycler-aka-codex) | Stanford University | CA | Spatial & multiplex imaging | [View on Labweave](https://labweave.co/labs/stanford-csif-spatial) |
 | [Research Histology Core (RHC)](https://rhc.uic.edu/) | University of Illinois Chicago | IL | Histology & IHC, Spatial & multiplex imaging | [View on Labweave](https://labweave.co/labs/uic-histology) |
@@ -124,7 +125,6 @@ Core facilities that state on their own page that they take work from other inst
 | [Human Therapeutic Organoid Core (HTOC)](https://zhoulab.weill.cornell.edu/node/107) | Weill Cornell Medicine | NY | Organoids & 3D models | [View on Labweave](https://labweave.co/labs/weillcornell-htoc) |
 | [NUSeq Core](https://www.cgm.northwestern.edu/cores/nuseq/) | Northwestern University | IL | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/northwestern-nuseq) |
 | [Genomics Core](https://www.umb.edu/genomicscore/) | University of Massachusetts Boston | MA | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/umass-boston-genomics) |
-| [DNA Facility](https://www.dna.iastate.edu/) | Iowa State University | IA | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/iowastate-dna-facility) |
 | [CCIB DNA Core](https://dnacore.mgh.harvard.edu/new-cgi-bin/site/pages/index.jsp) | Massachusetts General Hospital | MA | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/mgh-dna-core) |
 | [Proteomics Service Center](https://www.bumc.bu.edu/camed/research-impact/cores/proteomics/) | Boston University | MA | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/bu-proteomics-service-center) |
 | [Proteomics Shared Resource](https://sbpdiscovery.org/research/shared-resources/proteomics/) | Sanford Burnham Prebys Medical Discovery Institute | CA | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/sbp-proteomics) |
@@ -133,7 +133,6 @@ Core facilities that state on their own page that they take work from other inst
 | [Center for Metabolomics and Mass Spectrometry](https://masspec.scripps.edu/) | Scripps Research | CA | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/scripps-metabolomics-mass-spec) |
 | [Proteomics Shared Resource](https://www.ohsu.edu/proteomics-shared-resource) | Oregon Health & Science University | OR | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/ohsu-proteomics) |
 | [Translational Pathology](https://www.fredhutch.org/en/research/divisions/translational-science-and-therapeutics-division/translational-pathology/rates-scheduling.html) | Fred Hutchinson Cancer Center | WA | Spatial & multiplex imaging | [View on Labweave](https://labweave.co/labs/fredhutch-translational-pathology) |
-| [Tumor Cartography Core](https://www.hcc.harvard.edu/research-support/core-facilities/tumor-cartography-core) | Harvard Cancer Consortium (Mass General Brigham Cancer Institute) | MA | Spatial & multiplex imaging, Histology & IHC | [View on Labweave](https://labweave.co/labs/harvard-tumor-cartography-core) |
 | [Emory Stem Cell and Organoids Core](https://www.cores.emory.edu/escc/services/index.html) | Emory University | GA | CRISPR cell models, Organoids & 3D models | [View on Labweave](https://labweave.co/labs/emory-stem-cell-organoids) |
 | [Cellular Screening Center](https://voices.uchicago.edu/cscenter/) | University of Chicago | IL | Compound & genetic screens | [View on Labweave](https://labweave.co/labs/uchicago-cellular-screening-center) |
 | [High-Throughput Screening @ The Nucleus](https://med.stanford.edu/htbc.html) | Stanford University | CA | Compound & genetic screens | [View on Labweave](https://labweave.co/labs/stanford-hts-nucleus) |
@@ -159,7 +158,7 @@ Core facilities that state on their own page that they take work from other inst
 
 ## What these labs charge outside teams
 
-The prices 41 of these labs publish for investigators from other universities and for companies, as each lab's own rate page or rate sheet prints them (internal rates are left out). Labweave rechecks every amount against that page every six hours and drops a lab's prices when its page changes. The same prices, by kind of experiment, are on [Labweave](https://labweave.co/labs/prices). What they show (how much more companies and outside universities pay, and what the same experiment costs at different cores) is in [Labweave's analysis of these prices, read 21 December 2026](https://labweave.co/blog/what-core-facilities-charge-outside-teams).
+The prices 39 of these labs publish for investigators from other universities and for companies, as each lab's own rate page or rate sheet prints them (internal rates are left out). Labweave rechecks every amount against that page every six hours and drops a lab's prices when its page changes. The same prices, by kind of experiment, are on [Labweave](https://labweave.co/labs/prices). What they show (how much more companies and outside universities pay, and what the same experiment costs at different cores) is in [Labweave's analysis of these prices, read 21 December 2026](https://labweave.co/blog/what-core-facilities-charge-outside-teams).
 
 | Lab | Service | Unit | Other universities (USD) | Companies (USD) |
 |---|---|---|---|---|
@@ -201,10 +200,6 @@ The prices 41 of these labs publish for investigators from other universities an
 | [NUSeq Core](https://labweave.co/labs/northwestern-nuseq) | mRNA-seq, complete (library, sequencing, analysis) | per sample | 372 | 375 |
 | [NUSeq Core](https://labweave.co/labs/northwestern-nuseq) | Stranded mRNA-seq library prep (<96 samples) | per sample | 198 | 200 |
 | [NUSeq Core](https://labweave.co/labs/northwestern-nuseq) | NovaSeq X Plus 10B lane, PE150 | per lane | 1873.75 | 1909 |
-| [DNA Facility](https://labweave.co/labs/iowastate-dna-facility) | Sanger sequencing, full service | per sample | 11 |  |
-| [DNA Facility](https://labweave.co/labs/iowastate-dna-facility) | mRNA-Seq library prep | per sample | 210 |  |
-| [DNA Facility](https://labweave.co/labs/iowastate-dna-facility) | 10x Chromium GEM-X 3' RNA, 20,000 cells | per sample | 3059 |  |
-| [DNA Facility](https://labweave.co/labs/iowastate-dna-facility) | NovaSeq 6000 SP lane, PE100 | per lane | 3616 |  |
 | [CCIB DNA Core](https://labweave.co/labs/mgh-dna-core) | Sanger sequencing, single tube | per sample | 5.75 | 6.34 |
 | [Quantitative Proteomics Core](https://labweave.co/labs/whitehead-proteomics) | Proteomics, nanoLC-MS 60 min | per sample | 150 | 200 |
 | [Quantitative Proteomics Core](https://labweave.co/labs/whitehead-proteomics) | Proteomics, nanoLC-MS 120 min | per sample | 300 | 400 |
@@ -224,10 +219,6 @@ The prices 41 of these labs publish for investigators from other universities an
 | [Translational Pathology](https://labweave.co/labs/fredhutch-translational-pathology) | CODEX antibody | per antibody | 106.7 | 121.25 |
 | [Translational Pathology](https://labweave.co/labs/fredhutch-translational-pathology) | CODEX image segmentation | each | 113.7 | 129.21 |
 | [Translational Pathology](https://labweave.co/labs/fredhutch-translational-pathology) | Panel optimization base charge | per project | 4091.13 | 4649.01 |
-| [Tumor Cartography Core](https://labweave.co/labs/harvard-tumor-cartography-core) | Tier 1 chromogenic IHC stain | per slide | 169.92 | 206.5 |
-| [Tumor Cartography Core](https://labweave.co/labs/harvard-tumor-cartography-core) | Tier 2 fluorescent IHC, high-plex (4-6 Abs) | per slide | 324 | 393.75 |
-| [Tumor Cartography Core](https://labweave.co/labs/harvard-tumor-cartography-core) | Nanostring GeoMx (WTA) | per run | 21600 | 26250 |
-| [Tumor Cartography Core](https://labweave.co/labs/harvard-tumor-cartography-core) | 10X Xenium | per run | 33840 | 41125 |
 | [Emory Stem Cell and Organoids Core](https://labweave.co/labs/emory-stem-cell-organoids) | KO iPSC line (gene editing in human iPSC) | per line | 6276 |  |
 | [Emory Stem Cell and Organoids Core](https://labweave.co/labs/emory-stem-cell-organoids) | Knock-in point mutation iPSC line | per line | 6083 |  |
 | [Emory Stem Cell and Organoids Core](https://labweave.co/labs/emory-stem-cell-organoids) | iPSC to cerebral organoids (generation) | per generation | 1888 |  |
@@ -315,8 +306,8 @@ The prices 41 of these labs publish for investigators from other universities an
 | File | Rows |
 |---|---|
 | [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 72 published findings awaiting lab validation |
-| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 63 US labs that take outside projects |
-| [`data/prices.json`](data/prices.json) / [`data/prices.csv`](data/prices.csv) | 146 prices those labs publish for outside teams |
+| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 62 US labs that take outside projects |
+| [`data/prices.json`](data/prices.json) / [`data/prices.csv`](data/prices.csv) | 138 prices those labs publish for outside teams |
 
 ## Add a finding or a lab
 
@@ -328,6 +319,8 @@ The prices 41 of these labs publish for investigators from other universities an
 ## Cite this dataset
 
 Labweave. *Published computational-biology findings awaiting independent wet-lab validation* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25438028](https://doi.org/10.5281/zenodo.25438028)
+
+Research Resource Identifier: Labweave, [RRID:SCR_029490](https://scicrunch.org/resolver/RRID:SCR_029490).
 
 This DOI always resolves to the newest archived version; each version on Zenodo also has a DOI of its own.
 
