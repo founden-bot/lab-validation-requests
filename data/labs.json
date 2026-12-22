@@ -80,6 +80,19 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "columbia-single-cell",
+    "core": "Single Cell Analysis Core (Sulzberger Columbia Genome Center)",
+    "institution": "Columbia University",
+    "state": "NY",
+    "experiment_types": [
+      "Single-cell & sequencing"
+    ],
+    "services": "Runs single-cell RNA-seq and ATAC-seq on the 10x platform, with experimental and computational support.",
+    "official_page": "https://systemsbiology.columbia.edu/genome-center/single-cell-analysis-core",
+    "labweave_page": "https://labweave.co/labs/columbia-single-cell",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "whitehead-proteomics",
     "core": "Quantitative Proteomics Core",
     "institution": "Whitehead Institute (MIT)",
