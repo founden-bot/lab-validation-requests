@@ -4,7 +4,7 @@ Computational biology keeps producing predictions (a structure from AlphaFold3, 
 
 [Labweave](https://labweave.co) powers AI-accelerated research by connecting researchers and labs. This is its open data, refreshed from the same records the site shows. Every row was open when this export ran: each finding's quoted sentence and corresponding author were confirmed against the paper's open-access full text in PubMed Central, and each lab's outside-user offer and intake address against its official page. Labweave rechecks both every six hours and pauses a request or lab whose source changes, and this repository is refreshed from those records daily, so a paused row leaves here too. The live status of each row is on its Labweave page.
 
-**Last export: 2026-12-22** · 72 findings · 62 labs · 138 published prices
+**Last export: 2026-12-22** · 72 findings · 61 core facilities · 78 commercial labs · 138 published prices
 
 ## Published findings that need lab validation
 
@@ -99,7 +99,6 @@ Core facilities that state on their own page that they take work from other inst
 | [High Throughput Screening Center (HTSC), WashU Medicine](https://htsc.wustl.edu/) | Washington University in St. Louis | MO | Compound & genetic screens | [View on Labweave](https://labweave.co/labs/washu-htsc) |
 | [PATh PDX/CDX & Surgical Facility (College of Veterinary Medicine)](https://www.vet.cornell.edu/departments-centers-and-institutes/biomedical-and-translational-sciences/core-facilities/path-pdxcdx-surgical-facility) | Cornell University | NY | Animal efficacy models | [View on Labweave](https://labweave.co/labs/cornell-path-pdx) |
 | [Precision Cancer Modeling (PCM) Center, Yale Cancer Center Shared Resource](https://research.yale.edu/cores/pcm) | Yale University | CT | Animal efficacy models | [View on Labweave](https://labweave.co/labs/yale-pcm) |
-| [Single Cell Analysis Core (Sulzberger Columbia Genome Center)](https://systemsbiology.columbia.edu/genome-center/single-cell-analysis-core) | Columbia University | NY | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/columbia-single-cell) |
 | [Quantitative Proteomics Core](https://wi.mit.edu/core-facilities/proteomics) | Whitehead Institute (MIT) | MA | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/whitehead-proteomics) |
 | [Genomics and Bioinformatics Core Facility](https://www.slu.edu/medicine/medical-education/graduate-programs/biomedical-sciences/biochemistry-molecular-biology/facilities/genomics-bioinformatics-core-facility.php) | Saint Louis University | MO | Single-cell & sequencing | [View on Labweave](https://labweave.co/labs/slu-genomics) |
 | [Mass Spectrometry and Proteomics Core Facility](https://wertheim.scripps.ufl.edu/cores-and-technologies/mass-spectrometry-and-proteomics/) | University of Florida (Herbert Wertheim UF Scripps Institute) | FL | Proteomics & mass spec | [View on Labweave](https://labweave.co/labs/ufl-wertheim-ms) |
@@ -301,12 +300,30 @@ The prices 39 of these labs publish for investigators from other universities an
 | [Cell Technologies and Engineering Core (CTEC)](https://labweave.co/labs/salk-ctec) | CRISPR genotyping | per sample | 38 | 48 |
 | [Greehey CCRI Xenograft & Cell-Lines Core](https://labweave.co/labs/uthscsa-greehey-xenograft) | Viably frozen or snap-frozen PDX tumor tissue | per tube | 350 |  |
 
+## Commercial labs (CROs) by experiment
+
+78 contract research labs that run experiments for outside clients, from what each lab's own site prints. [Ask for quotes with one brief](https://labweave.co/labs/commercial).
+
+| Kind of work | Labs |
+|---|---|
+| [Animal study CROs](https://labweave.co/labs/commercial/animal-studies) | Airmeith Bioscience, Altogen Labs, Biobide, Champions Oncology, Evotec, ingenious targeting laboratory, InVivo Biosystems, Mirimus, Nuvisan, Ozgene, Reaction Biology, StageBio, Symeres, SynapCell, The Jackson Laboratory, ZeClinics |
+| [CRISPR and cell line engineering companies](https://labweave.co/labs/commercial/cell-line-engineering) | Airmeith Bioscience, Altogen Labs, Applied StemCell, Bioneer, bit.bio, BPS Bioscience, Cellecta, EditCo Bio, FyoniBio, RayBiotech |
+| [Sequencing service companies](https://labweave.co/labs/commercial/sequencing) | Admera Health, Cellecta, Champions Oncology, Domainex, Eurofins Genomics, Explicyte, Functional Biosciences, GENERI BIOTECH, GENEWIZ from Azenta Life Sciences, GENXMAP, InVivo Biosystems, Invivoscribe, Lexogen, Microsynth, MR DNA (Molecular Research LP), NeoGenomics, Phase Genomics, Plasmidsaurus, Poochon Scientific, Psomagen, Quintara Biosciences, SeqCenter, SeqMatic, Single Cell Discoveries |
+| [Proteomics and metabolomics companies](https://labweave.co/labs/commercial/proteomics-metabolomics) | Biognosys, Champions Oncology, Domainex, Explicyte, FyoniBio, GENXMAP, Human Metabolome Technologies America, IQ Proteomics, Lipotype, Metabolon, MS Bioworks, Poochon Scientific, Proteome Sciences, RayBiotech, Sapient, Single Cell Discoveries |
+| [Histology and spatial biology companies](https://labweave.co/labs/commercial/histology-spatial) | Altogen Labs, Champions Oncology, Concept Life Sciences, Explicyte, HistoServ, HistoWiz, iHisto, NeoGenomics, SeqMatic, Single Cell Discoveries, StageBio, VitroVivo Biotech, Vizgen, Wax-it Histology |
+| [Antibody and protein production companies](https://labweave.co/labs/commercial/antibodies-proteins) | 2bind, Adimab, Antibody Solutions, Bioneer, BPS Bioscience, Concept Life Sciences, Domainex, evitria, FyoniBio, leadXpro, ProImmune, Proteros, Rapid Novor, RayBiotech, Rockland Immunochemicals, YUMAB |
+| [Compound screening and medicinal chemistry CROs](https://labweave.co/labs/commercial/screening-medicinal-chemistry) | Altis Biosystems, Axxam, Biobide, BPS Bioscience, Cellecta, Cellectricon, Concept Life Sciences, Domainex, Evotec, leadXpro, Metrion Biosciences, Mirimus, Nuvisan, Proteros, Reaction Biology, SARomics Biostructures, Symeres, ZeClinics |
+| [Structural biology and binding assay CROs](https://labweave.co/labs/commercial/structure-binding) | 2bind, Biaffin, BPS Bioscience, Domainex, Evotec, leadXpro, Nuvisan, Proteros, Rapid Novor, Rockland Immunochemicals, SARomics Biostructures |
+| [Organoid and primary cell CROs](https://labweave.co/labs/commercial/organoids-primary-cells) | Altis Biosystems, Altogen Labs, AnaBios, Applied StemCell, Bioneer, Cellectricon, Champions Oncology, Domainex, Evotec, Explicyte, ProImmune |
+| [Electrophysiology CROs](https://labweave.co/labs/commercial/electrophysiology) | ApconiX, Axxam, Cellectricon, Metrion Biosciences, SynapCell |
+
 ## Data files
 
 | File | Rows |
 |---|---|
 | [`data/findings.json`](data/findings.json) / [`data/findings.csv`](data/findings.csv) | 72 published findings awaiting lab validation |
-| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 62 US labs that take outside projects |
+| [`data/labs.json`](data/labs.json) / [`data/labs.csv`](data/labs.csv) | 61 US labs that take outside projects |
+| [`data/commercial_labs.json`](data/commercial_labs.json) / [`data/commercial_labs.csv`](data/commercial_labs.csv) | 78 commercial labs with services, published prices and turnaround |
 | [`data/prices.json`](data/prices.json) / [`data/prices.csv`](data/prices.csv) | 138 prices those labs publish for outside teams |
 
 ## Add a finding or a lab
@@ -327,12 +344,3 @@ This DOI always resolves to the newest archived version; each version on Zenodo 
 ## License
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quoted sentences are short excerpts from open-access papers, each attributed to its authors and linked to its DOI; the papers keep their own licenses.
-
-## Registries and machine-readable indexes
-
-- **SciCrunch RRID:** [RRID:SCR_029490](https://scicrunch.org/resolver/RRID:SCR_029490)
-- **Zenodo archive (CC BY 4.0):** [doi:10.5281/zenodo.25438028](https://doi.org/10.5281/zenodo.25438028)
-- **ELIXIR bio.tools (validation requests):** [bio.tools/labweave_lab_validation_requests](https://bio.tools/labweave_lab_validation_requests)
-- **ELIXIR bio.tools (core facility prices):** [bio.tools/labweave_core_facility_prices](https://bio.tools/labweave_core_facility_prices)
-- **Live published core prices (64 experiment types):** [labweave.co/labs/prices](https://labweave.co/labs/prices)
-- **AI / LLM index:** [labweave.co/llms.txt](https://labweave.co/llms.txt)

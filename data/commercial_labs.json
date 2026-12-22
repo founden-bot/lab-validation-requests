@@ -1,0 +1,1913 @@
+[
+  {
+    "id": "2bind",
+    "lab": "2bind",
+    "website": "2bind.com",
+    "location": "Regensburg, Germany",
+    "services": [
+      "Antibodies and proteins",
+      "Structure and binding"
+    ],
+    "runs": [
+      "Binding screens with purified protein and cells",
+      "Affinity ranking and avidity",
+      "Kinetics of target and target cell binding",
+      "Ligand inhibition",
+      "Small-scale protein target purification"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://2bind.com/stand-alone-services/small-molecules/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#2bind",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "adimab",
+    "lab": "Adimab",
+    "website": "adimab.com",
+    "location": "Lebanon, NH, United States",
+    "services": [
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Funded antibody discovery programs",
+      "Yeast-based synthetic and immune library screening",
+      "Antibody engineering and developability",
+      "Multispecific and T cell engager engineering",
+      "TCR and protein engineering"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://adimab.com/partnering/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#adimab",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "admera-health",
+    "lab": "Admera Health",
+    "website": "admerahealth.com",
+    "location": "South Plainfield, NJ, United States",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Whole genome sequencing",
+      "Whole exome sequencing",
+      "Long-read sequencing",
+      "Methylation sequencing",
+      "Amplicon sequencing",
+      "Single-cell sequencing"
+    ],
+    "published_prices": [],
+    "turnaround": "About 10 days average turnaround",
+    "quality_standards": [
+      "CLIA",
+      "CAP"
+    ],
+    "source_page": "https://www.admerahealth.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#admera-health",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "airmeith-bioscience",
+    "lab": "Airmeith Bioscience",
+    "website": "airmeithbioscience.com",
+    "location": "Ireland",
+    "services": [
+      "Animal studies",
+      "Cell line engineering"
+    ],
+    "runs": [
+      "Knockout and humanised mouse models",
+      "Conditional and reporter mouse models",
+      "Rederivation to SOPF status",
+      "Cryopreservation and rapid colony expansion",
+      "In vitro cell-based assays (PCR, ELISA, Western blot, toxicity)"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://airmeithbioscience.com/partner-with-us/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#airmeith-bioscience",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "altis-biosystems",
+    "lab": "Altis Biosystems",
+    "website": "altisbiosystems.com",
+    "location": "Durham, NC, United States",
+    "services": [
+      "Screening and medicinal chemistry",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Intestinal permeability assays",
+      "Transporter and efflux studies",
+      "Metabolism assays",
+      "Drug-drug interaction studies",
+      "InflammaScreen inflammation screening",
+      "Gut hormone secretion assays"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.altisbiosystems.com/custom-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#altis-biosystems",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "altogen-labs",
+    "lab": "Altogen Labs",
+    "website": "altogenlabs.com",
+    "location": "Austin, TX, United States",
+    "services": [
+      "Animal studies",
+      "Cell line engineering",
+      "Histology and spatial",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Xenograft models",
+      "Patient-derived xenograft (PDX) models",
+      "Humanized mouse models",
+      "Stable cell line development",
+      "Cryopreservation and cell banking"
+    ],
+    "published_prices": [],
+    "turnaround": "Stable cell line development in 28 days",
+    "quality_standards": [
+      "GLP"
+    ],
+    "source_page": "https://altogenlabs.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#altogen-labs",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "anabios",
+    "lab": "AnaBios",
+    "website": "anabios.com",
+    "location": "San Diego, CA, United States",
+    "services": [
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Human DRG neuron assays",
+      "Human cardiomyocyte assays",
+      "Human hepatocyte assays",
+      "Precision-cut human lung slice assays"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://anabios.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/organoids-primary-cells#anabios",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "antibody-solutions",
+    "lab": "Antibody Solutions",
+    "website": "antibody.com",
+    "location": "Santa Clara, CA, United States",
+    "services": [
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Monoclonal antibody discovery",
+      "Polyclonal antibody discovery",
+      "Single B-cell sequencing and expression",
+      "Bioconjugation",
+      "Antigen development",
+      "Antibody manufacturing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.antibody.com/services-and-solutions",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#antibody-solutions",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "apconix",
+    "lab": "ApconiX",
+    "website": "apconix.com",
+    "location": "Alderley Edge, United Kingdom",
+    "services": [
+      "Electrophysiology"
+    ],
+    "runs": [
+      "hERG screening",
+      "CiPA ion channel panel",
+      "Cardiac MEA",
+      "Seizure MEA",
+      "Manual patch clamp"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.apconix.com/about-us/",
+    "labweave_page": "https://labweave.co/labs/commercial/electrophysiology#apconix",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "applied-stemcell",
+    "lab": "Applied StemCell",
+    "website": "appliedstemcell.com",
+    "location": "Milpitas, CA, United States",
+    "services": [
+      "Cell line engineering",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "CRISPR knock-in cell lines",
+      "iPSC gene editing",
+      "iPSC differentiation",
+      "Engineered cell line models",
+      "cGMP cell banking"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "GMP"
+    ],
+    "source_page": "https://appliedstemcell.com/cell-line-engineering-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#applied-stemcell",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "axxam",
+    "lab": "Axxam",
+    "website": "axxam.com",
+    "location": "Bresso, Italy",
+    "services": [
+      "Screening and medicinal chemistry",
+      "Electrophysiology"
+    ],
+    "runs": [
+      "Hit identification",
+      "Hit-to-lead chemistry",
+      "Screening platforms",
+      "Electrophysiology",
+      "Exploratory toxicology"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://axxam.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#axxam",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "biaffin",
+    "lab": "Biaffin",
+    "website": "biaffin.com",
+    "location": "Kassel, Germany",
+    "services": [
+      "Structure and binding"
+    ],
+    "runs": [
+      "Biacore SPR binding kinetics",
+      "Antibody characterisation and epitope mapping",
+      "Protein-protein interaction analysis",
+      "Kinase inhibitor SPR binding assays",
+      "Fc gamma receptor binding assays"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001"
+    ],
+    "source_page": "https://www.biaffin.com/services/biacore-spr-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/structure-binding#biaffin",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "biobide",
+    "lab": "Biobide",
+    "website": "biobide.com",
+    "location": "San Sebastián, Spain",
+    "services": [
+      "Animal studies",
+      "Screening and medicinal chemistry"
+    ],
+    "runs": [
+      "Zebrafish toxicity assays",
+      "Zebrafish efficacy assays",
+      "Zebrafish disease models",
+      "Aquatic ecotoxicology studies (fish, daphnia, algae)",
+      "Zebrafish sperm cryopreservation and in vitro fertilization"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "GLP"
+    ],
+    "source_page": "https://www.biobide.com/about-us",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#biobide",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "biognosys",
+    "lab": "Biognosys",
+    "website": "biognosys.com",
+    "location": "Schlieren, Switzerland",
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Discovery proteomics",
+      "Clinical and targeted proteomics",
+      "Chemoproteomics",
+      "Immunopeptidomics",
+      "Data solutions"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://biognosys.com/services/",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#biognosys",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bioneer",
+    "lab": "Bioneer",
+    "website": "bioneer.dk",
+    "location": "Hørsholm, Denmark",
+    "services": [
+      "Cell line engineering",
+      "Antibodies and proteins",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "3D cancer models",
+      "iPSC disease models",
+      "CRISPR gene editing",
+      "Recombinant protein expression",
+      "Dynamic gastric model",
+      "Molecular histology"
+    ],
+    "published_prices": [],
+    "turnaround": "As little as 5 weeks to purified protein",
+    "quality_standards": [
+      "GMP"
+    ],
+    "source_page": "https://bioneer.dk/our-services/in-vitro-modelling/",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#bioneer",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bit-bio",
+    "lab": "bit.bio",
+    "website": "bit.bio",
+    "location": "Cambridge, United Kingdom",
+    "services": [
+      "Cell line engineering"
+    ],
+    "runs": [
+      "Custom iPSC-derived cell development",
+      "Custom CRISPR screens",
+      "Custom disease model cells",
+      "Co-culture multicellular models"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.bit.bio/products/custom-cell-development",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#bit-bio",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bps-bioscience",
+    "lab": "BPS Bioscience",
+    "website": "bpsbioscience.com",
+    "location": "San Diego, CA, United States",
+    "services": [
+      "Cell line engineering",
+      "Antibodies and proteins",
+      "Screening and medicinal chemistry",
+      "Structure and binding"
+    ],
+    "runs": [
+      "Custom recombinant protein and antibody engineering",
+      "Stable and reporter cell line engineering",
+      "Compound screening and IC50 determination",
+      "Bio-layer interferometry binding kinetics",
+      "Lentivirus, AAV and VSV tool production"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001"
+    ],
+    "source_page": "https://bpsbioscience.com/custom-services",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#bps-bioscience",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "cellecta",
+    "lab": "Cellecta",
+    "website": "cellecta.com",
+    "location": "Mountain View, CA, United States",
+    "services": [
+      "Cell line engineering",
+      "Sequencing",
+      "Screening and medicinal chemistry"
+    ],
+    "runs": [
+      "Custom Cas9 and knock-in or knockout cell lines",
+      "Pooled CRISPR and shRNA genetic screens",
+      "Single-cell CRISPR screening",
+      "Lentiviral packaging",
+      "DriverMap AIR TCR and BCR profiling",
+      "Targeted RNA-seq expression profiling"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://cellecta.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#cellecta",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "cellectricon",
+    "lab": "Cellectricon",
+    "website": "cellectricon.com",
+    "location": "Mölndal, Sweden",
+    "services": [
+      "Screening and medicinal chemistry",
+      "Organoids and primary cells",
+      "Electrophysiology"
+    ],
+    "runs": [
+      "Neurotoxicity testing",
+      "Optical electrophysiology assays",
+      "iPSC-derived neuronal models",
+      "High-content phenotypic screening",
+      "Neuroinflammation microglia co-culture models"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://cellectricon.com/our-services/neurotoxicity/",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#cellectricon",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "champions-oncology",
+    "lab": "Champions Oncology",
+    "website": "championsoncology.com",
+    "location": "Rockville, MD, United States",
+    "services": [
+      "Animal studies",
+      "Sequencing",
+      "Proteomics and metabolomics",
+      "Histology and spatial",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "PDX efficacy studies",
+      "CDX models",
+      "Ex vivo solid tumor screening",
+      "Ex vivo hematological cancer screen",
+      "Mouse clinical trials (in vivo screening)"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.championsoncology.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#champions-oncology",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "concept-life-sciences",
+    "lab": "Concept Life Sciences",
+    "website": "conceptlifesciences.com",
+    "location": "Chapel-en-le-Frith, United Kingdom",
+    "services": [
+      "Histology and spatial",
+      "Antibodies and proteins",
+      "Screening and medicinal chemistry"
+    ],
+    "runs": [
+      "GLP and GCP bioanalysis",
+      "GCP-compliant histopathology",
+      "Spatial biology studies",
+      "Recombinant protein expression",
+      "GMP API manufacture"
+    ],
+    "published_prices": [],
+    "turnaround": "1 to 2 weeks for a tailored bioanalysis method tier",
+    "quality_standards": [
+      "GLP",
+      "GMP"
+    ],
+    "source_page": "https://www.conceptlifesciences.com/services/biology/histology",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#concept-life-sciences",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "domainex",
+    "lab": "Domainex",
+    "website": "domainex.co.uk",
+    "location": "Cambridge, United Kingdom",
+    "services": [
+      "Sequencing",
+      "Proteomics and metabolomics",
+      "Antibodies and proteins",
+      "Screening and medicinal chemistry",
+      "Structure and binding",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Cryo-EM and X-ray crystallography",
+      "SPR, ITC and MST biophysics",
+      "Hit-to-lead medicinal chemistry",
+      "Antibody production in mammalian cells",
+      "Membrane protein production (PureDisc)",
+      "LC-MS proteomics and metabolomics"
+    ],
+    "published_prices": [],
+    "turnaround": "Purified antibodies usually within 2 to 3 weeks",
+    "quality_standards": [],
+    "source_page": "https://www.domainex.co.uk/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#domainex",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "editco-bio",
+    "lab": "EditCo Bio",
+    "website": "editco.bio",
+    "location": "Redwood City, CA, United States",
+    "services": [
+      "Cell line engineering"
+    ],
+    "runs": [
+      "Knockout cell lines",
+      "HiBiT-tagged knock-in cell lines",
+      "XDel multi-guide knockouts",
+      "Immortalized and iPSC cell line development",
+      "Primary cell engineering"
+    ],
+    "published_prices": [],
+    "turnaround": "As little as 7 weeks for custom HiBiT-tagged cell lines",
+    "quality_standards": [],
+    "source_page": "https://www.editco.bio/immortalized-crispr-cell-line-development",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#editco-bio",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "eurofins-genomics",
+    "lab": "Eurofins Genomics",
+    "website": "eurofinsgenomics.com",
+    "location": "Louisville, KY, United States",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Sanger sequencing",
+      "Nanopore whole plasmid sequencing",
+      "GLP confirmatory Sanger sequencing",
+      "GMP sequencing",
+      "Fragment analysis",
+      "Amplicon sequencing"
+    ],
+    "published_prices": [
+      "Nanopore sequencing (starting price) $15 per sample",
+      "Fragment analysis, Ready2Load tube $5.30 per sample"
+    ],
+    "turnaround": "",
+    "quality_standards": [
+      "GLP",
+      "GMP"
+    ],
+    "source_page": "https://eurofinsgenomics.com/en/contact/contact/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#eurofins-genomics",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "evitria",
+    "lab": "evitria",
+    "website": "evitria.com",
+    "location": "Zurich-Fahrweid, Switzerland",
+    "services": [
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Recombinant antibody expression in CHO cells",
+      "Afucosylated antibody production",
+      "Fc-silenced antibody production",
+      "Bispecific antibody production",
+      "High-throughput antibody production",
+      "Other recombinant protein expression"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.evitria.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#evitria",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "evotec",
+    "lab": "Evotec",
+    "website": "evotec.com",
+    "location": "Hamburg, Germany",
+    "services": [
+      "Animal studies",
+      "Screening and medicinal chemistry",
+      "Structure and binding",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Hit identification and screening",
+      "In vivo pharmacology studies",
+      "iPSC-based disease models and drug screens",
+      "Structural biology services",
+      "ADME and PK studies"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.evotec.com/solutions/drug-discovery-preclinical-development/discovery",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#evotec",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "explicyte",
+    "lab": "Explicyte",
+    "website": "explicyte.com",
+    "location": "Bordeaux, France",
+    "services": [
+      "Sequencing",
+      "Proteomics and metabolomics",
+      "Histology and spatial",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Tumor killing assays (ADCC, T-cell, antigen-specific)",
+      "Patient-derived 3D tumor models",
+      "Immune cell activation and migration assays",
+      "Cytokine release assays",
+      "IHC and multiplex IF tissue biomarker services",
+      "Spatial transcriptomics on Xenium and Visium HD"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 13485",
+      "ISO 9001"
+    ],
+    "source_page": "https://www.explicyte.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#explicyte",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "functional-biosciences",
+    "lab": "Functional Biosciences",
+    "website": "functionalbio.com",
+    "location": "Madison, WI, United States",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Sanger sequencing",
+      "Full plasmid sequencing",
+      "Primer walking",
+      "Plasmid purification",
+      "PCR",
+      "Fragment analysis"
+    ],
+    "published_prices": [
+      "Sanger sequencing, individual sample $7 per reaction",
+      "Sanger sequencing, 96-well plate $360 per plate",
+      "Full plasmid sequencing $14 per plasmid",
+      "Plasmid purification $4.00 per sample",
+      "PCR $3.50 per sample"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://functionalbio.com/about/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#functional-biosciences",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "fyonibio",
+    "lab": "FyoniBio",
+    "website": "fyonibio.com",
+    "location": "Berlin, Germany",
+    "services": [
+      "Cell line engineering",
+      "Proteomics and metabolomics",
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Cell line development",
+      "Process development",
+      "Mass spectrometry analytics",
+      "Clinical bioanalysis",
+      "Functional and potency bioassays"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001"
+    ],
+    "source_page": "https://www.fyonibio.com/services/clinical-bioanalysis/",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#fyonibio",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "generi-biotech",
+    "lab": "GENERI BIOTECH",
+    "website": "generi-biotech.com",
+    "location": "Hradec Králové, Czech Republic",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Biodistribution DNA/RNA testing",
+      "Cell line authentication by DNA genotyping",
+      "Sanger sequencing mutation analysis",
+      "Viral seed qPCR adventitious agents testing",
+      "Gene therapy preclinical safety testing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "GMP",
+      "ISO 9001",
+      "ISO 13485"
+    ],
+    "source_page": "https://www.generi-biotech.com/categories/gmp-glp-testing-en/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#generi-biotech",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "azenta",
+    "lab": "GENEWIZ from Azenta Life Sciences",
+    "website": "genewiz.com",
+    "location": "South Plainfield, NJ, United States",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Next-generation sequencing",
+      "Sanger sequencing",
+      "Whole plasmid and amplicon sequencing",
+      "Gene synthesis",
+      "Oligo synthesis",
+      "Clinical whole genome sequencing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "GLP",
+      "CLIA",
+      "CAP",
+      "ISO 9001"
+    ],
+    "source_page": "https://www.genewiz.com/en-gb/public/company/about-us",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#azenta",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "genxmap",
+    "lab": "GENXMAP",
+    "website": "genxmap.com",
+    "location": "Marseille, France",
+    "services": [
+      "Sequencing",
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "16S and shotgun microbiome sequencing",
+      "Extracellular vesicle isolation and cargo analysis",
+      "DNA, RNA and protein extraction",
+      "Transcriptomic and proteomic profiling",
+      "Multi-omics biomarker discovery"
+    ],
+    "published_prices": [],
+    "turnaround": "3 business days for regular services after validated receipt",
+    "quality_standards": [],
+    "source_page": "https://www.genxmap.com/services",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#genxmap",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "histoserv",
+    "lab": "HistoServ",
+    "website": "histoservinc.com",
+    "location": "Germantown, MD, United States",
+    "services": [
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Paraffin histology",
+      "Frozen histology",
+      "Plastic histology",
+      "IHC and IFC staining",
+      "Histopathology slide review by a board-certified veterinary pathologist"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.histoservinc.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#histoserv",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "histowiz",
+    "lab": "HistoWiz",
+    "website": "home.histowiz.com",
+    "location": "Long Island City, NY, United States",
+    "services": [
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Routine H&E and special stains",
+      "Immunohistochemistry (IHC)",
+      "Immunofluorescence (IF) with multiplex panels",
+      "GLP histology, IHC and pathology consultation",
+      "Digital slide archiving and image analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "10 day turnaround for immunostaining",
+    "quality_standards": [
+      "GLP"
+    ],
+    "source_page": "https://home.histowiz.com/histology/",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#histowiz",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "hmt",
+    "lab": "Human Metabolome Technologies America",
+    "website": "en.humanmetabolome.com",
+    "location": "Japan",
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "OMEGA Scan Advanced untargeted metabolomics",
+      "C-SCOPE panel",
+      "F-SCOPE isotope tracing",
+      "M-SCAN lipid mediators",
+      "Mid-molar peptidomics"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://en.humanmetabolome.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#hmt",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "ihisto",
+    "lab": "iHisto",
+    "website": "ihisto.io",
+    "location": "Salem, MA, United States",
+    "services": [
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Tissue processing and embedding",
+      "Routine histology and special stains",
+      "IHC, IF and biomarker staining",
+      "Spatial biology and multiplex imaging",
+      "Whole slide imaging and digital pathology",
+      "Quantitative pathology and image analysis",
+      "Pathologist review and study reporting"
+    ],
+    "published_prices": [
+      "H&E staining $6 per slide (regular slide)",
+      "Tissue trimming, processing and embedding (FFPE/OCT) $13 per block (regular block)",
+      "FFPE sectioning $7 per slide (regular slide, 2 sections)",
+      "Special staining (Group 1) $13 per slide (regular slide)",
+      "Immunohistochemistry (IHC) staining, manual $46 per slide (regular slide)"
+    ],
+    "turnaround": "About 10 business days after project confirmation, rush options on feasibility review",
+    "quality_standards": [
+      "GLP"
+    ],
+    "source_page": "https://www.ihisto.io/about-us",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#ihisto",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "ingenious-targeting",
+    "lab": "ingenious targeting laboratory",
+    "website": "genetargeting.com",
+    "location": "Holbrook, NY, United States",
+    "services": [
+      "Animal studies"
+    ],
+    "runs": [
+      "Knockout mouse models",
+      "Knockin mouse models",
+      "Conditional knockout mice",
+      "Humanized mouse models",
+      "Phenotyping and PK/PD studies in mice"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.genetargeting.com/about-itl/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#ingenious-targeting",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "invivo-biosystems",
+    "lab": "InVivo Biosystems",
+    "website": "invivobiosystems.com",
+    "location": "Eugene, OR, United States",
+    "services": [
+      "Animal studies",
+      "Sequencing"
+    ],
+    "runs": [
+      "Zebrafish CRISPR knock-in and knockout models",
+      "Zebrafish Tol2 transgenic lines",
+      "C. elegans knock-in and transgenic strains",
+      "Compound efficacy and toxicity studies",
+      "Global gene expression profiling"
+    ],
+    "published_prices": [
+      "C. elegans knock-in service, Full Build $3,812 and up (Full Build package)",
+      "C. elegans knock-in service, Candidate Lines $2,679 and up (Candidate Lines package)"
+    ],
+    "turnaround": "8 weeks and up for the C. elegans knock-in Full Build",
+    "quality_standards": [],
+    "source_page": "https://invivobiosystems.com/in-vivo-models/zebrafish-genome-editing/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#invivo-biosystems",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "invivoscribe",
+    "lab": "Invivoscribe",
+    "website": "invivoscribe.com",
+    "location": "San Diego, CA, United States",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Clinical next-generation sequencing panels for leukemia",
+      "Clinical PCR and molecular MRD assays",
+      "Clinical flow cytometry testing for clinical trials",
+      "Companion diagnostic (CDx) assay development",
+      "Custom clinical lab development for laboratory developed tests"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 13485",
+      "CLIA",
+      "CAP"
+    ],
+    "source_page": "https://invivoscribe.com/clinical-lab-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#invivoscribe",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "iq-proteomics",
+    "lab": "IQ Proteomics",
+    "website": "iqproteomics.com",
+    "location": "Framingham, MA, United States",
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Discovery proteomics",
+      "TMT and DIA proteome profiling",
+      "PTM proteomics",
+      "Targeted proteomics",
+      "Chemoproteomics",
+      "Degrader profiling"
+    ],
+    "published_prices": [],
+    "turnaround": "About 3 weeks for DIA and targeted assays, about 4 weeks for TMT, from project start",
+    "quality_standards": [],
+    "source_page": "https://iqproteomics.com/facilities/",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#iq-proteomics",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "leadxpro",
+    "lab": "leadXpro",
+    "website": "leadxpro.com",
+    "location": "Villigen, Switzerland",
+    "services": [
+      "Antibodies and proteins",
+      "Screening and medicinal chemistry",
+      "Structure and binding"
+    ],
+    "runs": [
+      "Protein expression and purification",
+      "Grating-coupled interferometry binding assays",
+      "Cryo-EM structure determination",
+      "Time-resolved X-ray crystallography",
+      "Virtual screening"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://leadxpro.com/services/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#leadxpro",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lexogen",
+    "lab": "Lexogen",
+    "website": "lexogen.com",
+    "location": "Vienna, Austria",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Whole transcriptome RNA sequencing",
+      "FFPE RNA sequencing",
+      "Single-cell RNA sequencing",
+      "Small RNA sequencing",
+      "Sequencing of customer-made libraries"
+    ],
+    "published_prices": [],
+    "turnaround": "4 to 6 weeks for Lexogen NGS Services packages",
+    "quality_standards": [],
+    "source_page": "https://www.lexogen.com/services/sequencing-only/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#lexogen",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lipotype",
+    "lab": "Lipotype",
+    "website": "lipotype.com",
+    "location": "Dresden, Germany",
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Standard human plasma lipidomics",
+      "Standard human serum lipidomics",
+      "Subcellular lipidomics",
+      "Lipidomics data analysis and reporting"
+    ],
+    "published_prices": [],
+    "turnaround": "6 weeks for standard human plasma lipidomics",
+    "quality_standards": [],
+    "source_page": "https://www.lipotype.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#lipotype",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "metabolon",
+    "lab": "Metabolon",
+    "website": "metabolon.com",
+    "location": "Morrisville, NC, United States",
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Untargeted global discovery metabolomics",
+      "Targeted metabolomics panels",
+      "Lipidomics",
+      "Microbiome metabolomics",
+      "Biomarker discovery analysis",
+      "Pharmacokinetics analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001",
+      "CLIA",
+      "CAP"
+    ],
+    "source_page": "https://www.metabolon.com/services/",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#metabolon",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "metrion-biosciences",
+    "lab": "Metrion Biosciences",
+    "website": "metrionbiosciences.com",
+    "location": "Cambridge, United Kingdom",
+    "services": [
+      "Screening and medicinal chemistry",
+      "Electrophysiology"
+    ],
+    "runs": [
+      "Ion channel screening assays",
+      "Manual and automated patch clamp",
+      "hERG and cardiac safety screening",
+      "Neuronal firing assays",
+      "High-throughput screening in 384-well plates"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://metrionbiosciences.com/contact/",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#metrion-biosciences",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "microsynth",
+    "lab": "Microsynth",
+    "website": "microsynth.com",
+    "location": "Balgach, Switzerland",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Sanger sequencing",
+      "Nanopore full plasmid sequencing",
+      "Amplicon deep sequencing",
+      "CRISPR Cas9 sequencing",
+      "Primer walking",
+      "AAV sequencing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001",
+      "ISO 13485",
+      "ISO 17025",
+      "GMP"
+    ],
+    "source_page": "https://www.microsynth.com/standard-services.html",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#microsynth",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "mirimus",
+    "lab": "Mirimus",
+    "website": "mirimus.com",
+    "location": "Brooklyn, NY, United States",
+    "services": [
+      "Animal studies",
+      "Screening and medicinal chemistry"
+    ],
+    "runs": [
+      "Custom transgenic mouse and rat models",
+      "Inducible RNAi models",
+      "Cancer, syngeneic and PDX models",
+      "Small molecule and biologic screening",
+      "In vivo efficacy and safety testing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.mirimus.com/mirimus-services",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#mirimus",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "mr-dna",
+    "lab": "MR DNA (Molecular Research LP)",
+    "website": "mrdnalab.com",
+    "location": "Shallowater, TX, United States",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Genome sequencing",
+      "RNA sequencing",
+      "Targeted sequencing panels",
+      "Metagenome sequencing",
+      "Amplicon sequencing",
+      "16S ribosomal sequencing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.mrdnalab.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#mr-dna",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "ms-bioworks",
+    "lab": "MS Bioworks",
+    "website": "msbioworks.com",
+    "location": "Ann Arbor, MI, United States",
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Immunopeptidomics",
+      "Proteome screening",
+      "Quantitative proteomics",
+      "Protein complex mapping",
+      "Post-translational modification analysis",
+      "Reactive cysteine profiling"
+    ],
+    "published_prices": [
+      "Proteome screening $260.41 per well"
+    ],
+    "turnaround": "About 2 weeks typical for proteome screening",
+    "quality_standards": [],
+    "source_page": "https://www.msbioworks.com/services/",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#ms-bioworks",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "neogenomics",
+    "lab": "NeoGenomics",
+    "website": "neogenomics.com",
+    "location": "Fort Myers, FL, United States",
+    "services": [
+      "Sequencing",
+      "Histology and spatial"
+    ],
+    "runs": [
+      "NGS-based MRD testing",
+      "Flow cytometry-based MRD",
+      "Spatial analysis",
+      "Companion diagnostic confirmations",
+      "Clinical trial laboratory testing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "CAP",
+      "CLIA"
+    ],
+    "source_page": "https://www.neogenomics.com/biopharma-partnerships",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#neogenomics",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nuvisan",
+    "lab": "Nuvisan",
+    "website": "nuvisan.com",
+    "location": "Neu-Ulm, Germany",
+    "services": [
+      "Animal studies",
+      "Screening and medicinal chemistry",
+      "Structure and binding"
+    ],
+    "runs": [
+      "In vivo pharmacology",
+      "In vivo toxicology and safety pharmacology",
+      "In vivo DMPK and metabolite identification",
+      "High-throughput compound screening",
+      "Macromolecular crystallography, NMR and cryo-EM"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "GLP"
+    ],
+    "source_page": "https://www.nuvisan.com/our-clients/partnerships",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#nuvisan",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "ozgene",
+    "lab": "Ozgene",
+    "website": "ozgene.com",
+    "location": "Perth, Australia",
+    "services": [
+      "Animal studies"
+    ],
+    "runs": [
+      "Custom knockout mice",
+      "Knock-in mice",
+      "Humanized mice",
+      "Transgenic mice",
+      "Custom breeding and husbandry",
+      "Cryopreservation",
+      "Genotyping"
+    ],
+    "published_prices": [],
+    "turnaround": "Custom breeding needs a minimum lead time of 12 weeks",
+    "quality_standards": [
+      "AAALAC"
+    ],
+    "source_page": "https://www.ozgene.com/services/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#ozgene",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "phase-genomics",
+    "lab": "Phase Genomics",
+    "website": "phasegenomics.com",
+    "location": "Seattle, WA, United States",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Hi-C library prep",
+      "De novo genome assembly",
+      "3D conformational mapping",
+      "Metagenome deconvolution",
+      "Parental haplotype phasing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://phasegenomics.com/products/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#phase-genomics",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "plasmidsaurus",
+    "lab": "Plasmidsaurus",
+    "website": "plasmidsaurus.com",
+    "location": "",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Whole-plasmid sequencing",
+      "RNA-seq with analysis",
+      "16S, 18S and ITS microbiome sequencing",
+      "Shotgun metagenomics"
+    ],
+    "published_prices": [
+      "RNA-seq with analysis $50 academic, $80 industry per sample",
+      "Whole-plasmid sequencing under 25 kb $15 per purified sample",
+      "Shotgun microbiome sequencing from $90 per sample"
+    ],
+    "turnaround": "RNA-seq results in 3 days",
+    "quality_standards": [],
+    "source_page": "https://plasmidsaurus.com/plasmids",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#plasmidsaurus",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "poochon",
+    "lab": "Poochon Scientific",
+    "website": "poochonscientific.com",
+    "location": "Frederick, MD, United States",
+    "services": [
+      "Sequencing",
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Sanger DNA sequencing",
+      "Whole plasmid sequencing",
+      "Whole genome sequencing",
+      "Intact protein analysis",
+      "Quantitative proteomics"
+    ],
+    "published_prices": [],
+    "turnaround": "3 business days for a la carte protein services such as SDS-PAGE",
+    "quality_standards": [],
+    "source_page": "https://www.poochonscientific.com/services/protein-mass-spectrometry/a-la-carte/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#poochon",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "proimmune",
+    "lab": "ProImmune",
+    "website": "proimmune.com",
+    "location": "Eynsham, United Kingdom",
+    "services": [
+      "Antibodies and proteins",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Custom peptide synthesis",
+      "T cell ELISpot assays",
+      "MHC class I pentamer flow cytometry",
+      "MHC class I and II binding assays",
+      "Mixed lymphocyte reaction assays"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.proimmune.com/immunocytometry-assay-service",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#proimmune",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "proteome-sciences",
+    "lab": "Proteome Sciences",
+    "website": "proteomics.com",
+    "location": "United Kingdom",
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "TMT-based quantitative proteomics discovery",
+      "Targeted mass spectrometry assays",
+      "Post Translational Modifications (PTM) Analysis",
+      "Peptidomics and MHC immunopeptidomics",
+      "Plasma and serum biomarker discovery"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001"
+    ],
+    "source_page": "https://www.proteomics.com/services",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#proteome-sciences",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "proteros",
+    "lab": "Proteros",
+    "website": "proteros.com",
+    "location": "Martinsried, Germany",
+    "services": [
+      "Antibodies and proteins",
+      "Screening and medicinal chemistry",
+      "Structure and binding"
+    ],
+    "runs": [
+      "X-ray crystallography",
+      "Cryo-EM structure determination",
+      "Crystallographic fragment screening",
+      "Biophysics and screening assays",
+      "Protein construct design and production"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.proteros.com/structural-biology-services",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#proteros",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "psomagen",
+    "lab": "Psomagen",
+    "website": "psomagen.com",
+    "location": "United States",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Whole genome sequencing",
+      "Whole exome sequencing",
+      "Long-read sequencing",
+      "Sanger sequencing",
+      "Amplicon sequencing",
+      "mRNA sequencing"
+    ],
+    "published_prices": [
+      "10x Genomics Atera whole transcriptome analysis $16,000 per slide"
+    ],
+    "turnaround": "",
+    "quality_standards": [
+      "CLIA",
+      "CAP"
+    ],
+    "source_page": "https://www.psomagen.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#psomagen",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "quintara",
+    "lab": "Quintara Biosciences",
+    "website": "quintarabio.com",
+    "location": "Louisville, KY, United States",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Sanger sequencing",
+      "Nanopore whole plasmid sequencing",
+      "Whole genome sequencing",
+      "Amplicon sequencing",
+      "Bulk RNA-seq",
+      "Single-cell sequencing"
+    ],
+    "published_prices": [],
+    "turnaround": "2-week turnaround for plasmid prep and mRNA-LNP",
+    "quality_standards": [],
+    "source_page": "https://www.quintarabio.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#quintara",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "rapid-novor",
+    "lab": "Rapid Novor",
+    "website": "rapidnovor.com",
+    "location": "Kitchener, Canada",
+    "services": [
+      "Antibodies and proteins",
+      "Structure and binding"
+    ],
+    "runs": [
+      "Antibody sequencing",
+      "REmAb recombinant antibody projects",
+      "HDX-MS epitope mapping",
+      "Surface plasmon resonance"
+    ],
+    "published_prices": [],
+    "turnaround": "2 to 3 weeks for most REmAb projects",
+    "quality_standards": [],
+    "source_page": "https://www.rapidnovor.com/about/partner-program/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#rapid-novor",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "raybiotech",
+    "lab": "RayBiotech",
+    "website": "raybiotech.com",
+    "location": "Peachtree Corners, GA, United States",
+    "services": [
+      "Cell line engineering",
+      "Proteomics and metabolomics",
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "ELISA service projects",
+      "Multiplex immunoassay and custom array services",
+      "Proteomic services",
+      "Custom antibody production",
+      "Custom protein production",
+      "Stable cell line generation"
+    ],
+    "published_prices": [],
+    "turnaround": "3 to 5 weeks from sample receipt for ELISA service projects",
+    "quality_standards": [
+      "GLP",
+      "CLIA",
+      "ISO 13485",
+      "ISO 17025",
+      "GMP"
+    ],
+    "source_page": "https://www.raybiotech.com/cro-services",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#raybiotech",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "reaction-biology",
+    "lab": "Reaction Biology",
+    "website": "reactionbiology.com",
+    "location": "Malvern, PA, United States",
+    "services": [
+      "Animal studies",
+      "Screening and medicinal chemistry"
+    ],
+    "runs": [
+      "Kinase screening",
+      "Orthotopic tumor models",
+      "Subcutaneous tumor models",
+      "Metastasis models",
+      "GLP toxicology"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001"
+    ],
+    "source_page": "https://www.reactionbiology.com/about/our-company/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#reaction-biology",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "rockland",
+    "lab": "Rockland Immunochemicals",
+    "website": "rockland.com",
+    "location": "Limerick, PA, United States",
+    "services": [
+      "Antibodies and proteins",
+      "Structure and binding"
+    ],
+    "runs": [
+      "Custom monoclonal antibodies",
+      "Custom polyclonal antibodies",
+      "Custom recombinant antibodies",
+      "Antibody affinity maturation",
+      "Bio-layer interferometry"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.rockland.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#rockland",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "sapient",
+    "lab": "Sapient",
+    "website": "sapient.bio",
+    "location": "San Diego, CA, United States",
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Discovery metabolomics and lipidomics",
+      "Discovery proteomics",
+      "Targeted protein assays",
+      "FFPE tissue proteomics",
+      "Biomarker discovery and validation"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://sapient.bio/about-sapient-biomarker-discovery-lab-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#sapient",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "saromics-biostructures",
+    "lab": "SARomics Biostructures",
+    "website": "saromics.com",
+    "location": "Lund, Sweden",
+    "services": [
+      "Screening and medicinal chemistry",
+      "Structure and binding"
+    ],
+    "runs": [
+      "X-ray crystallography of protein-ligand complexes",
+      "NMR spectroscopy of proteins",
+      "Antibody structure and epitope mapping",
+      "Fragment screening by weak-affinity chromatography",
+      "Structure-based protein optimization"
+    ],
+    "published_prices": [],
+    "turnaround": "2 to 8 weeks for ligand-complex structure determination",
+    "quality_standards": [],
+    "source_page": "https://www.saromics.com/saromics-biostructures-contact/",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#saromics-biostructures",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "seqcenter",
+    "lab": "SeqCenter",
+    "website": "seqcenter.com",
+    "location": "Pittsburgh, PA, United States",
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Illumina whole genome sequencing",
+      "Illumina RNA sequencing",
+      "Oxford Nanopore sequencing",
+      "PacBio Iso-Seq sequencing",
+      "Metagenome sequencing",
+      "SARS-CoV-2 sequencing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.seqcenter.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#seqcenter",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "seqmatic",
+    "lab": "SeqMatic",
+    "website": "seqmatic.com",
+    "location": "Fremont, CA, United States",
+    "services": [
+      "Sequencing",
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Whole genome and whole exome sequencing",
+      "RNA and miRNA sequencing",
+      "Epigenomics and methylation sequencing",
+      "Metagenomics and viral genome sequencing",
+      "Histopathology, IHC and IF staining"
+    ],
+    "published_prices": [],
+    "turnaround": "1 to 2 weeks from sample receipt to data delivery for most sequencing projects",
+    "quality_standards": [
+      "CLIA",
+      "CAP"
+    ],
+    "source_page": "https://www.seqmatic.com/services/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#seqmatic",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "single-cell-discoveries",
+    "lab": "Single Cell Discoveries",
+    "website": "scdiscoveries.com",
+    "location": "Utrecht, Netherlands",
+    "services": [
+      "Sequencing",
+      "Proteomics and metabolomics",
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Single-cell RNA sequencing",
+      "Spatial transcriptomics",
+      "Bulk RNA and DNA sequencing",
+      "Proteomics",
+      "Molecular bioanalysis",
+      "GLP and GCLP studies"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "GLP"
+    ],
+    "source_page": "https://www.scdiscoveries.com/services/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#single-cell-discoveries",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "stagebio",
+    "lab": "StageBio",
+    "website": "stagebio.com",
+    "location": "Frederick, MD, United States",
+    "services": [
+      "Animal studies",
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Necropsy support",
+      "Histology and slide production",
+      "Toxicologic pathology reporting",
+      "IHC, IF and ISH biomarker assays",
+      "Digital pathology and image analysis",
+      "Biorepository and archiving"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "GLP"
+    ],
+    "source_page": "https://www.stagebio.com/company-overview",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#stagebio",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "symeres",
+    "lab": "Symeres",
+    "website": "symeres.com",
+    "location": "Nijmegen, Netherlands",
+    "services": [
+      "Animal studies",
+      "Screening and medicinal chemistry"
+    ],
+    "runs": [
+      "Medicinal and synthetic chemistry for hit-to-lead",
+      "In vitro and in vivo ADME studies",
+      "In vitro toxicology",
+      "Preclinical drug substance manufacturing",
+      "GMP manufacturing",
+      "Lipid and polymer drug delivery chemistry"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "GMP",
+      "GLP",
+      "AAALAC"
+    ],
+    "source_page": "https://symeres.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#symeres",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "synapcell",
+    "lab": "SynapCell",
+    "website": "synapcell.com",
+    "location": "Saint Ismier, France",
+    "services": [
+      "Animal studies",
+      "Electrophysiology"
+    ],
+    "runs": [
+      "Preclinical in vivo EEG for CNS drug discovery",
+      "Amygdala kindling seizure model",
+      "Sleep and vigilance state EEG",
+      "Translational EEG biomarker analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://synapcell.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#synapcell",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "jax",
+    "lab": "The Jackson Laboratory",
+    "website": "jax.org",
+    "location": "Bar Harbor, ME, United States",
+    "services": [
+      "Animal studies"
+    ],
+    "runs": [
+      "In vivo efficacy studies in mice",
+      "Immune-humanized PDX oncology models",
+      "Therapeutic antibody evaluation in humanized mice",
+      "Diabetes, obesity and NASH models",
+      "Custom CRISPR knock-in mouse models"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.jax.org/jax-mice-and-services/preclinical-research-services",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#jax",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "vitrovivo-biotech",
+    "lab": "VitroVivo Biotech",
+    "website": "vitrovivo.com",
+    "location": "Rockville, MD, United States",
+    "services": [
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Routine histology and special stains",
+      "Laser capture microdissection",
+      "Cryotomy (frozen sectioning)",
+      "IHC, IF and RNAscope in situ hybridization",
+      "Histopathology images and analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "4 to 7 days for IHC services",
+    "quality_standards": [],
+    "source_page": "https://vitrovivo.com/laser-capture-microdissection-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#vitrovivo-biotech",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "vizgen",
+    "lab": "Vizgen",
+    "website": "vizgen.com",
+    "location": "Waltham, MA, United States",
+    "services": [
+      "Histology and spatial"
+    ],
+    "runs": [
+      "MERFISH 2.0 spatial transcriptomics on MERSCOPE Ultra",
+      "Spatial proteomics with MERSCOPE CoMap",
+      "Volumetric tissue mapping",
+      "Custom gene panels up to 1,000 genes",
+      "Spatial transcriptomics data analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://vizgen.com/services/spatial-transcriptomics-analysis-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#vizgen",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "wax-it-histology",
+    "lab": "Wax-it Histology",
+    "website": "waxitinc.com",
+    "location": "Vancouver, Canada",
+    "services": [
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Routine paraffin and cryo histology",
+      "Special stains",
+      "Immunohistochemistry (IHC)",
+      "Immunofluorescence (IF)",
+      "Medical device histopathology"
+    ],
+    "published_prices": [],
+    "turnaround": "10 business days for a standard histology project",
+    "quality_standards": [
+      "GLP"
+    ],
+    "source_page": "https://waxitinc.com/routine-histology/",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#wax-it-histology",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "yumab",
+    "lab": "YUMAB",
+    "website": "yumab.com",
+    "location": "Braunschweig, Germany",
+    "services": [
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Phage display antibody discovery",
+      "Mammalian cell display",
+      "Antibody engineering",
+      "Antibody humanization",
+      "Custom antibody libraries"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://yumab.com/antibody-discovery/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#yumab",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "zeclinics",
+    "lab": "ZeClinics",
+    "website": "zeclinics.com",
+    "location": "Sant Feliu de Llobregat, Spain",
+    "services": [
+      "Animal studies",
+      "Screening and medicinal chemistry"
+    ],
+    "runs": [
+      "Fish embryo acute toxicity testing",
+      "Developmental and neurotoxicity testing",
+      "Zebrafish disease models",
+      "Transgenic and CRISPR knockout zebrafish",
+      "Transcriptomics"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.zeclinics.com/about-us/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#zeclinics",
+    "last_verified": "2026-12-22"
+  }
+]
