@@ -327,3 +327,12 @@ This DOI always resolves to the newest archived version; each version on Zenodo 
 ## License
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quoted sentences are short excerpts from open-access papers, each attributed to its authors and linked to its DOI; the papers keep their own licenses.
+
+## Registries and machine-readable indexes
+
+- **SciCrunch RRID:** [RRID:SCR_029490](https://scicrunch.org/resolver/RRID:SCR_029490)
+- **Zenodo archive (CC BY 4.0):** [doi:10.5281/zenodo.25438028](https://doi.org/10.5281/zenodo.25438028)
+- **ELIXIR bio.tools (validation requests):** [bio.tools/labweave_lab_validation_requests](https://bio.tools/labweave_lab_validation_requests)
+- **ELIXIR bio.tools (core facility prices):** [bio.tools/labweave_core_facility_prices](https://bio.tools/labweave_core_facility_prices)
+- **Live published core prices (64 experiment types):** [labweave.co/labs/prices](https://labweave.co/labs/prices)
+- **AI / LLM index:** [labweave.co/llms.txt](https://labweave.co/llms.txt)
