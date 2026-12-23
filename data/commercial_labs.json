@@ -1,9 +1,42 @@
 [
   {
+    "id": "28bio",
+    "lab": "28bio",
+    "website": "28bio.com",
+    "location": "United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.biospace.com/press-releases/28bio-launches-cns-3d-inflammatory-organoids-to-predict-anti-inflammatory-therapeutic-efficacy"
+    ],
+    "services": [
+      "Organoids and primary cells",
+      "Electrophysiology"
+    ],
+    "runs": [
+      "Seizure liability testing in brain organoids",
+      "Neurotoxicity testing of small molecules",
+      "Neurotoxicity testing of antisense oligonucleotides",
+      "Drug-induced peripheral neuropathy testing",
+      "Remyelination drug efficacy testing"
+    ],
+    "published_prices": [],
+    "turnaround": "As little as 4 weeks",
+    "quality_standards": [],
+    "source_page": "https://www.28bio.com/products-services/cns-3d-services",
+    "labweave_page": "https://labweave.co/labs/commercial/organoids-primary-cells#28bio",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "2bind",
     "lab": "2bind",
     "website": "2bind.com",
     "location": "Regensburg, Germany",
+    "ownership": "No parent company named, based in Germany",
+    "owner_country": "Germany",
+    "owner_source": [
+      "https://2bind.com/legal-privacy/"
+    ],
     "services": [
       "Antibodies and proteins",
       "Structure and binding"
@@ -23,10 +56,47 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "adaptyv-bio",
+    "lab": "Adaptyv Bio",
+    "website": "adaptyvbio.com",
+    "location": "Lausanne, Switzerland",
+    "ownership": "No parent company named, based in Switzerland",
+    "owner_country": "Switzerland",
+    "owner_source": [
+      "https://www.adaptyvbio.com/"
+    ],
+    "services": [
+      "Antibodies and proteins",
+      "Structure and binding"
+    ],
+    "runs": [
+      "Protein expression analysis at high throughput",
+      "BLI and SPR binding characterization",
+      "Thermostability testing of protein variants",
+      "Enzyme activity assays of designed enzymes"
+    ],
+    "published_prices": [
+      "Antibodies and proteins (expression) $49 per protein",
+      "Structure and binding (BLI and SPR binding) $99 per protein",
+      "Antibodies and proteins (thermostability) $99 per protein",
+      "Antibodies and proteins (enzyme activity) $139 per protein"
+    ],
+    "turnaround": "2 to 3 weeks for expression and thermostability",
+    "quality_standards": [],
+    "source_page": "https://www.adaptyvbio.com/services",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#adaptyv-bio",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "adimab",
     "lab": "Adimab",
     "website": "adimab.com",
     "location": "Lebanon, NH, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://adimab.com/privacy-policy/"
+    ],
     "services": [
       "Antibodies and proteins"
     ],
@@ -49,6 +119,9 @@
     "lab": "Admera Health",
     "website": "admerahealth.com",
     "location": "South Plainfield, NJ, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
     "services": [
       "Sequencing"
     ],
@@ -75,6 +148,9 @@
     "lab": "Airmeith Bioscience",
     "website": "airmeithbioscience.com",
     "location": "Ireland",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
     "services": [
       "Animal studies",
       "Cell line engineering"
@@ -98,6 +174,11 @@
     "lab": "Altis Biosystems",
     "website": "altisbiosystems.com",
     "location": "Durham, NC, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.altisbiosystems.com/privacy-policy/"
+    ],
     "services": [
       "Screening and medicinal chemistry",
       "Organoids and primary cells"
@@ -122,6 +203,11 @@
     "lab": "Altogen Labs",
     "website": "altogenlabs.com",
     "location": "Austin, TX, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.altogenlabs.com/"
+    ],
     "services": [
       "Animal studies",
       "Cell line engineering",
@@ -149,6 +235,11 @@
     "lab": "AnaBios",
     "website": "anabios.com",
     "location": "San Diego, CA, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.webdisclosure.com/press-release/anabios-nasdaq-anabios-acquires-cell-systems-expands-human-cell-portfolio-for-drug-discovery-SUw5H29A0P5"
+    ],
     "services": [
       "Organoids and primary cells"
     ],
@@ -170,6 +261,11 @@
     "lab": "Antibody Solutions",
     "website": "antibody.com",
     "location": "Santa Clara, CA, United States",
+    "ownership": "Independent, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.antibody.com/profile"
+    ],
     "services": [
       "Antibodies and proteins"
     ],
@@ -193,6 +289,11 @@
     "lab": "ApconiX",
     "website": "apconix.com",
     "location": "Alderley Edge, United Kingdom",
+    "ownership": "No parent company named, based in the United Kingdom",
+    "owner_country": "United Kingdom",
+    "owner_source": [
+      "https://www.apconix.com/"
+    ],
     "services": [
       "Electrophysiology"
     ],
@@ -215,6 +316,12 @@
     "lab": "Applied StemCell",
     "website": "appliedstemcell.com",
     "location": "Milpitas, CA, United States",
+    "ownership": "Owned by QHP Capital (United States) since 2023",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.biospace.com/qhp-capital-acquires-applied-stemcell",
+      "https://www.biospace.com/qhp-capital-acquires-applied-stemcell"
+    ],
     "services": [
       "Cell line engineering",
       "Organoids and primary cells"
@@ -236,10 +343,73 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "arctoris",
+    "lab": "Arctoris",
+    "website": "arctoris.com",
+    "location": "Abingdon, United Kingdom",
+    "ownership": "No parent company named, based in the United Kingdom",
+    "owner_country": "United Kingdom",
+    "owner_source": [
+      "https://www.arctoris.com/"
+    ],
+    "services": [
+      "Antibodies and proteins",
+      "Screening and medicinal chemistry",
+      "Structure and binding"
+    ],
+    "runs": [
+      "Automated biochemistry and enzymology",
+      "Biophysics and X-ray crystallography screening",
+      "Biologics workflows from cloning to developability",
+      "Bespoke AI-ready training datasets"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.arctoris.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#arctoris",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "atcc",
+    "lab": "ATCC",
+    "website": "atcc.org",
+    "location": "Manassas, VA, United States",
+    "ownership": "Independent, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.atcc.org/about-us",
+      "https://www.atcc.org/about-us"
+    ],
+    "services": [
+      "Cell line engineering",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Custom cell line development and characterization",
+      "Master and working cell bank production",
+      "STR profiling of human and mouse cells",
+      "Mycoplasma testing by PCR",
+      "Temperature-controlled biorepository storage"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.atcc.org/services",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#atcc",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "axxam",
     "lab": "Axxam",
     "website": "axxam.com",
     "location": "Bresso, Italy",
+    "ownership": "Owned by Keensight Capital (France) since 2022",
+    "owner_country": "France",
+    "owner_source": [
+      "https://assobiotec.federchimica.it/en/news/detail/2022/07/28/keensight-capital-to-acquire-a-majority-stake-in-axxam-a-leading-european-partner-research-organization-in-life-sciences",
+      "https://www.keensight.com/contact"
+    ],
     "services": [
       "Screening and medicinal chemistry",
       "Electrophysiology"
@@ -259,10 +429,45 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "baseclear",
+    "lab": "BaseClear",
+    "website": "baseclear.com",
+    "location": "Leiden, Netherlands",
+    "ownership": "No parent company named, based in the Netherlands",
+    "owner_country": "Netherlands",
+    "owner_source": [
+      "https://www.baseclear.com/"
+    ],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "GMP microbial and viral genomics testing",
+      "Ultra-high-throughput sequencing on Ultima",
+      "Fast-track sequencing for time-critical projects",
+      "Bacterial whole genome sequencing",
+      "Sterility and mycoplasma testing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 17025",
+      "ISO 27001"
+    ],
+    "source_page": "https://www.baseclear.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#baseclear",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "biaffin",
     "lab": "Biaffin",
     "website": "biaffin.com",
     "location": "Kassel, Germany",
+    "ownership": "No parent company named, based in Germany",
+    "owner_country": "Germany",
+    "owner_source": [
+      "https://www.biaffin.com/"
+    ],
     "services": [
       "Structure and binding"
     ],
@@ -287,6 +492,9 @@
     "lab": "Biobide",
     "website": "biobide.com",
     "location": "San Sebastián, Spain",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
     "services": [
       "Animal studies",
       "Screening and medicinal chemistry"
@@ -308,10 +516,46 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "biocrates",
+    "lab": "biocrates",
+    "website": "biocrates.com",
+    "location": "Innsbruck, Austria",
+    "ownership": "Owned by Bruker Corporation (United States) since 2025",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.biocrates.com/about-us/",
+      "https://www.bionity.com/en/news/1186413/bruker-announces-acquisition-of-biocrates.html",
+      "https://www.sec.gov/Archives/edgar/data/1109354/000110465909013666/a09-6725_1ex99d1.htm"
+    ],
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Targeted quantitative metabolomics assays covering over 1,500 metabolites",
+      "Sample preparation across diverse biological matrices",
+      "Metabolomics data analysis and biostatistics",
+      "Pathway analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "Typically 12 weeks after sample receipt",
+    "quality_standards": [
+      "ISO 9001:2015"
+    ],
+    "source_page": "https://biocrates.com/services/",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#biocrates",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "biognosys",
     "lab": "Biognosys",
     "website": "biognosys.com",
     "location": "Schlieren, Switzerland",
+    "ownership": "Owned by Bruker Corporation (United States) since 2023",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://cms.law/en/che/news-information/cms-advises-us-technology-company-bruker-on-entering-into-a-corporate-strategic-partnership-with-biognosys-ag",
+      "https://cms.law/en/che/news-information/cms-advises-us-technology-company-bruker-on-entering-into-a-corporate-strategic-partnership-with-biognosys-ag"
+    ],
     "services": [
       "Proteomics and metabolomics"
     ],
@@ -334,6 +578,11 @@
     "lab": "Bioneer",
     "website": "bioneer.dk",
     "location": "Hørsholm, Denmark",
+    "ownership": "Part of Technical University of Denmark (Denmark)",
+    "owner_country": "Denmark",
+    "owner_source": [
+      "https://bioneer.dk/about/"
+    ],
     "services": [
       "Cell line engineering",
       "Antibodies and proteins",
@@ -361,6 +610,9 @@
     "lab": "bit.bio",
     "website": "bit.bio",
     "location": "Cambridge, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
     "services": [
       "Cell line engineering"
     ],
@@ -382,6 +634,11 @@
     "lab": "BPS Bioscience",
     "website": "bpsbioscience.com",
     "location": "San Diego, CA, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://bpsbioscience.com/about-us"
+    ],
     "services": [
       "Cell line engineering",
       "Antibodies and proteins",
@@ -405,10 +662,156 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "broad-clinical-labs",
+    "lab": "Broad Clinical Labs",
+    "website": "broadclinicallabs.org",
+    "location": "Burlington, Massachusetts, United States",
+    "ownership": "Part of Broad Institute (United States)",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.broadclinicallabs.org/"
+    ],
+    "services": [
+      "Sequencing",
+      "Proteomics and metabolomics",
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Whole genome and whole exome sequencing",
+      "RNA and single cell sequencing",
+      "Long-read RNA isoform sequencing",
+      "Spatial transcriptomics profiling",
+      "Plasma proteomic profiling"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "CLIA",
+      "CAP"
+    ],
+    "source_page": "https://broadclinicallabs.org/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#broad-clinical-labs",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "c-tric",
+    "lab": "C-TRIC",
+    "website": "c-tric.com",
+    "location": "Derry, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Single-cell RNA-seq gene expression",
+      "Single-cell ATAC-seq",
+      "Immune profiling of T-cell and B-cell receptors",
+      "Single-cell CRISPR screening",
+      "Nucleic acid extraction and quality control"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://c-tric.com/single-cell-multiomics/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#c-tric",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "cantata-bio",
+    "lab": "Cantata Bio",
+    "website": "cantatabio.com",
+    "location": "Scotts Valley, California, United States",
+    "ownership": "Owned by EdenRoc Sciences (United States) since 2022",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.cantatabio.com/about/",
+      "https://www.edenrocsciences.com/"
+    ],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Sample-to-sequence library preparation for clients",
+      "Structural and somatic variant detection from tissue and FFPE samples",
+      "Chromatin architecture (3D genomics) profiling",
+      "Genome assembly and annotation"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://cantatabio.com/linkprep",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#cantata-bio",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "cdi-labs",
+    "lab": "CDI Labs",
+    "website": "cdilabs.com",
+    "location": "Baltimore, MD, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Proteomics and metabolomics",
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Autoantibody profiling on human proteome arrays",
+      "PhIP-Seq viral exposure profiling",
+      "Antibody specificity validation",
+      "Protein-protein interaction screening",
+      "Target deconvolution and discovery"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.cdilabs.com/services/service-platforms",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#cdi-labs",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "cegat",
+    "lab": "CeGaT",
+    "website": "cegat.com",
+    "location": "Tübingen, Germany",
+    "ownership": "Independent, based in Germany",
+    "owner_country": "Germany",
+    "owner_source": [
+      "https://www.cegat.com/about-us"
+    ],
+    "services": [
+      "Sequencing",
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Genome and exome sequencing for research and pharma studies",
+      "Transcriptome and single-cell RNA sequencing",
+      "Methylation and shotgun metagenomic sequencing",
+      "Olink proteomics",
+      "Sequencing for clinical trials"
+    ],
+    "published_prices": [],
+    "turnaround": "Typically 15 business days",
+    "quality_standards": [
+      "DIN EN ISO 15189",
+      "DIN EN ISO/IEC 17025"
+    ],
+    "source_page": "https://cegat.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#cegat",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "cellecta",
     "lab": "Cellecta",
     "website": "cellecta.com",
     "location": "Mountain View, CA, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://cellecta.com/"
+    ],
     "services": [
       "Cell line engineering",
       "Sequencing",
@@ -434,6 +837,9 @@
     "lab": "Cellectricon",
     "website": "cellectricon.com",
     "location": "Mölndal, Sweden",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
     "services": [
       "Screening and medicinal chemistry",
       "Organoids and primary cells",
@@ -454,10 +860,42 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "cat-aquaculture",
+    "lab": "Center for Aquaculture Technologies",
+    "website": "aquatechcenter.com",
+    "location": "San Diego, CA, United States",
+    "ownership": "Owned by Cuna del Mar LP (United States) since 2019",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://aquafeed.com/newsroom/news/us-fund-acquires-the-center-for-aquaculture-technologies/"
+    ],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "SNP genotyping arrays for aquatic species",
+      "Genomic selection for shrimp breeding",
+      "Genome editing for aquaculture stocks",
+      "Parentage assignment and genetic diversity"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://aquatechcenter.com/genotyping",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#cat-aquaculture",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "champions-oncology",
     "lab": "Champions Oncology",
     "website": "championsoncology.com",
     "location": "Rockville, MD, United States",
+    "ownership": "Traded on a stock exchange itself, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.sec.gov/Archives/edgar/data/0000771856/000162828025035765/csbr-20250430.htm",
+      "https://www.championsoncology.com/"
+    ],
     "services": [
       "Animal studies",
       "Sequencing",
@@ -484,6 +922,12 @@
     "lab": "Concept Life Sciences",
     "website": "conceptlifesciences.com",
     "location": "Chapel-en-le-Frith, United Kingdom",
+    "ownership": "Owned by Limerston Capital (United Kingdom) since 2023",
+    "owner_country": "United Kingdom",
+    "owner_source": [
+      "https://www.abfjournal.com/limerston-capital-acquires-concept-life-sciences-from-spectris/",
+      "https://find-and-update.company-information.service.gov.uk/company/LP021986"
+    ],
     "services": [
       "Histology and spatial",
       "Antibodies and proteins",
@@ -507,10 +951,68 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "dalton-bioanalytics",
+    "lab": "Dalton Bioanalytics",
+    "website": "daltonbioanalytics.com",
+    "location": "Los Angeles, CA, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.daltonbioanalytics.com/privacy-policy"
+    ],
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Plasma and serum proteomics",
+      "Tissue and cell proteomics",
+      "Metabolomics and lipidomics from one sample",
+      "Drug and environmental chemical profiling"
+    ],
+    "published_prices": [],
+    "turnaround": "2 to 4 weeks",
+    "quality_standards": [],
+    "source_page": "https://www.daltonbioanalytics.com/multiomics-services",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#dalton-bioanalytics",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "discovery-life-sciences",
+    "lab": "Discovery Life Sciences",
+    "website": "dls.com",
+    "location": "Huntsville, AL, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Sequencing",
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Whole genome sequencing",
+      "RNA sequencing from ultra-low input",
+      "Exome and targeted sequencing",
+      "Single-cell sequencing",
+      "Plasma and global proteomics"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "CLIA",
+      "CAP"
+    ],
+    "source_page": "https://dls.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#discovery-life-sciences",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "domainex",
     "lab": "Domainex",
     "website": "domainex.co.uk",
     "location": "Cambridge, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
     "services": [
       "Sequencing",
       "Proteomics and metabolomics",
@@ -539,6 +1041,11 @@
     "lab": "EditCo Bio",
     "website": "editco.bio",
     "location": "Redwood City, CA, United States",
+    "ownership": "Independent, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://prnewswire.com/news-releases/editco-bio-and-telegraph-hill-partners-acquire-synthegos-engineered-cell-solutions-business-to-enable-cellular-research-302100055.html"
+    ],
     "services": [
       "Cell line engineering"
     ],
@@ -557,10 +1064,71 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "emerald-cloud-lab",
+    "lab": "Emerald Cloud Lab",
+    "website": "emeraldcloudlab.com",
+    "location": "Austin, Texas, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.emeraldcloudlab.com/",
+      "https://www.emeraldcloudlab.com/"
+    ],
+    "services": [
+      "Antibodies and proteins",
+      "Screening and medicinal chemistry"
+    ],
+    "runs": [
+      "Remote experiments on over 200 instrument models",
+      "High-throughput experimentation and design of experiment optimization",
+      "Formulation and stability testing",
+      "Compendial testing and sample preparation"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.emeraldcloudlab.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#emerald-cloud-lab",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "enamine",
+    "lab": "Enamine",
+    "website": "enamine.net",
+    "location": "Kyiv, Ukraine",
+    "ownership": "No parent company named, based in Ukraine",
+    "owner_country": "Ukraine",
+    "owner_source": [
+      "https://enamine.net/about-us"
+    ],
+    "services": [
+      "Screening and medicinal chemistry"
+    ],
+    "runs": [
+      "Custom chemical synthesis for drug programmes",
+      "Compound library synthesis",
+      "In vitro pharmacology and high-throughput screening",
+      "In vitro ADME testing",
+      "In vivo PK and toxicity studies"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://enamine.net/services/biology-services",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#enamine",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "eurofins-genomics",
     "lab": "Eurofins Genomics",
     "website": "eurofinsgenomics.com",
     "location": "Louisville, KY, United States",
+    "ownership": "Owned by Eurofins Scientific (Luxembourg)",
+    "owner_country": "Luxembourg",
+    "owner_source": [
+      "https://eurofinsgenomics.com/en/about-us/",
+      "https://en.wikipedia.org/wiki/Eurofins_Scientific"
+    ],
     "services": [
       "Sequencing"
     ],
@@ -590,6 +1158,13 @@
     "lab": "evitria",
     "website": "evitria.com",
     "location": "Zurich-Fahrweid, Switzerland",
+    "ownership": "Owned by Investor AB (Sweden) since 2021",
+    "owner_country": "Sweden",
+    "owner_source": [
+      "https://www.atlasantibodies.com/company/company-news/atlas-antibodies-acquires-evitria/",
+      "https://www.patriciaindustries.com/about",
+      "https://www.patriciaindustries.com/contact"
+    ],
     "services": [
       "Antibodies and proteins"
     ],
@@ -613,6 +1188,11 @@
     "lab": "Evotec",
     "website": "evotec.com",
     "location": "Hamburg, Germany",
+    "ownership": "Traded on a stock exchange itself, based in Germany",
+    "owner_country": "Germany",
+    "owner_source": [
+      "https://www.evotec.com/news/evotec-closes-sale-of-just-evotec-biologics-toulouse-site-to-sandoz"
+    ],
     "services": [
       "Animal studies",
       "Screening and medicinal chemistry",
@@ -634,10 +1214,46 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "epl",
+    "lab": "Experimental Pathology Laboratories",
+    "website": "epl-inc.com",
+    "location": "Sterling, VA, United States",
+    "ownership": "Independent, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.epl-inc.com/"
+    ],
+    "services": [
+      "Animal studies",
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Toxicologic pathology of animal studies",
+      "Necropsy of laboratory animals",
+      "Carcinogenicity and chronic study pathology",
+      "Immunohistochemistry and special stains",
+      "Aquatic and avian histology"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "GLP"
+    ],
+    "source_page": "https://www.epl-inc.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#epl",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "explicyte",
     "lab": "Explicyte",
     "website": "explicyte.com",
     "location": "Bordeaux, France",
+    "ownership": "Independent, based in France",
+    "owner_country": "France",
+    "owner_source": [
+      "https://www.explicyte.com/",
+      "https://www.explicyte.com/legal-notice/"
+    ],
     "services": [
       "Sequencing",
       "Proteomics and metabolomics",
@@ -663,10 +1279,72 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "fleet-bioprocessing",
+    "lab": "Fleet Bioprocessing",
+    "website": "fleetbioprocessing.co.uk",
+    "location": "Hook, United Kingdom",
+    "ownership": "No parent company named, based in the United Kingdom",
+    "owner_country": "United Kingdom",
+    "owner_source": [
+      "https://www.fleetbioprocessing.co.uk/about-us"
+    ],
+    "services": [
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "ELISA and immunoassay development",
+      "Lateral flow assay development",
+      "Antibody conjugation for custom conjugates",
+      "Pharmacokinetic and ADA immunoassays",
+      "Gyrolab immunoassay development and transfer"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 13485"
+    ],
+    "source_page": "https://www.fleetbioprocessing.co.uk/immunoassay-development",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#fleet-bioprocessing",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "floragenex",
+    "lab": "Floragenex",
+    "website": "floragenex.com",
+    "location": "Beaverton, OR, United States",
+    "ownership": "Owned by Sedia Biosciences Corporation (United States) since 2016",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.floragenex.com/",
+      "https://www.sediabio.com/"
+    ],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "RAD-seq genotyping of plant and animal genomes",
+      "ddRAD and sequence-based genotyping",
+      "Illumina and PacBio sequencing of DNA libraries",
+      "SNP discovery and population genetics",
+      "Linkage mapping and genome selection studies"
+    ],
+    "published_prices": [],
+    "turnaround": "Up to 12 weeks",
+    "quality_standards": [],
+    "source_page": "https://www.floragenex.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#floragenex",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "functional-biosciences",
     "lab": "Functional Biosciences",
     "website": "functionalbio.com",
     "location": "Madison, WI, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.functionalbio.com/"
+    ],
     "services": [
       "Sequencing"
     ],
@@ -696,6 +1374,12 @@
     "lab": "FyoniBio",
     "website": "fyonibio.com",
     "location": "Berlin, Germany",
+    "ownership": "Owned by Canton Biologics Co., Ltd. (China) since 2022",
+    "owner_country": "China",
+    "owner_source": [
+      "https://www.fyonibio.com/company/grounding/",
+      "https://www.fyonibio.com/company/grounding/"
+    ],
     "services": [
       "Cell line engineering",
       "Proteomics and metabolomics",
@@ -722,6 +1406,12 @@
     "lab": "GENERI BIOTECH",
     "website": "generi-biotech.com",
     "location": "Hradec Králové, Czech Republic",
+    "ownership": "No parent company named, based in the Czech Republic",
+    "owner_country": "Czech Republic",
+    "owner_source": [
+      "https://www.generi-biotech.com/contact/",
+      "https://www.generi-biotech.com/contact/"
+    ],
     "services": [
       "Sequencing"
     ],
@@ -748,6 +1438,12 @@
     "lab": "GENEWIZ from Azenta Life Sciences",
     "website": "genewiz.com",
     "location": "South Plainfield, NJ, United States",
+    "ownership": "Traded on a stock exchange itself, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://investors.azenta.com/2026-10-30-Azenta-Announces-Strategic-Investments-to-Advance-the-Next-Generation-of-GENEWIZ-Gene-Synthesis-Capabilities",
+      "https://investors.azenta.com/2026-10-30-Azenta-Announces-Strategic-Investments-to-Advance-the-Next-Generation-of-GENEWIZ-Gene-Synthesis-Capabilities"
+    ],
     "services": [
       "Sequencing"
     ],
@@ -772,10 +1468,68 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "genomescan",
+    "lab": "GenomeScan",
+    "website": "genomescan.nl",
+    "location": "Leiden, Netherlands",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Next-generation sequencing for research and industry partners",
+      "Genomic and transcriptomic insights",
+      "Genomic analyses for clinical trials",
+      "RNA sequencing projects"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://genomescan.nl/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#genomescan",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "genoway",
+    "lab": "genOway",
+    "website": "genoway.com",
+    "location": "Lyon, France",
+    "ownership": "Traded on a stock exchange itself, based in France",
+    "owner_country": "France",
+    "owner_source": [
+      "https://fr.finance.yahoo.com/quote/ALGEN.PA/profile",
+      "https://genoway.com/company/who-we-are"
+    ],
+    "services": [
+      "Animal studies",
+      "Cell line engineering"
+    ],
+    "runs": [
+      "Custom genetically modified mouse model generation",
+      "Custom rat model generation",
+      "Custom cell line generation with CRISPR/Cas9 gene editing",
+      "Humanized mouse models for efficacy and safety studies"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.genoway.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#genoway",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "genxmap",
     "lab": "GENXMAP",
     "website": "genxmap.com",
     "location": "Marseille, France",
+    "ownership": "No parent company named, based in France",
+    "owner_country": "France",
+    "owner_source": [
+      "https://www.genxmap.com/legal-notice/",
+      "https://www.genxmap.com/legal-notice/"
+    ],
     "services": [
       "Sequencing",
       "Proteomics and metabolomics"
@@ -795,10 +1549,80 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "ginkgo-bioworks",
+    "lab": "Ginkgo Bioworks",
+    "website": "ginkgo.bio",
+    "location": "Boston, Massachusetts, United States",
+    "ownership": "Traded on a stock exchange itself, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.ginkgo.bio/"
+    ],
+    "services": [
+      "Antibodies and proteins",
+      "Screening and medicinal chemistry",
+      "Structure and binding"
+    ],
+    "runs": [
+      "Cell-free expression and BLI binding screens of protein designs",
+      "Antibody developability and functional binding campaigns",
+      "Single-compound ADME and CYP testing",
+      "Industrialized DRUG-seq and Cell Painting screens across 80+ cell types"
+    ],
+    "published_prices": [
+      "Antibodies and proteins (Cloud Lab) $39 per construct",
+      "Antibodies and proteins (protein stability) $152 per design",
+      "Screening and medicinal chemistry (ADME) $199 per compound",
+      "Structure and binding (yes/no BLI screen) $57 per binder at 80 or more",
+      "Structure and binding (BLI kinetics) $97 per binder at 80 or more"
+    ],
+    "turnaround": "5 to 8 business days for Cloud Lab protein workflows",
+    "quality_standards": [],
+    "source_page": "https://www.ginkgo.bio/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#ginkgo-bioworks",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "histologix",
+    "lab": "HistologiX",
+    "website": "histologix.com",
+    "location": "United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Animal studies",
+      "Histology and spatial",
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Histology and IHC/IF biomarker assays",
+      "Digital pathology scanning",
+      "Tissue cross-reactivity studies for biotherapeutics",
+      "Histology for preclinical toxicology studies",
+      "Histology sample analysis for clinical trials"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001",
+      "GLP",
+      "GCP"
+    ],
+    "source_page": "https://www.histologix.com/services/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#histologix",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "histoserv",
     "lab": "HistoServ",
     "website": "histoservinc.com",
     "location": "Germantown, MD, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.histoservinc.com/about/"
+    ],
     "services": [
       "Histology and spatial"
     ],
@@ -821,6 +1645,11 @@
     "lab": "HistoWiz",
     "website": "home.histowiz.com",
     "location": "Long Island City, NY, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://home.histowiz.com/"
+    ],
     "services": [
       "Histology and spatial"
     ],
@@ -845,6 +1674,11 @@
     "lab": "Human Metabolome Technologies America",
     "website": "en.humanmetabolome.com",
     "location": "Japan",
+    "ownership": "Owned by Human Metabolome Technologies, Inc. (Japan)",
+    "owner_country": "Japan",
+    "owner_source": [
+      "https://en.humanmetabolome.com/"
+    ],
     "services": [
       "Proteomics and metabolomics"
     ],
@@ -863,10 +1697,107 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "ibt-bioservices",
+    "lab": "IBT Bioservices",
+    "website": "ibtbioservices.com",
+    "location": "Rockville, MD, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://ibtbioservices.com/about"
+    ],
+    "services": [
+      "Animal studies",
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "In vivo infection models for antiviral and antibacterial efficacy",
+      "Immunogenicity, toxicity and PK/PD studies in animals",
+      "Recombinant antibody expression in HEK293 or CHO cells",
+      "Protein A purification of antibodies",
+      "Antiviral neutralization and cytopathic effect assays",
+      "Quantitative PCR and RT-PCR assays"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "AAALAC"
+    ],
+    "source_page": "https://ibtbioservices.com/preclinical-cro-animal-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#ibt-bioservices",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "ichor-life-sciences",
+    "lab": "Ichor Life Sciences",
+    "website": "ichorlifesciences.com",
+    "location": "LaFayette, NY, United States",
+    "ownership": "Independent, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://ichorlifesciences.com/about"
+    ],
+    "services": [
+      "Animal studies",
+      "Histology and spatial",
+      "Antibodies and proteins",
+      "Screening and medicinal chemistry",
+      "Structure and binding"
+    ],
+    "runs": [
+      "Protein expression in mammalian, insect and bacterial systems",
+      "SPR and bio-layer interferometry binding assays",
+      "X-ray crystallography of proteins",
+      "In vivo disease models in oncology and ophthalmology",
+      "PK and biodistribution studies in animals",
+      "Histology slides read by board-certified pathologists",
+      "High content cell painting screens"
+    ],
+    "published_prices": [],
+    "turnaround": "Within 2 weeks",
+    "quality_standards": [],
+    "source_page": "https://ichorlifesciences.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#ichor-life-sciences",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "icosagen",
+    "lab": "Icosagen",
+    "website": "icosagen.com",
+    "location": "Estonia",
+    "ownership": "Independent, based in Estonia",
+    "owner_country": "Estonia",
+    "owner_source": [
+      "https://www.icosagen.com/news/icosagen-completes-e45-million-expansion-bringing-therapeutic-protein-discovery-development-and-gmp-manufacturing-together-under-one-roof/"
+    ],
+    "services": [
+      "Cell line engineering",
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Antibody discovery and engineering",
+      "Antibody-drug conjugate development",
+      "Stable CHO cell line development",
+      "Protein production from sequence to purified protein",
+      "GMP manufacturing of drug substance"
+    ],
+    "published_prices": [],
+    "turnaround": "3.5 weeks from sequence to protein",
+    "quality_standards": [],
+    "source_page": "https://www.icosagen.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#icosagen",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "ihisto",
     "lab": "iHisto",
     "website": "ihisto.io",
     "location": "Salem, MA, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://ihisto.io/about-us"
+    ],
     "services": [
       "Histology and spatial"
     ],
@@ -899,6 +1830,12 @@
     "lab": "ingenious targeting laboratory",
     "website": "genetargeting.com",
     "location": "Holbrook, NY, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.genetargeting.com/",
+      "https://www.genetargeting.com/"
+    ],
     "services": [
       "Animal studies"
     ],
@@ -917,10 +1854,43 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "inotiv",
+    "lab": "Inotiv",
+    "website": "inotiv.com",
+    "location": "United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Animal studies",
+      "Proteomics and metabolomics",
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Genetic toxicology assays, GLP and non-GLP",
+      "Small and large molecule bioanalysis under GLP",
+      "Custom monoclonal and polyclonal antibody production",
+      "Custom in vivo model generation with CRISPR-Cas9"
+    ],
+    "published_prices": [],
+    "turnaround": "6 to 8 weeks for method development and validation",
+    "quality_standards": [
+      "GLP"
+    ],
+    "source_page": "https://www.inotiv.com/solutions/genetic-toxicology",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#inotiv",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "invivo-biosystems",
     "lab": "InVivo Biosystems",
     "website": "invivobiosystems.com",
     "location": "Eugene, OR, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.invivobiosystems.com/about"
+    ],
     "services": [
       "Animal studies",
       "Sequencing"
@@ -947,6 +1917,11 @@
     "lab": "Invivoscribe",
     "website": "invivoscribe.com",
     "location": "San Diego, CA, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://invivoscribe.com/company/"
+    ],
     "services": [
       "Sequencing"
     ],
@@ -973,6 +1948,12 @@
     "lab": "IQ Proteomics",
     "website": "iqproteomics.com",
     "location": "Framingham, MA, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.iqproteomics.com/contact/",
+      "https://www.iqproteomics.com/contact/"
+    ],
     "services": [
       "Proteomics and metabolomics"
     ],
@@ -992,10 +1973,41 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "lc-sciences",
+    "lab": "LC Sciences",
+    "website": "lcsciences.com",
+    "location": "Houston, Texas, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Sequencing",
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Exome and whole-genome DNA sequencing",
+      "RNA sequencing including microRNA and total RNA",
+      "Single-cell RNA sequencing",
+      "Microbial and shotgun metagenomic sequencing",
+      "Olink proteomics"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://lcsciences.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#lc-sciences",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "leadxpro",
     "lab": "leadXpro",
     "website": "leadxpro.com",
     "location": "Villigen, Switzerland",
+    "ownership": "No parent company named, based in Switzerland",
+    "owner_country": "Switzerland",
+    "owner_source": [
+      "https://www.leadxpro.com/"
+    ],
     "services": [
       "Antibodies and proteins",
       "Screening and medicinal chemistry",
@@ -1020,6 +2032,11 @@
     "lab": "Lexogen",
     "website": "lexogen.com",
     "location": "Vienna, Austria",
+    "ownership": "No parent company named, based in Austria",
+    "owner_country": "Austria",
+    "owner_source": [
+      "https://www.lexogen.com/company/"
+    ],
     "services": [
       "Sequencing"
     ],
@@ -1038,10 +2055,72 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "life-brain",
+    "lab": "LIFE & BRAIN",
+    "website": "lifeandbrain.com",
+    "location": "Bonn, Germany",
+    "ownership": "No parent company named, based in Germany",
+    "owner_country": "Germany",
+    "owner_source": [
+      "https://www.lifeandbrain.com/impressum/"
+    ],
+    "services": [
+      "Sequencing",
+      "Proteomics and metabolomics",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Whole genome and exome sequencing",
+      "3' mRNA and full-length RNA sequencing",
+      "Targeted and genome-wide methylation analysis",
+      "Olink and SEER protein biomarker analysis",
+      "iPSC-derived neural and microglial cell assays",
+      "Molecular karyotyping of stem cells"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.lifeandbrain.com/produkte-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#life-brain",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lifecanvas",
+    "lab": "LifeCanvas Technologies",
+    "website": "lifecanvastech.com",
+    "location": "Cambridge, MA, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.lifecanvastech.com/contact"
+    ],
+    "services": [
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Whole-mount tissue clearing and labeling",
+      "Light sheet imaging of whole samples",
+      "Deep learning cell detection and counts",
+      "Atlas registration of brain sections",
+      "3D light sheet videos for publications"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.lifecanvastech.com/services",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#lifecanvas",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "lipotype",
     "lab": "Lipotype",
     "website": "lipotype.com",
     "location": "Dresden, Germany",
+    "ownership": "No parent company named, based in Germany",
+    "owner_country": "Germany",
+    "owner_source": [
+      "https://www.lipotype.com/about-us/"
+    ],
     "services": [
       "Proteomics and metabolomics"
     ],
@@ -1059,10 +2138,131 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "lovelace-biomedical",
+    "lab": "Lovelace Biomedical",
+    "website": "lovelacebiomedical.org",
+    "location": "Albuquerque, NM, United States",
+    "ownership": "Independent, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.lovelacebiomedical.org/",
+      "https://www.lovelacebiomedical.org/"
+    ],
+    "services": [
+      "Animal studies",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "GLP and non-GLP toxicology studies",
+      "Inhalation exposure in nose-only chambers",
+      "Efficacy studies in more than 100 disease models",
+      "Aerosol characterization of delivered dose",
+      "Bioanalysis of PK and ADME samples",
+      "Organ-on-chip and precision-cut lung slice work"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "AAALAC"
+    ],
+    "source_page": "https://www.lovelacebiomedical.org/about-us/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#lovelace-biomedical",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "macrogen-europe",
+    "lab": "Macrogen Europe",
+    "website": "macrogen-europe.com",
+    "location": "Amsterdam, Netherlands",
+    "ownership": "Owned by Macrogen Inc. (South Korea)",
+    "owner_country": "South Korea",
+    "owner_source": [
+      "https://www.macrogen-europe.com/about"
+    ],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Whole genome and whole exome sequencing",
+      "Transcriptome, targeted and spatial transcriptome sequencing",
+      "Single cell and metagenome sequencing",
+      "Epigenome sequencing",
+      "Sanger sequencing and fragment analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "Data within 7 working days",
+    "quality_standards": [
+      "ISO9001",
+      "ISO 17025"
+    ],
+    "source_page": "https://www.macrogen-europe.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#macrogen-europe",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "melior-discovery",
+    "lab": "Melior Discovery",
+    "website": "meliordiscovery.com",
+    "location": "Exton, Pennsylvania, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.meliordiscovery.com/about"
+    ],
+    "services": [
+      "Animal studies"
+    ],
+    "runs": [
+      "In vivo efficacy testing in more than 150 validated disease models",
+      "Phenotypic screening for drug repositioning (theraTRACE)",
+      "Custom disease model builds and modifications",
+      "In vivo pharmacology platforms for analgesic and immuno-oncology programs"
+    ],
+    "published_prices": [],
+    "turnaround": "8 to 10 weeks for an individual theraTRACE compound analysis",
+    "quality_standards": [],
+    "source_page": "https://www.meliordiscovery.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#melior-discovery",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "metabolic-solutions",
+    "lab": "Metabolic Solutions",
+    "website": "metsol.com",
+    "location": "Nashua, NH, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Glucose kinetics and de novo lipogenesis tracers",
+      "Protein turnover by D2O labeling",
+      "Fibrosis and collagen turnover measurement",
+      "Stable isotope tracer studies for drug development"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "CLIA",
+      "GLP"
+    ],
+    "source_page": "https://www.metsol.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#metabolic-solutions",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "metabolon",
     "lab": "Metabolon",
     "website": "metabolon.com",
     "location": "Morrisville, NC, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.metabolon.com/about-us/",
+      "https://www.metabolon.com/about-us/"
+    ],
     "services": [
       "Proteomics and metabolomics"
     ],
@@ -1090,6 +2290,11 @@
     "lab": "Metrion Biosciences",
     "website": "metrionbiosciences.com",
     "location": "Cambridge, United Kingdom",
+    "ownership": "No parent company named, based in the United Kingdom",
+    "owner_country": "United Kingdom",
+    "owner_source": [
+      "https://www.metrionbiosciences.com/"
+    ],
     "services": [
       "Screening and medicinal chemistry",
       "Electrophysiology"
@@ -1109,10 +2314,45 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "microbesng",
+    "lab": "MicrobesNG",
+    "website": "microbesng.com",
+    "location": "Birmingham, United Kingdom",
+    "ownership": "No parent company named, based in the United Kingdom",
+    "owner_country": "United Kingdom",
+    "owner_source": [
+      "https://microbesng.com/about-us/"
+    ],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Illumina short-read whole-genome sequencing of bacterial isolates",
+      "Oxford Nanopore long-read sequencing",
+      "Hybrid Illumina and Nanopore sequencing",
+      "Shotgun metagenomic sequencing",
+      "DNA extraction and bioinformatics analysis included in the price"
+    ],
+    "published_prices": [
+      "Short-read whole-genome sequencing £75 per sample, base price (volume discounts from 31 samples)"
+    ],
+    "turnaround": "3 to 5 weeks for the short-read service",
+    "quality_standards": [],
+    "source_page": "https://microbesng.com/about/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#microbesng",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "microsynth",
     "lab": "Microsynth",
     "website": "microsynth.com",
     "location": "Balgach, Switzerland",
+    "ownership": "No parent company named, based in Switzerland",
+    "owner_country": "Switzerland",
+    "owner_source": [
+      "https://www.microsynth.com/company-overview-ch.html",
+      "https://www.microsynth.com/"
+    ],
     "services": [
       "Sequencing"
     ],
@@ -1141,6 +2381,12 @@
     "lab": "Mirimus",
     "website": "mirimus.com",
     "location": "Brooklyn, NY, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.mirimus.com/about-us",
+      "https://www.mirimus.com/"
+    ],
     "services": [
       "Animal studies",
       "Screening and medicinal chemistry"
@@ -1164,6 +2410,12 @@
     "lab": "MR DNA (Molecular Research LP)",
     "website": "mrdnalab.com",
     "location": "Shallowater, TX, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.mrdnalab.com/",
+      "https://www.mrdnalab.com/"
+    ],
     "services": [
       "Sequencing"
     ],
@@ -1187,6 +2439,11 @@
     "lab": "MS Bioworks",
     "website": "msbioworks.com",
     "location": "Ann Arbor, MI, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.msbioworks.com/"
+    ],
     "services": [
       "Proteomics and metabolomics"
     ],
@@ -1212,6 +2469,11 @@
     "lab": "NeoGenomics",
     "website": "neogenomics.com",
     "location": "Fort Myers, FL, United States",
+    "ownership": "Traded on a stock exchange itself, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://ir.neogenomics.com/sec-filings/all-sec-filings/content/0001077183-26-000079/neo-20260930.htm"
+    ],
     "services": [
       "Sequencing",
       "Histology and spatial"
@@ -1234,10 +2496,97 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "neuroscience-associates",
+    "lab": "NeuroScience Associates",
+    "website": "neuroscienceassociates.com",
+    "location": "Knoxville, TN, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.neuroscienceassociates.com/contact/"
+    ],
+    "services": [
+      "Animal studies",
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Brain and spinal cord tissue sectioning",
+      "Immunohistochemistry and multi-fluorescent staining",
+      "3D reconstruction and quantitative image analysis",
+      "GLP neuroSafety testing in animal models"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "GLP"
+    ],
+    "source_page": "https://www.neuroscienceassociates.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#neuroscience-associates",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "new-york-genome-center",
+    "lab": "New York Genome Center",
+    "website": "nygenome.org",
+    "location": "New York, NY, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.nygenome.org/about-us/overview/our-facility/"
+    ],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Whole genome sequencing for research studies",
+      "RNA sequencing",
+      "Single-cell and spatial transcriptomics",
+      "Long-read sequencing on PacBio and Nanopore"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.nygenome.org/research-sequencing/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#new-york-genome-center",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nuclera",
+    "lab": "Nuclera",
+    "website": "nuclera.com",
+    "location": "Cambridge, United Kingdom",
+    "ownership": "No parent company named, based in the United Kingdom",
+    "owner_country": "United Kingdom",
+    "owner_source": [
+      "https://www.nuclera.com/company"
+    ],
+    "services": [
+      "Antibodies and proteins",
+      "Structure and binding"
+    ],
+    "runs": [
+      "Cell-free antibody expression and binding screens, 96 at a time",
+      "Single-cycle SPR on confirmed hits",
+      "Triage of AI-designed antibody libraries"
+    ],
+    "published_prices": [],
+    "turnaround": "from 14 business days, DNA to binding data",
+    "quality_standards": [],
+    "source_page": "https://www.nuclera.com/services/antibody/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#nuclera",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "nuvisan",
     "lab": "Nuvisan",
     "website": "nuvisan.com",
     "location": "Neu-Ulm, Germany",
+    "ownership": "Owned by ALS Limited (Australia) since 2024",
+    "owner_country": "Australia",
+    "owner_source": [
+      "https://www.nuvisan.com/news-and-publications/2024/als-strategic-acquisition-drives-innovation-and-science",
+      "https://www.alsglobal.com/investor-relations"
+    ],
     "services": [
       "Animal studies",
       "Screening and medicinal chemistry",
@@ -1260,10 +2609,96 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "olink",
+    "lab": "Olink",
+    "website": "olink.com",
+    "location": "Uppsala, Sweden",
+    "ownership": "Owned by Thermo Fisher Scientific (United States) since 2024",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://olink.com/",
+      "https://sec.gov/Archives/edgar/data/97745/000095015724000973/ex99-a5w.htm"
+    ],
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Protein biomarker panels on study samples",
+      "Focused studies to biobank-scale projects",
+      "Normalized data with a QC report",
+      "Assay setup and study design support"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://olink.com/services/olink-analysis-services",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#olink",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "oncodesign-services",
+    "lab": "Oncodesign Services",
+    "website": "oncodesign-services.com",
+    "location": "Dijon, France",
+    "ownership": "Owned by ERES IV (France) since 2022",
+    "owner_country": "France",
+    "owner_source": [
+      "https://www.news-medical.net/news/20230203/ERES-IV-acquires-a-majority-stake-in-Oncodesign-Services.aspx"
+    ],
+    "services": [
+      "Animal studies"
+    ],
+    "runs": [
+      "In vivo efficacy studies in oncology and inflammation models",
+      "PK and PD studies in animal models",
+      "In vivo imaging and biodistribution studies",
+      "Radiopharmaceutical and theranostic studies"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "AAALAC"
+    ],
+    "source_page": "https://www.oncodesign-services.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#oncodesign-services",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "oraclebio",
+    "lab": "OracleBio",
+    "website": "oraclebio.com",
+    "location": "Motherwell, United Kingdom",
+    "ownership": "No parent company named, based in the United Kingdom",
+    "owner_country": "United Kingdom",
+    "owner_source": [
+      "https://www.oraclebio.com/about"
+    ],
+    "services": [
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Quantitative digital pathology image analysis",
+      "Single and multiplex immunohistochemistry analysis",
+      "Multiplex immunofluorescence (mIF) analysis",
+      "Full-time equivalent image analysis resourcing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://oraclebio.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#oraclebio",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "ozgene",
     "lab": "Ozgene",
     "website": "ozgene.com",
     "location": "Perth, Australia",
+    "ownership": "No parent company named, based in Australia",
+    "owner_country": "Australia",
+    "owner_source": [
+      "https://www.ozgene.com/"
+    ],
     "services": [
       "Animal studies"
     ],
@@ -1286,10 +2721,103 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "pacific-biolabs",
+    "lab": "Pacific BioLabs",
+    "website": "pacificbiolabs.com",
+    "location": "Hercules, CA, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://pacificbiolabs.com/about/"
+    ],
+    "services": [
+      "Animal studies"
+    ],
+    "runs": [
+      "In vivo services for preclinical studies",
+      "Biocompatibility testing of medical devices",
+      "Sterility and endotoxin testing",
+      "Immunogenicity and bioanalysis for trials",
+      "Extractables and leachables studies"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 17025",
+      "AAALAC"
+    ],
+    "source_page": "https://pacificbiolabs.com/cro",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#pacific-biolabs",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "panome-bio",
+    "lab": "Panome Bio",
+    "website": "panomebio.com",
+    "location": "St. Louis, Missouri, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.panomebio.com/"
+    ],
+    "services": [
+      "Cell line engineering",
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Untargeted metabolomics and lipidomics",
+      "Discovery and targeted proteomics",
+      "Cell engineering, cell sorting and cell banking",
+      "Integrated multi-omics analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "As little as 4-6 weeks",
+    "quality_standards": [],
+    "source_page": "https://panomebio.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#panome-bio",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "pharmatest-services",
+    "lab": "Pharmatest Services",
+    "website": "pharmatest.com",
+    "location": "Turku, Finland",
+    "ownership": "No parent company named, based in Finland",
+    "owner_country": "Finland",
+    "owner_source": [
+      "https://www.pharmatest.com/about"
+    ],
+    "services": [
+      "Animal studies",
+      "Histology and spatial",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Xenograft, syngeneic and immuno-oncology efficacy models",
+      "Bone metastasis and osteoporosis disease models",
+      "In vitro osteoclast and osteoblast assays on primary cells",
+      "Ex vivo bone histomorphometry and imaging"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001",
+      "GLP"
+    ],
+    "source_page": "https://pharmatest.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#pharmatest-services",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "phase-genomics",
     "lab": "Phase Genomics",
     "website": "phasegenomics.com",
     "location": "Seattle, WA, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://phasegenomics.com/about/"
+    ],
     "services": [
       "Sequencing"
     ],
@@ -1312,6 +2840,11 @@
     "lab": "Plasmidsaurus",
     "website": "plasmidsaurus.com",
     "location": "",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.plasmidsaurus.com/privacy"
+    ],
     "services": [
       "Sequencing"
     ],
@@ -1337,6 +2870,9 @@
     "lab": "Poochon Scientific",
     "website": "poochonscientific.com",
     "location": "Frederick, MD, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
     "services": [
       "Sequencing",
       "Proteomics and metabolomics"
@@ -1356,10 +2892,43 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "prebiomics",
+    "lab": "PreBiomics",
+    "website": "prebiomics.com",
+    "location": "Trento, Italy",
+    "ownership": "No parent company named, based in Italy",
+    "owner_country": "Italy",
+    "owner_source": [
+      "https://www.prebiomics.com/contacts-us/"
+    ],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Shotgun metagenomics",
+      "Metatranscriptomics",
+      "Whole genome resequencing",
+      "Whole exome sequencing",
+      "Microbiome bioinformatic analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.prebiomics.com/microbiome-analysis-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#prebiomics",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "proimmune",
     "lab": "ProImmune",
     "website": "proimmune.com",
     "location": "Eynsham, United Kingdom",
+    "ownership": "Independent, based in the United Kingdom",
+    "owner_country": "United Kingdom",
+    "owner_source": [
+      "https://www.proimmune.com/about-proimmune",
+      "https://www.proimmune.com/"
+    ],
     "services": [
       "Antibodies and proteins",
       "Organoids and primary cells"
@@ -1379,10 +2948,86 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "proteogenix",
+    "lab": "ProteoGenix",
+    "website": "proteogenix.science",
+    "location": "Schiltigheim, France",
+    "ownership": "No parent company named, based in France",
+    "owner_country": "France",
+    "owner_source": [
+      "https://www.proteogenix.science/",
+      "https://www.proteogenix.science/privacy-policy/"
+    ],
+    "services": [
+      "Cell line engineering",
+      "Antibodies and proteins",
+      "Structure and binding"
+    ],
+    "runs": [
+      "Custom antibody production and hybridoma development",
+      "Antibody discovery, humanization and engineering",
+      "AI-designed antibody sequences with wet-lab validation",
+      "Custom protein expression",
+      "Epitope mapping"
+    ],
+    "published_prices": [
+      "Custom polyclonal antibody production €310",
+      "Custom protein expression 256€"
+    ],
+    "turnaround": "3 weeks for wet-lab validated antibodies",
+    "quality_standards": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "source_page": "https://www.proteogenix.science/",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#proteogenix",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "proteome-factory",
+    "lab": "Proteome Factory",
+    "website": "proteome-factory.com",
+    "location": "Berlin, Germany",
+    "ownership": "No parent company named, based in Germany",
+    "owner_country": "Germany",
+    "owner_source": [
+      "https://www.proteome-factory.com/about"
+    ],
+    "services": [
+      "Proteomics and metabolomics",
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Protein sequencing by Edman degradation and mass spectrometry",
+      "Protein identification and intact mass analysis",
+      "Antibody sequencing",
+      "2D gel electrophoresis for protein separation",
+      "Quantitative proteomics and PTM analysis"
+    ],
+    "published_prices": [
+      "Edman sequencing 370 EUR per sample",
+      "Protein identification 225 EUR per sample",
+      "Intact mass analysis 360 EUR per sample"
+    ],
+    "turnaround": "7 to 10 business days for protein identification",
+    "quality_standards": [
+      "ISO 9001"
+    ],
+    "source_page": "https://www.proteome-factory.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#proteome-factory",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "proteome-sciences",
     "lab": "Proteome Sciences",
     "website": "proteomics.com",
     "location": "United Kingdom",
+    "ownership": "Traded on a stock exchange itself, based in the United Kingdom",
+    "owner_country": "United Kingdom",
+    "owner_source": [
+      "https://www.proteomics.com/",
+      "https://find-and-update.company-information.service.gov.uk/company/02879724"
+    ],
     "services": [
       "Proteomics and metabolomics"
     ],
@@ -1407,6 +3052,11 @@
     "lab": "Proteros",
     "website": "proteros.com",
     "location": "Martinsried, Germany",
+    "ownership": "No parent company named, based in Germany",
+    "owner_country": "Germany",
+    "owner_source": [
+      "https://www.proteros.com/imprint/"
+    ],
     "services": [
       "Antibodies and proteins",
       "Screening and medicinal chemistry",
@@ -1431,6 +3081,12 @@
     "lab": "Psomagen",
     "website": "psomagen.com",
     "location": "United States",
+    "ownership": "Owned by Macrogen (South Korea)",
+    "owner_country": "South Korea",
+    "owner_source": [
+      "https://www.globenewswire.com/news-release/2019/07/09/1880447/0/en/Macrogen-Corp-Announces-Name-Change-to-Psomagen-Inc.html",
+      "https://www.digitaltoday.co.kr/aigongsi/4873/major-shareholder-macrogen-somagen-stock-sale"
+    ],
     "services": [
       "Sequencing"
     ],
@@ -1459,6 +3115,11 @@
     "lab": "Quintara Biosciences",
     "website": "quintarabio.com",
     "location": "Louisville, KY, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.quintarabio.com/"
+    ],
     "services": [
       "Sequencing"
     ],
@@ -1482,6 +3143,12 @@
     "lab": "Rapid Novor",
     "website": "rapidnovor.com",
     "location": "Kitchener, Canada",
+    "ownership": "No parent company named, based in Canada",
+    "owner_country": "Canada",
+    "owner_source": [
+      "https://www.rapidnovor.com/about/",
+      "https://www.rapidnovor.com/about/"
+    ],
     "services": [
       "Antibodies and proteins",
       "Structure and binding"
@@ -1504,6 +3171,9 @@
     "lab": "RayBiotech",
     "website": "raybiotech.com",
     "location": "Peachtree Corners, GA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
     "services": [
       "Cell line engineering",
       "Proteomics and metabolomics",
@@ -1535,6 +3205,9 @@
     "lab": "Reaction Biology",
     "website": "reactionbiology.com",
     "location": "Malvern, PA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
     "services": [
       "Animal studies",
       "Screening and medicinal chemistry"
@@ -1560,6 +3233,11 @@
     "lab": "Rockland Immunochemicals",
     "website": "rockland.com",
     "location": "Limerick, PA, United States",
+    "ownership": "Independent, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.rockland.com/about-us/"
+    ],
     "services": [
       "Antibodies and proteins",
       "Structure and binding"
@@ -1583,6 +3261,11 @@
     "lab": "Sapient",
     "website": "sapient.bio",
     "location": "San Diego, CA, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.sapient.bio/about"
+    ],
     "services": [
       "Proteomics and metabolomics"
     ],
@@ -1605,6 +3288,12 @@
     "lab": "SARomics Biostructures",
     "website": "saromics.com",
     "location": "Lund, Sweden",
+    "ownership": "No parent company named, based in Sweden",
+    "owner_country": "Sweden",
+    "owner_source": [
+      "https://www.saromics.com/",
+      "https://www.saromics.com/"
+    ],
     "services": [
       "Screening and medicinal chemistry",
       "Structure and binding"
@@ -1628,6 +3317,12 @@
     "lab": "SeqCenter",
     "website": "seqcenter.com",
     "location": "Pittsburgh, PA, United States",
+    "ownership": "Owned by ARCHIMED (France) since 2024",
+    "owner_country": "France",
+    "owner_source": [
+      "https://pulse2.com/archimed-buys-dna-and-rna-gene-sequencing-company-seqcenter/",
+      "https://www.archimed.group/contact/"
+    ],
     "services": [
       "Sequencing"
     ],
@@ -1651,6 +3346,11 @@
     "lab": "SeqMatic",
     "website": "seqmatic.com",
     "location": "Fremont, CA, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.seqmatic.com/"
+    ],
     "services": [
       "Sequencing",
       "Histology and spatial"
@@ -1677,6 +3377,9 @@
     "lab": "Single Cell Discoveries",
     "website": "scdiscoveries.com",
     "location": "Utrecht, Netherlands",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
     "services": [
       "Sequencing",
       "Proteomics and metabolomics",
@@ -1700,10 +3403,45 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "sri-biosciences",
+    "lab": "SRI Biosciences",
+    "website": "sri.com",
+    "location": "Menlo Park, CA, United States",
+    "ownership": "Independent, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.sri.com/",
+      "https://www.sri.com/research/biosciences/"
+    ],
+    "services": [
+      "Animal studies",
+      "Screening and medicinal chemistry"
+    ],
+    "runs": [
+      "Drug metabolism and pharmacokinetics studies",
+      "Safety toxicology and safety pharmacology",
+      "Developmental and reproductive toxicology",
+      "Medicinal and synthetic chemistry programs",
+      "Dose formulation for in vivo safety studies"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.sri.com/research/biosciences/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#sri-biosciences",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "stagebio",
     "lab": "StageBio",
     "website": "stagebio.com",
     "location": "Frederick, MD, United States",
+    "ownership": "Owned by Ampersand Capital Partners (United States)",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://ampersandcapital.com/stagebio-expands-its-global-presence-with-acquisition-of-tpl-path-labs/",
+      "https://ampersandcapital.com/about/"
+    ],
     "services": [
       "Animal studies",
       "Histology and spatial"
@@ -1726,10 +3464,49 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "sygnature-discovery",
+    "lab": "Sygnature Discovery",
+    "website": "sygnaturediscovery.com",
+    "location": "Nottingham, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Cell line engineering",
+      "Antibodies and proteins",
+      "Screening and medicinal chemistry",
+      "Structure and binding",
+      "Organoids and primary cells",
+      "Electrophysiology"
+    ],
+    "runs": [
+      "Stable cell line generation",
+      "Electrophysiology studies of ion channels and transporters",
+      "Protein expression, purification and characterization",
+      "X-ray crystallography, cryo-EM and NMR structural work",
+      "Hit identification and hit-to-lead chemistry",
+      "Fragment screening"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 27001"
+    ],
+    "source_page": "https://www.sygnaturediscovery.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#sygnature-discovery",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "symeres",
     "lab": "Symeres",
     "website": "symeres.com",
     "location": "Nijmegen, Netherlands",
+    "ownership": "Owned by Keensight Capital (France) since 2021",
+    "owner_country": "France",
+    "owner_source": [
+      "https://www.loyensloeff.com/insights/news--events/news/gilde-healthcares-private-equity-fund-sells-majority-stake-in-european-crocdmo-symeres-to-keensight-capital/",
+      "https://keensight.com/contact"
+    ],
     "services": [
       "Animal studies",
       "Screening and medicinal chemistry"
@@ -1758,6 +3535,9 @@
     "lab": "SynapCell",
     "website": "synapcell.com",
     "location": "Saint Ismier, France",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
     "services": [
       "Animal studies",
       "Electrophysiology"
@@ -1780,6 +3560,11 @@
     "lab": "The Jackson Laboratory",
     "website": "jax.org",
     "location": "Bar Harbor, ME, United States",
+    "ownership": "Independent, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.jax.org/about"
+    ],
     "services": [
       "Animal studies"
     ],
@@ -1798,10 +3583,196 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "transcure-bioservices",
+    "lab": "TransCure bioServices",
+    "website": "transcurebioservices.com",
+    "location": "France",
+    "ownership": "Owned by Taconic Biosciences (United States) since 2026",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.legaleraonline.com/amp/global/deal-street/ropes-gray-advised-taconic-biosciences-in-acquisition-of-transcure-bioservices-982847"
+    ],
+    "services": [
+      "Animal studies",
+      "Histology and spatial",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Humanized mouse models with human immune system (CD34+)",
+      "Humanized liver and double humanized mouse studies",
+      "Histology with H&E, PAS and multiplex staining",
+      "In vitro assays on primary cell cultures"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "AAALAC",
+      "GLP"
+    ],
+    "source_page": "https://www.transcurebioservices.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#transcure-bioservices",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "transnetyx",
+    "lab": "Transnetyx",
+    "website": "transnetyx.com",
+    "location": "Cordova, TN, United States",
+    "ownership": "Owned by Thompson Street Capital Partners (United States) since 2018",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.tscp.com/news/thompson-street-capital-partners-acquires-transnetyx-inc/",
+      "https://www.tscp.com/news/thompson-street-capital-partners-acquires-transnetyx-inc/"
+    ],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Mouse genotyping with TaqMan assays",
+      "Genetic monitoring of inbred mouse strains",
+      "Gut microbiome analysis in animal models",
+      "Tissue collection for research colonies"
+    ],
+    "published_prices": [],
+    "turnaround": "24 or 72 hours",
+    "quality_standards": [],
+    "source_page": "https://www.transnetyx.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#transnetyx",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "trenzyme",
+    "lab": "trenzyme",
+    "website": "trenzyme.com",
+    "location": "Konstanz, Germany",
+    "ownership": "Independent, based in Germany",
+    "owner_country": "Germany",
+    "owner_source": [
+      "https://trenzyme.com/about-us/"
+    ],
+    "services": [
+      "Cell line engineering",
+      "Antibodies and proteins",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Stable cell line development",
+      "GMP-compliant cell line development",
+      "iPSC differentiation and characterization",
+      "Recombinant protein expression in mammalian, insect, yeast and E. coli systems",
+      "Cell-based assay development"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001"
+    ],
+    "source_page": "https://trenzyme.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#trenzyme",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "truly-labs",
+    "lab": "Truly Labs",
+    "website": "trulytranslational.com",
+    "location": "Lund, Sweden",
+    "ownership": "Owned by Truly Translational (Sweden) since 2015",
+    "owner_country": "Sweden",
+    "owner_source": [
+      "https://www.trulytranslational.com/about",
+      "https://www.trulytranslational.com/contact"
+    ],
+    "services": [
+      "Animal studies",
+      "Histology and spatial"
+    ],
+    "runs": [
+      "In vitro reporter gene and cytotoxicity assays",
+      "In vivo PK/PD studies in disease models",
+      "Inhalation pharmacology in animal models",
+      "Multiplexed IHC and RNAScope on tissue",
+      "Biomarker assays by ELISA, Luminex and Olink"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.trulytranslational.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#truly-labs",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "twist-bioscience",
+    "lab": "Twist Bioscience",
+    "website": "twistbioscience.com",
+    "location": "South San Francisco, California, United States",
+    "ownership": "Traded on a stock exchange itself, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://investors.twistbioscience.com/news-releases/news-release-details/twist-bioscience-corporation-announces-inducement-grants-11"
+    ],
+    "services": [
+      "Antibodies and proteins",
+      "Structure and binding"
+    ],
+    "runs": [
+      "High-throughput antibody production in HEK293, CHO or cell-free",
+      "VHH, scFv, Fab and bispecific formats",
+      "SPR and BLI binding kinetics",
+      "Epitope binning",
+      "Developability and thermostability panels"
+    ],
+    "published_prices": [
+      "Antibodies and proteins (HEK293 or CHO) $127 per antibody",
+      "Antibodies and proteins (cell-free) $88 per antibody"
+    ],
+    "turnaround": "5 business days for cell-free antibodies",
+    "quality_standards": [],
+    "source_page": "https://www.twistbioscience.com/products/antibody-discovery/high-throughput-antibody-production",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#twist-bioscience",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "virscio",
+    "lab": "Virscio",
+    "website": "virscio.com",
+    "location": "New Haven, CT, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://virscio.com/contact"
+    ],
+    "services": [
+      "Animal studies",
+      "Histology and spatial",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "IND-enabling safety studies in nonhuman primates",
+      "GLP toxicology, acute and chronic",
+      "Digital histopathology image analysis",
+      "DNA, RNA and protein isolation from tissue",
+      "Primary cell isolation"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "AAALAC",
+      "GLP"
+    ],
+    "source_page": "https://virscio.com/research-services",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#virscio",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "vitrovivo-biotech",
     "lab": "VitroVivo Biotech",
     "website": "vitrovivo.com",
     "location": "Rockville, MD, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.vitrovivo.com/"
+    ],
     "services": [
       "Histology and spatial"
     ],
@@ -1824,6 +3795,12 @@
     "lab": "Vizgen",
     "website": "vizgen.com",
     "location": "Waltham, MA, United States",
+    "ownership": "No parent company named, based in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://vizgen.com/about/",
+      "https://vizgen.com/about/"
+    ],
     "services": [
       "Histology and spatial"
     ],
@@ -1846,6 +3823,12 @@
     "lab": "Wax-it Histology",
     "website": "waxitinc.com",
     "location": "Vancouver, Canada",
+    "ownership": "No parent company named, based in Canada",
+    "owner_country": "Canada",
+    "owner_source": [
+      "https://www.waxitinc.com/",
+      "https://www.waxitinc.com/"
+    ],
     "services": [
       "Histology and spatial"
     ],
@@ -1866,10 +3849,44 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "wicell",
+    "lab": "WiCell",
+    "website": "wicell.org",
+    "location": "Madison, WI, United States",
+    "ownership": "A public institution in the United States",
+    "owner_country": "United States",
+    "owner_source": [
+      "https://www.wicell.org/about-us"
+    ],
+    "services": [
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Karyotype analysis of stem cell lines",
+      "STR profiling for cell line identity",
+      "Mycoplasma detection by PCR",
+      "Flow cytometry pluripotency assays",
+      "cGMP karyotype, FISH and STR testing"
+    ],
+    "published_prices": [],
+    "turnaround": "7 to 10 days",
+    "quality_standards": [
+      "cGMP"
+    ],
+    "source_page": "https://www.wicell.org/other-services/reagent-testing/",
+    "labweave_page": "https://labweave.co/labs/commercial/organoids-primary-cells#wicell",
+    "last_verified": "2026-12-22"
+  },
+  {
     "id": "yumab",
     "lab": "YUMAB",
     "website": "yumab.com",
     "location": "Braunschweig, Germany",
+    "ownership": "No parent company named, based in Germany",
+    "owner_country": "Germany",
+    "owner_source": [
+      "https://www.yumab.com/"
+    ],
     "services": [
       "Antibodies and proteins"
     ],
@@ -1892,6 +3909,12 @@
     "lab": "ZeClinics",
     "website": "zeclinics.com",
     "location": "Sant Feliu de Llobregat, Spain",
+    "ownership": "No parent company named, based in Spain",
+    "owner_country": "Spain",
+    "owner_source": [
+      "https://www.zeclinics.com/contact/",
+      "https://www.zeclinics.com/contact/"
+    ],
     "services": [
       "Animal studies",
       "Screening and medicinal chemistry"
@@ -1908,6 +3931,56 @@
     "quality_standards": [],
     "source_page": "https://www.zeclinics.com/about-us/",
     "labweave_page": "https://labweave.co/labs/commercial/animal-studies#zeclinics",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "zyagen",
+    "lab": "Zyagen",
+    "website": "zyagen.com",
+    "location": "San Diego, California, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Histology and spatial",
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Routine histology sectioning and special staining",
+      "Immunohistochemistry and immunofluorescence",
+      "Western blot analysis and protein extraction",
+      "Custom ELISA research",
+      "RNA and DNA isolation from tissues"
+    ],
+    "published_prices": [],
+    "turnaround": "Within 7 business days",
+    "quality_standards": [],
+    "source_page": "https://www.zyagen.com/services/histology-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#zyagen",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "zymo-research",
+    "lab": "Zymo Research",
+    "website": "zymoresearch.com",
+    "location": "Irvine, California, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Whole-genome sequencing with PacBio HiFi and Illumina",
+      "Long-read and targeted sequencing",
+      "Sequencing of FFPE, cfDNA and other difficult samples",
+      "Bioinformatics analysis of sequencing data"
+    ],
+    "published_prices": [],
+    "turnaround": "As short as 5 days",
+    "quality_standards": [],
+    "source_page": "https://www.zymoresearch.com/pages/genomic-sequencing-services",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#zymo-research",
     "last_verified": "2026-12-22"
   }
 ]
