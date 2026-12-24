@@ -231,6 +231,55 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "american-precision-dicing",
+    "lab": "American Precision Dicing",
+    "website": "americanprecisiondicing.com",
+    "location": "San Jose, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Wafer dicing",
+      "Coring and downsizing",
+      "Silicon, GaAs and hard material dicing",
+      "Same-day dicing"
+    ],
+    "published_prices": [],
+    "turnaround": "standard 3 to 5 days, with 48-hour, 24-hour or same-day options",
+    "quality_standards": [],
+    "source_page": "https://www.americanprecisiondicing.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#american-precision-dicing",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "amo-gmbh",
+    "lab": "AMO GmbH",
+    "website": "amo.de",
+    "location": "Aachen, Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Electron beam lithography",
+      "Nanoimprint and interference lithography",
+      "Plasma etching",
+      "Thin film deposition",
+      "Oxidation and LPCVD furnaces"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.amo.de/en/what-we-do/cleanroom-technology/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#amo-gmbh",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "anabios",
     "lab": "AnaBios",
     "website": "anabios.com",
@@ -255,6 +304,32 @@
     "source_page": "https://anabios.com/",
     "labweave_page": "https://labweave.co/labs/commercial/organoids-primary-cells#anabios",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "anderson-materials-evaluation",
+    "lab": "Anderson Materials Evaluation",
+    "website": "andersonmaterials.com",
+    "location": "Columbia, MD, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "XPS surface analysis",
+      "FTIR analysis",
+      "DSC and TGA",
+      "X-ray diffraction",
+      "Fracture and failure analysis",
+      "Mechanical and hardness testing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://andersonmaterials.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#anderson-materials-evaluation",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "antibody-solutions",
@@ -310,6 +385,31 @@
     "source_page": "https://www.apconix.com/about-us/",
     "labweave_page": "https://labweave.co/labs/commercial/electrophysiology#apconix",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "applied-nanotools",
+    "lab": "Applied Nanotools",
+    "website": "appliednt.com",
+    "location": "Edmonton, AB, Canada",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Silicon photonics multi-project wafer runs",
+      "Electron beam lithography prototyping",
+      "Silicon nitride fabrication",
+      "Metalens foundry service",
+      "X-ray zone plates and gratings"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.appliednt.com/nanosoi-fabrication-service/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#applied-nanotools",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "applied-stemcell",
@@ -398,6 +498,60 @@
     "source_page": "https://www.atcc.org/services",
     "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#atcc",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "atlas-biolabs",
+    "lab": "Atlas Biolabs",
+    "website": "atlasbiolabs.com",
+    "location": "Berlin, Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Human and mouse whole genome sequencing",
+      "Messenger and total RNA sequencing",
+      "16S microbiome sequencing",
+      "Data analysis for sequencing"
+    ],
+    "published_prices": [
+      "Human genome at 30x €590 per sample",
+      "Mouse genome at 30x €450 per sample",
+      "Messenger RNA-seq, 30 million read pairs €289 per sample",
+      "Total RNA-seq, 50 million read pairs €376 per sample"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.atlasbiolabs.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#atlas-biolabs",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "atomica",
+    "lab": "Atomica",
+    "website": "atomica.com",
+    "location": "Santa Barbara, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "MEMS foundry services",
+      "Photonics wafer fabrication",
+      "Sensor and biotechnology devices",
+      "Design and modeling",
+      "Prototype to volume production"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://atomica.com",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#atomica",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "axxam",
@@ -694,6 +848,33 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "butterworth-laboratories",
+    "lab": "Butterworth Laboratories",
+    "website": "butterworth-labs.co.uk",
+    "location": "Teddington, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Elemental microanalysis",
+      "Gas chromatography",
+      "Physical and chemical testing",
+      "Extractables and leachables",
+      "Sub-visible particle testing"
+    ],
+    "published_prices": [],
+    "turnaround": "10 working days for routine QC samples",
+    "quality_standards": [
+      "UKAS Accreditation"
+    ],
+    "source_page": "https://www.butterworth-labs.co.uk/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#butterworth-laboratories",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "c-tric",
     "lab": "C-TRIC",
     "website": "c-tric.com",
@@ -918,6 +1099,33 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "chipfoundry",
+    "lab": "ChipFoundry",
+    "website": "chipfoundry.io",
+    "location": "San Carlos, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Multi-project wafer shuttles",
+      "chipIgnite prototype tapeouts",
+      "Packaged parts and bare die",
+      "Design review"
+    ],
+    "published_prices": [
+      "Standard chipIgnite shuttle project $14,950 per project",
+      "Extra 50 bare die $3,000 per 50 die"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://chipfoundry.io/commercial-terms",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#chipfoundry",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "concept-life-sciences",
     "lab": "Concept Life Sciences",
     "website": "conceptlifesciences.com",
@@ -951,6 +1159,61 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "covalent-metrology",
+    "lab": "Covalent Metrology",
+    "website": "covalent.com",
+    "location": "Sunnyvale, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Electron microscopy",
+      "XPS and ToF-SIMS surface analysis",
+      "X-ray diffraction",
+      "Thermal analysis",
+      "Mechanical testing",
+      "Micro-CT",
+      "Failure analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "Typically 5 to 7 business days, with rush options",
+    "quality_standards": [
+      "ISO/IEC 17025"
+    ],
+    "source_page": "https://covalent.com/materials-testing/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#covalent-metrology",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "csem",
+    "lab": "CSEM",
+    "website": "csem.ch",
+    "location": "Neuchâtel, Switzerland",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "MEMS foundry services",
+      "150 mm wafer processing",
+      "MEMS design",
+      "Single process services"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO9001"
+    ],
+    "source_page": "https://www.csem.ch/en/tailored-services/mems-foundry-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#csem",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "dalton-bioanalytics",
     "lab": "Dalton Bioanalytics",
     "website": "daltonbioanalytics.com",
@@ -975,6 +1238,40 @@
     "source_page": "https://www.daltonbioanalytics.com/multiomics-services",
     "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#dalton-bioanalytics",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "dash-bio",
+    "lab": "Dash Bio",
+    "website": "dash.bio",
+    "location": "Boston, MA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Proteomics and metabolomics",
+      "Screening and medicinal chemistry"
+    ],
+    "runs": [
+      "ELISA, MSD and Luminex assays",
+      "LC-MS bioanalysis",
+      "qPCR and ddPCR",
+      "Bioanalytical method development",
+      "Assay validation for GLP and GCP studies"
+    ],
+    "published_prices": [
+      "LC-MS bioanalysis, one analyte $90 per sample, 30 or more",
+      "ELISA in duplicate $90 per sample, 30 or more",
+      "MSD in duplicate, one analyte $95 per sample, 30 or more",
+      "Luminex in duplicate, one analyte $120 per sample, 30 or more",
+      "qPCR with extraction $65 per sample, 20 or more",
+      "ddPCR with extraction $80 per sample, 20 or more",
+      "Method validation under GLP or GCP $35k per assay"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.dash.bio/",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#dash-bio",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "discovery-life-sciences",
@@ -1037,6 +1334,35 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "eag-laboratories",
+    "lab": "EAG Laboratories",
+    "website": "eag.com",
+    "location": "Sunnyvale, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Surface analysis",
+      "Advanced microscopy",
+      "Trace elemental analysis",
+      "Polymer testing",
+      "Metallurgical analysis",
+      "Failure analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 17025",
+      "ISO 9001:2015"
+    ],
+    "source_page": "https://www.eag.com/services/materials/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#eag-laboratories",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "editco-bio",
     "lab": "EditCo Bio",
     "website": "editco.bio",
@@ -1062,6 +1388,34 @@
     "source_page": "https://www.editco.bio/immortalized-crispr-cell-line-development",
     "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#editco-bio",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "element-materials-technology",
+    "lab": "Element Materials Technology",
+    "website": "element.com",
+    "location": "London, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Mechanical and fatigue testing",
+      "Failure analysis",
+      "Corrosion testing",
+      "Composite testing",
+      "Impact testing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO/IEC 17025",
+      "Nadcap"
+    ],
+    "source_page": "https://www.element.com/materials-testing-services",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#element-materials-technology",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "emerald-cloud-lab",
@@ -1117,6 +1471,57 @@
     "source_page": "https://enamine.net/services/biology-services",
     "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#enamine",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "epigem",
+    "lab": "Epigem",
+    "website": "epigem.co.uk",
+    "location": "Redcar, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Custom polymer microfluidic chips",
+      "Microelectrodes and microcircuitry",
+      "Multi-level bonding",
+      "Design for manufacture",
+      "Reel-to-reel processing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001:2015"
+    ],
+    "source_page": "https://www.epigem.co.uk/order/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#epigem",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "eulitha",
+    "lab": "Eulitha",
+    "website": "eulitha.com",
+    "location": "Würenlos, Switzerland",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Displacement Talbot lithography",
+      "Patterned silicon and fused silica wafers",
+      "Resist patterns on customer wafers",
+      "Photomask design"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://eulitha.com/services/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#eulitha",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "eurofins-genomics",
@@ -1214,6 +1619,33 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "exeter-analytical-uk",
+    "lab": "Exeter Analytical (UK) Ltd",
+    "website": "exeteranalytical.co.uk",
+    "location": "Coventry, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "CHN elemental analysis",
+      "ICP-OES analysis",
+      "Ion chromatography",
+      "Halogen determination",
+      "Thermal analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 17025"
+    ],
+    "source_page": "https://www.exeteranalytical.co.uk/elemental-analysis-laboratory-services",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#exeter-analytical-uk",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "epl",
     "lab": "Experimental Pathology Laboratories",
     "website": "epl-inc.com",
@@ -1277,6 +1709,58 @@
     "source_page": "https://www.explicyte.com/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#explicyte",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "filab",
+    "lab": "FILAB",
+    "website": "filab.fr",
+    "location": "Dijon, France",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Materials characterisation",
+      "Metallurgical analysis",
+      "Polymer analysis",
+      "Surface characterisation",
+      "Powder analysis",
+      "Failure analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "COFRAC ISO 17025"
+    ],
+    "source_page": "https://filab.fr/en/our-services/our-analysis-services/laboratory-material-testing/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#filab",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "fineline-imaging",
+    "lab": "FineLine Imaging",
+    "website": "fineline-imaging.com",
+    "location": "Colorado Springs, CO, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Film photomasks",
+      "Laser photoplot films",
+      "Data conversion and panelization",
+      "Tooling and hole punching"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.fineline-imaging.com",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#fineline-imaging",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "fleet-bioprocessing",
@@ -1400,6 +1884,63 @@
     "source_page": "https://www.fyonibio.com/services/clinical-bioanalysis/",
     "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#fyonibio",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "galbraith-laboratories",
+    "lab": "Galbraith Laboratories",
+    "website": "galbraith.com",
+    "location": "Knoxville, TN, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Elemental analysis",
+      "Trace metals analysis",
+      "Method development and validation",
+      "Forced degradation testing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO/IEC 17025:2017"
+    ],
+    "source_page": "https://galbraith.com/about/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#galbraith-laboratories",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "geller-microanalytical",
+    "lab": "Geller MicroAnalytical Laboratory",
+    "website": "gellermicro.com",
+    "location": "Topsfield, MA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Auger surface analysis",
+      "SEM with EDS",
+      "Electron microprobe analysis",
+      "Metallography",
+      "Microhardness testing",
+      "Surface profilometry"
+    ],
+    "published_prices": [
+      "Metallography sample preparation $275 per hour",
+      "Vickers and Knoop microhardness $275 per hour"
+    ],
+    "turnaround": "Normally 1 week after receipt of samples",
+    "quality_standards": [
+      "ISO-17025"
+    ],
+    "source_page": "https://gellermicro.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#geller-microanalytical",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "generi-biotech",
@@ -1581,6 +2122,89 @@
     "source_page": "https://www.ginkgo.bio/",
     "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#ginkgo-bioworks",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "graphenea",
+    "lab": "Graphenea",
+    "website": "graphenea.com",
+    "location": "San Sebastián, Spain",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Graphene device foundry",
+      "Graphene multi-project wafer runs",
+      "Graphene growth and transfer",
+      "Biosensing and photonic devices"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.graphenea.com/pages/graphenea-foundry",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#graphenea",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "hazen-research",
+    "lab": "Hazen Research",
+    "website": "hazenresearch.com",
+    "location": "Golden, CO, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "X-ray diffraction",
+      "TGA and DSC thermal analysis",
+      "ICP and XRF elemental analysis",
+      "Mineralogy and QEMSCAN",
+      "Fuel and biomass analysis"
+    ],
+    "published_prices": [
+      "Semi-quantitative XRD $300 per sample",
+      "Quantitative XRD $375 per sample"
+    ],
+    "turnaround": "15 to 20 business days for routine non-radiochemistry analyses",
+    "quality_standards": [],
+    "source_page": "https://www.hazenresearch.com/capabilities/analytical-laboratories",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#hazen-research",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "hicomp",
+    "lab": "HiComp",
+    "website": "hicomp.us",
+    "location": "San Diego, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "PDMS microfluidic chip fabrication",
+      "SU-8 master molds and photomasks",
+      "Glass microfluidics",
+      "MEMS manufacturing",
+      "Cleanroom injection molding",
+      "Bonding and surface functionalization"
+    ],
+    "published_prices": [
+      "PDMS chip setup package: mask and SU-8 master $1,500 one-time",
+      "PDMS chip, initial batches of 1 to 20 $80 per chip"
+    ],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 13485"
+    ],
+    "source_page": "https://www.hicomp.us/pdms",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#hicomp",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "histologix",
@@ -1826,6 +2450,40 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "ihp-solutions",
+    "lab": "IHP",
+    "website": "ihp-microelectronics.com",
+    "location": "Frankfurt (Oder), Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "SiGe BiCMOS multi-project wafer runs",
+      "Silicon photonics BiCMOS prototyping",
+      "Low volume foundry service",
+      "Technology development on silicon",
+      "Wafer-level measurements"
+    ],
+    "published_prices": [
+      "SGB25RH multi-project wafer area €3050 per mm2",
+      "SG13C multi-project wafer area €4500 per mm2",
+      "SG13S multi-project wafer area €6300 per mm2",
+      "SG13G2 multi-project wafer area €7300 per mm2",
+      "SG13G3 multi-project wafer area €9000 per mm2",
+      "SG25H7_EPIC multi-project wafer area €9000 per mm2",
+      "SG13 back-end-only multi-project wafer area €1300 per mm2",
+      "SG25 H7PIC photonics multi-project wafer area €3800 per mm2"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.ihp-microelectronics.com/services/research-and-prototyping-service",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#ihp-solutions",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "ingenious-targeting",
     "lab": "ingenious targeting laboratory",
     "website": "genetargeting.com",
@@ -1973,6 +2631,31 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "jordi-labs",
+    "lab": "Jordi Labs",
+    "website": "jordilabs.com",
+    "location": "Mansfield, MA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Polymer analysis",
+      "Deformulation",
+      "Unknown identification",
+      "Polymer failure analysis",
+      "Extractables and leachables"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://jordilabs.com/lab-testing/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#jordi-labs",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "lc-sciences",
     "lab": "LC Sciences",
     "website": "lcsciences.com",
@@ -2055,6 +2738,30 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "lga-thin-films",
+    "lab": "LGA Thin Films",
+    "website": "lgathinfilms.com",
+    "location": "Santa Clara, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Sputtered films",
+      "Electron beam evaporation",
+      "Films for medical and semiconductor devices",
+      "Optical and micromachining coatings"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.lgathinfilms.com",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#lga-thin-films",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "life-brain",
     "lab": "LIFE & BRAIN",
     "website": "lifeandbrain.com",
@@ -2112,6 +2819,31 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "lionix-international",
+    "lab": "LioniX International",
+    "website": "lionix-international.com",
+    "location": "Enschede, Netherlands",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Silicon nitride photonics multi-project wafers",
+      "Photonic integrated circuit design",
+      "PIC assembly and packaging",
+      "Custom MEMS fabrication",
+      "LPCVD and PECVD deposition"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.lionix-international.com/photonics/mpw-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#lionix-international",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "lipotype",
     "lab": "Lipotype",
     "website": "lipotype.com",
@@ -2130,12 +2862,43 @@
       "Subcellular lipidomics",
       "Lipidomics data analysis and reporting"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Standard human plasma lipidomics, 16 lipid classes €349 per sample, 25 or more",
+      "Premium human plasma lipidomics, 16 lipid classes €199 per sample, 250 or more"
+    ],
     "turnaround": "6 weeks for standard human plasma lipidomics",
     "quality_standards": [],
     "source_page": "https://www.lipotype.com/",
     "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#lipotype",
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "lorad-chemical",
+    "lab": "Lorad Chemical",
+    "website": "loradchemical.com",
+    "location": "St. Petersburg, FL, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Powder X-ray diffraction",
+      "Particle size analysis",
+      "ICP-OES elemental analysis"
+    ],
+    "published_prices": [
+      "Powder XRD, 1 to 3 samples $115 per sample",
+      "Powder XRD, 4 to 10 samples $105 per sample",
+      "Powder XRD, 11 to 20 samples $95 per sample",
+      "Powder XRD, more than 20 samples $85 per sample"
+    ],
+    "turnaround": "4 to 5 business days for 1 to 3 XRD samples",
+    "quality_standards": [],
+    "source_page": "https://loradchemical.com/services/x-ray-diffraction/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#lorad-chemical",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "lovelace-biomedical",
@@ -2170,6 +2933,34 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "lucideon",
+    "lab": "Lucideon",
+    "website": "lucideon.com",
+    "location": "Stoke-on-Trent, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Materials characterisation",
+      "Surface analysis",
+      "High temperature testing",
+      "Ceramics, glass and composite testing",
+      "Chemical and physical analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 17025",
+      "Nadcap"
+    ],
+    "source_page": "https://www.lucideon.com/testing-characterisation",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#lucideon",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "macrogen-europe",
     "lab": "Macrogen Europe",
     "website": "macrogen-europe.com",
@@ -2198,6 +2989,39 @@
     "source_page": "https://www.macrogen-europe.com/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#macrogen-europe",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "measurlabs",
+    "lab": "Measurlabs",
+    "website": "measurlabs.com",
+    "location": "Helsinki, Finland",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Plastics and polymer testing",
+      "Semiconductor and thin film analysis",
+      "Elemental and surface analysis",
+      "Food contact and medical device testing",
+      "Construction material testing"
+    ],
+    "published_prices": [
+      "Tensile test of rigid plastics €210 per sample",
+      "FTIR identification €170 per sample",
+      "DSC thermal analysis €267 per sample",
+      "CHNOS elemental analysis €175 per sample",
+      "Hardness of plastics €135 per sample"
+    ],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 17025"
+    ],
+    "source_page": "https://measurlabs.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#measurlabs",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "melior-discovery",
@@ -2286,6 +3110,36 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "metabonet",
+    "lab": "Metabonet",
+    "website": "metabonet.com",
+    "location": "Riga, Latvia",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Untargeted and targeted metabolomics",
+      "Lipid profiling",
+      "Amino acids and acylcarnitines",
+      "Bile acids and short chain fatty acids",
+      "Steroid hormones",
+      "Isotope tracing",
+      "Custom method development"
+    ],
+    "published_prices": [
+      "Lipid profiling, over 300 species, cells or biofluids €150 per sample",
+      "Targeted nucleotide panel, 102 metabolites, cells or biofluids €95 per sample"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.metabonet.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#metabonet",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "metrion-biosciences",
     "lab": "Metrion Biosciences",
     "website": "metrionbiosciences.com",
@@ -2312,6 +3166,29 @@
     "source_page": "https://metrionbiosciences.com/contact/",
     "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#metrion-biosciences",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "micro-lithography-services",
+    "lab": "Micro Lithography Services",
+    "website": "microlitho.co.uk",
+    "location": "Chelmsford, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Film photomasks",
+      "Chrome on glass photomasks",
+      "Reverse engineering scanning"
+    ],
+    "published_prices": [],
+    "turnaround": "chrome on glass masks in 4 to 7 days",
+    "quality_standards": [],
+    "source_page": "https://www.microlitho.co.uk/about-us.php",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#micro-lithography-services",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "microbesng",
@@ -2341,6 +3218,34 @@
     "source_page": "https://microbesng.com/about/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#microbesng",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "microfluidic-chipshop",
+    "lab": "microfluidic ChipShop",
+    "website": "microfluidic-chipshop.com",
+    "location": "Jena, Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Custom polymer microfluidic chips",
+      "Mold inserts and injection molding",
+      "Prototype to volume production",
+      "Surface treatment and bonding",
+      "Reagent storage integration"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "DIN EN ISO 9001",
+      "DIN ISO 13485"
+    ],
+    "source_page": "https://www.microfluidic-chipshop.com/content/19-fabrication-services",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#microfluidic-chipshop",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "microsynth",
@@ -2375,6 +3280,83 @@
     "source_page": "https://www.microsynth.com/standard-services.html",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#microsynth",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "micrux-technologies",
+    "lab": "MicruX Technologies",
+    "website": "micruxfluidic.com",
+    "location": "Gijón, Spain",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "SU-8 master molds on silicon",
+      "Multilayer microfluidic structures",
+      "Thin-film electrode manufacturing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.micruxfluidic.com/custom-solutions/microfluidic-manufacturing/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#micrux-technologies",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "midwest-microlab",
+    "lab": "Midwest Microlab",
+    "website": "midwestmicrolab.com",
+    "location": "Indianapolis, IN, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "CHN elemental analysis",
+      "Halogen determination",
+      "Oxygen, sulfur and phosphorus determination",
+      "Total ash"
+    ],
+    "published_prices": [
+      "CHN analysis, single $43 per sample",
+      "Oxygen, single $70 per sample",
+      "Sulfur, single $45 per sample",
+      "Fluorine, single $70 per sample",
+      "Total ash, single $30 per sample"
+    ],
+    "turnaround": "3 to 4 business days",
+    "quality_standards": [],
+    "source_page": "https://midwestmicrolab.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#midwest-microlab",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "mikroanalytisches-labor-kolbe",
+    "lab": "Mikroanalytisches Laboratorium Kolbe",
+    "website": "mikro-lab.de",
+    "location": "Oberhausen, Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Organic elemental analysis",
+      "Inorganic elemental analysis",
+      "Wet chemical analysis",
+      "Trace element determination"
+    ],
+    "published_prices": [],
+    "turnaround": "7 to 8 working days after receipt",
+    "quality_standards": [],
+    "source_page": "https://www.mikro-lab.de/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#mikroanalytisches-labor-kolbe",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "mirimus",
@@ -2551,6 +3533,35 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "nsl-analytical",
+    "lab": "NSL Analytical",
+    "website": "nslanalytical.com",
+    "location": "Cleveland, OH, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "ICP and XRF chemistry",
+      "X-ray diffraction",
+      "Metallography and microscopy",
+      "Mechanical testing",
+      "Powder characterization",
+      "Polymer analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO/IEC 17025",
+      "Nadcap"
+    ],
+    "source_page": "https://www.nslanalytical.com/testing-services",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#nsl-analytical",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "nuclera",
     "lab": "Nuclera",
     "website": "nuclera.com",
@@ -2575,6 +3586,35 @@
     "source_page": "https://www.nuclera.com/services/antibody/",
     "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#nuclera",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "numega-resonance-labs",
+    "lab": "NuMega Resonance Labs",
+    "website": "numegalabs.com",
+    "location": "San Diego, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Structure and binding",
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "NMR spectroscopy",
+      "Mass spectrometry",
+      "CHNS elemental analysis",
+      "FTIR spectroscopy",
+      "Optical rotation"
+    ],
+    "published_prices": [
+      "H-1 NMR, routine $53 per sample",
+      "P-31 NMR, routine $53 per sample"
+    ],
+    "turnaround": "24 hours for routine H-1 and P-31 NMR",
+    "quality_standards": [],
+    "source_page": "https://www.numegalabs.com/pricing.html",
+    "labweave_page": "https://labweave.co/labs/commercial/structure-binding#numega-resonance-labs",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "nuvisan",
@@ -2662,6 +3702,32 @@
     "source_page": "https://www.oncodesign-services.com/",
     "labweave_page": "https://labweave.co/labs/commercial/animal-studies#oncodesign-services",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "optim-wafer-services",
+    "lab": "Optim Wafer Services",
+    "website": "optimwaferservices.com",
+    "location": "Gréasque, France",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Wafer backgrinding and thinning",
+      "Polishing and CMP",
+      "Wafer dicing",
+      "MPW and SOI wafer processing",
+      "Wafer reclaim",
+      "Process development"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.optimwaferservices.com/about-optim-ws/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#optim-wafer-services",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "oraclebio",
@@ -3111,6 +4177,31 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "pure-wafer",
+    "lab": "Pure Wafer",
+    "website": "noeltech.com",
+    "location": "San Jose, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Wafer foundry services",
+      "Process development",
+      "Lithography services",
+      "Thin film deposition",
+      "Custom and reclaimed wafers"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.noeltech.com/foundry-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#pure-wafer",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "quintara",
     "lab": "Quintara Biosciences",
     "website": "quintarabio.com",
@@ -3229,6 +4320,96 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "revierlabor",
+    "lab": "revierlabor GmbH",
+    "website": "revierlabor.de",
+    "location": "Essen, Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "XRF, OES and ICP-OES metal analysis",
+      "Gas analysis for O, N, H, C and S",
+      "SEM-EDX analysis",
+      "FT-IR analysis",
+      "Corrosion testing",
+      "Failure analysis"
+    ],
+    "published_prices": [
+      "XRF full metal analysis €270 per sample",
+      "Spark OES full analysis €195 per sample",
+      "SEM-EDX, first spectrum with report €330 per spectrum",
+      "FT-IR ATR spectrum with report €330 per spectrum",
+      "Carbon determination €90 per sample"
+    ],
+    "turnaround": "",
+    "quality_standards": [
+      "DIN EN ISO/IEC 17025"
+    ],
+    "source_page": "https://www.revierlabor.de/firmenprofil/auftragsanalytik/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#revierlabor",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "rms-foundation",
+    "lab": "RMS Foundation",
+    "website": "rms-foundation.ch",
+    "location": "Bettlach, Switzerland",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Metallography and microstructure",
+      "Chemical composition and trace analysis",
+      "Mechanical testing",
+      "Failure and damage analysis",
+      "Product and functional testing"
+    ],
+    "published_prices": [],
+    "turnaround": "Smaller orders usually within 10 working days",
+    "quality_standards": [
+      "ISO/IEC 17025",
+      "ISO 9001"
+    ],
+    "source_page": "https://www.rms-foundation.ch/en/failure-analysis",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#rms-foundation",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "robertson-microlit",
+    "lab": "Robertson Microlit Laboratories",
+    "website": "robertson-microlit.com",
+    "location": "Ledgewood, NJ, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Elemental analysis",
+      "Metals analysis",
+      "Spectroscopy",
+      "DSC analysis",
+      "GC-MS",
+      "Titrimetry"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "GMP"
+    ],
+    "source_page": "https://www.robertson-microlit.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#robertson-microlit",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "rockland",
     "lab": "Rockland Immunochemicals",
     "website": "rockland.com",
@@ -3255,6 +4436,34 @@
     "source_page": "https://www.rockland.com/",
     "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#rockland",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "rogue-valley-microdevices",
+    "lab": "Rogue Valley Microdevices",
+    "website": "roguevalleymicrodevices.com",
+    "location": "Medford, OR, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "MEMS foundry fabrication",
+      "Thermal oxidation",
+      "LPCVD silicon nitride",
+      "PECVD and PVD films",
+      "Photolithography and etching",
+      "MEMS design services"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ITAR"
+    ],
+    "source_page": "https://roguevalleymicrodevices.com",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#rogue-valley-microdevices",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "sapient",
@@ -3313,6 +4522,33 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "science-foundry",
+    "lab": "Science Foundry",
+    "website": "science.xyz",
+    "location": "Durham, NC, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "MEMS multi-project wafer runs",
+      "SOI, polysilicon and piezoelectric processes",
+      "Thin film electronics wafers",
+      "Custom process development",
+      "Volume wafer production"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO9001:2015"
+    ],
+    "source_page": "https://science.xyz/services/foundry/mems/standard-technologies",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#science-foundry",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "seqcenter",
     "lab": "SeqCenter",
     "website": "seqcenter.com",
@@ -3334,12 +4570,48 @@
       "Metagenome sequencing",
       "SARS-CoV-2 sequencing"
     ],
-    "published_prices": [],
-    "turnaround": "",
+    "published_prices": [
+      "Messenger RNA-seq, 25 million reads $160 per sample",
+      "Total RNA-seq, 100 million reads $260 per sample",
+      "Human or mouse genome at 30x $500 per sample",
+      "16S or ITS sequencing, 20 thousand reads $45 per sample"
+    ],
+    "turnaround": "2 weeks or less",
     "quality_standards": [],
     "source_page": "https://www.seqcenter.com/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#seqcenter",
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "seqcoast-genomics",
+    "lab": "SeqCoast Genomics",
+    "website": "seqcoast.com",
+    "location": "Portsmouth, NH, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Illumina and Nanopore whole genome sequencing",
+      "RNA sequencing, polyA or ribosomal depletion",
+      "16S and ITS amplicon sequencing",
+      "DNA and RNA extraction",
+      "Shotgun metagenomics",
+      "Microbial genome assembly and variant calling"
+    ],
+    "published_prices": [
+      "Messenger RNA-seq, 25 million reads $164 per sample",
+      "16S V3/V4 sequencing, 20 thousand reads $43 per sample",
+      "Illumina genome sequencing, 1 Gbp $109 per sample",
+      "Nanopore sequencing, 600 Mbp $175 per sample"
+    ],
+    "turnaround": "14 business days",
+    "quality_standards": [],
+    "source_page": "https://seqcoast.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#seqcoast-genomics",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "seqmatic",
@@ -3373,6 +4645,62 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "sgs-polymer-solutions",
+    "lab": "SGS Polymer Solutions",
+    "website": "polymersolutions.com",
+    "location": "Christiansburg, VA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Polymer characterization",
+      "Deformulation",
+      "Failure analysis",
+      "Chemical analysis",
+      "Physical and materials testing",
+      "Microscopy"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 17025"
+    ],
+    "source_page": "https://www.polymersolutions.com/why-us/contract-lab-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#sgs-polymer-solutions",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "silex-microsystems",
+    "lab": "Silex Microsystems",
+    "website": "silexmicrosystems.com",
+    "location": "Stockholm, Sweden",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Pure-play MEMS foundry",
+      "200 mm wafer processing",
+      "Through silicon and glass vias",
+      "Piezoelectric MEMS",
+      "Wafer bonding and deep silicon etching"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001",
+      "ISO 27001"
+    ],
+    "source_page": "https://www.silexmicrosystems.com/en/mems-foundry/technologies/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#silex-microsystems",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "single-cell-discoveries",
     "lab": "Single Cell Discoveries",
     "website": "scdiscoveries.com",
@@ -3401,6 +4729,32 @@
     "source_page": "https://www.scdiscoveries.com/services/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#single-cell-discoveries",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "smart-photonics",
+    "lab": "SMART Photonics",
+    "website": "smartphotonics.nl",
+    "location": "Eindhoven, Netherlands",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Indium phosphide photonics foundry",
+      "Multi-project wafer runs",
+      "Alpha production services",
+      "Volume photonic chip manufacturing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001"
+    ],
+    "source_page": "https://smartphotonics.nl/start-production",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#smart-photonics",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "sri-biosciences",
@@ -3462,6 +4816,61 @@
     "source_page": "https://www.stagebio.com/company-overview",
     "labweave_page": "https://labweave.co/labs/commercial/animal-studies#stagebio",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "starseq",
+    "lab": "StarSEQ",
+    "website": "starseq.com",
+    "location": "Mainz, Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "RNA sequencing",
+      "16S, 18S and ITS microbiome sequencing",
+      "Bacterial genome sequencing",
+      "Sanger sequencing",
+      "Environmental DNA metabarcoding",
+      "Microsatellite and SNP genotyping"
+    ],
+    "published_prices": [
+      "RNA-seq library and 25 million paired reads, 6 samples €168.75 per sample",
+      "16S sequencing and analysis, 96 samples €47.08 per sample"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.starseq.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#starseq",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "syagrus-systems",
+    "lab": "Syagrus Systems",
+    "website": "syagrussystems.com",
+    "location": "Arden Hills, MN, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Wafer backgrinding and thinning",
+      "Wafer dicing",
+      "Die sort and pick and place",
+      "Backend wafer processing"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001:2015"
+    ],
+    "source_page": "https://www.syagrussystems.com",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#syagrus-systems",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "sygnature-discovery",
@@ -3556,6 +4965,41 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "test-metals",
+    "lab": "Test Metals",
+    "website": "testmetals.com",
+    "location": "Aurora, CO, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Tensile, hardness and impact testing",
+      "Metallography",
+      "Scanning electron microscopy",
+      "Alloy chemistry by OES or XRF",
+      "Failure analysis",
+      "Corrosion testing"
+    ],
+    "published_prices": [
+      "Scanning electron microscopy $275 per hour",
+      "Failure analysis $225 per hour plus travel",
+      "Grain size analysis (ASTM E112) $175 per analysis",
+      "Alloy chemistry of aluminum by OES or XRF $85 per analysis",
+      "Torsion testing $55 per test",
+      "FTIR full validation of polymers $250 per analysis"
+    ],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO/IEC 17025"
+    ],
+    "source_page": "https://www.testmetals.com/_files/ugd/89ac51_904c30ef81224923be693231ac1683a4.pdf?index=true",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#test-metals",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "jax",
     "lab": "The Jackson Laboratory",
     "website": "jax.org",
@@ -3581,6 +5025,31 @@
     "source_page": "https://www.jax.org/jax-mice-and-services/preclinical-research-services",
     "labweave_page": "https://labweave.co/labs/commercial/animal-studies#jax",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "thermal-analysis-labs",
+    "lab": "Thermal Analysis Labs",
+    "website": "thermalanalysislabs.com",
+    "location": "Fredericton, NB, Canada",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "DSC and DTA calorimetry",
+      "Thermogravimetric analysis",
+      "Thermal conductivity testing",
+      "Thermal expansion (TMA)",
+      "Dynamic mechanical analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://thermalanalysislabs.com/thermal-analysis-labs/testing-services/thermal-analysis-and-calorimetry-testing-services-dscdta-tga-sta/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#thermal-analysis-labs",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "transcure-bioservices",
@@ -3732,6 +5201,32 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "ufluidix",
+    "lab": "uFluidix",
+    "website": "ufluidix.com",
+    "location": "Toronto, ON, Canada",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Microfluidic chip prototyping",
+      "Contract manufacturing of microfluidic chips",
+      "Microfluidic design and development",
+      "Plastic, glass, silicon and silicone devices"
+    ],
+    "published_prices": [
+      "Single-layer microfluidic chip, example batch of 100 $60 per chip"
+    ],
+    "turnaround": "two weeks for an example batch of 100 chips",
+    "quality_standards": [],
+    "source_page": "https://www.ufluidix.com/services/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#ufluidix",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "virscio",
     "lab": "Virscio",
     "website": "virscio.com",
@@ -3819,6 +5314,40 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "werkstoff-service",
+    "lab": "W.S. Werkstoff Service GmbH",
+    "website": "werkstoff-service.de",
+    "location": "Essen, Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Tensile and impact testing of metals",
+      "Hardness testing",
+      "Metallography",
+      "Chemical analysis of alloys",
+      "SEM with EDX",
+      "Failure analysis",
+      "Non-destructive testing"
+    ],
+    "published_prices": [
+      "Tensile test at room temperature, DIN EN ISO 6892-1 €93 per specimen",
+      "Vickers hardness, HV5 and above, 3 indents €55 per specimen",
+      "Microsection with mounting €88 per specimen",
+      "SEM with EDX €288 per hour"
+    ],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO/IEC 17025"
+    ],
+    "source_page": "https://www.werkstoff-service.de/materialtestcenter/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#werkstoff-service",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "wax-it-histology",
     "lab": "Wax-it Histology",
     "website": "waxitinc.com",
@@ -3849,6 +5378,39 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "werkstoffpruefung-frank-berg",
+    "lab": "Werkstoffprüfung Dipl.-Ing. Frank Berg GmbH",
+    "website": "werkstoffpruefung-gmbh.com",
+    "location": "Schwerte, Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Tensile and impact testing",
+      "Hardness testing",
+      "Metallography",
+      "OES alloy analysis",
+      "SEM and EDX analysis",
+      "Failure analysis",
+      "Non-destructive testing"
+    ],
+    "published_prices": [
+      "Tensile test up to 500 kN at room temperature €35 per specimen",
+      "Tensile test with extensometer €50 per specimen",
+      "Brinell, Vickers or Rockwell hardness, up to 5 indents €35 per specimen",
+      "Full alloy analysis, iron base €90 per sample",
+      "SEM and SEM-EDX examination €200 per hour"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.werkstoffpruefung-gmbh.com/uns.html",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#werkstoffpruefung-frank-berg",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "wicell",
     "lab": "WiCell",
     "website": "wicell.org",
@@ -3876,6 +5438,31 @@
     "source_page": "https://www.wicell.org/other-services/reagent-testing/",
     "labweave_page": "https://labweave.co/labs/commercial/organoids-primary-cells#wicell",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "xrnanotech",
+    "lab": "XRnanotech",
+    "website": "xrnanotech.com",
+    "location": "Villigen, Switzerland",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Electron beam lithography",
+      "Nanophotonics and X-ray optics foundry",
+      "Etching and deposition services",
+      "Prototyping and process development",
+      "Optical design and simulation"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.xrnanotech.com/products/fabrication-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#xrnanotech",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "yumab",
