@@ -370,6 +370,12 @@ Research Resource Identifier: Labweave, [RRID:SCR_029490](https://scicrunch.org/
 
 This DOI always resolves to the newest archived version; each version on Zenodo also has a DOI of its own.
 
+## Related Labweave datasets and registries
+
+- [Q1 2027 Lab Pricing Summary (Zenodo DOI 10.5281/zenodo.25637917)](https://doi.org/10.5281/zenodo.25637917)
+- [ELIXIR bio.tools Lab Comparator (labweave_lab_comparator)](https://bio.tools/labweave_lab_comparator)
+- [FAIRsharing open database record (9566)](https://fairsharing.org/9566)
+
 ## License
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quoted sentences are short excerpts from open-access papers, each attributed to its authors and linked to its DOI; the papers keep their own licenses.
