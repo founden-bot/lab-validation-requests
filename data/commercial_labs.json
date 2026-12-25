@@ -170,6 +170,29 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "aldevron",
+    "lab": "Aldevron",
+    "website": "aldevron.com",
+    "location": "Fargo, ND, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Genes, plasmids and mRNA"
+    ],
+    "runs": [
+      "Plasmid DNA",
+      "mRNA",
+      "Nanoplasmid DNA"
+    ],
+    "published_prices": [],
+    "turnaround": "48 hours for research-grade plasmid DNA maxi preps",
+    "quality_standards": [],
+    "source_page": "https://www.aldevron.com/custom-manufacturing/rna",
+    "labweave_page": "https://labweave.co/labs/commercial/genes-plasmids-mrna#aldevron",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "altis-biosystems",
     "lab": "Altis Biosystems",
     "website": "altisbiosystems.com",
@@ -554,6 +577,29 @@
     "last_verified": "2026-12-24"
   },
   {
+    "id": "atum",
+    "lab": "ATUM",
+    "website": "atum.bio",
+    "location": "Newark, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Genes, plasmids and mRNA"
+    ],
+    "runs": [
+      "Gene synthesis",
+      "Clonal DNA",
+      "Gene optimization"
+    ],
+    "published_prices": [],
+    "turnaround": "as little as 5 days",
+    "quality_standards": [],
+    "source_page": "https://www.atum.bio/",
+    "labweave_page": "https://labweave.co/labs/commercial/genes-plasmids-mrna#atum",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "axxam",
     "lab": "Axxam",
     "website": "axxam.com",
@@ -613,6 +659,34 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "bestgene",
+    "lab": "BestGene",
+    "website": "thebestgene.com",
+    "location": "Chino Hills, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Animal studies"
+    ],
+    "runs": [
+      "Fruit fly embryo injection",
+      "Fly lines with a new gene at a chosen or random spot",
+      "CRISPR changes in flies",
+      "Screening and balancing crosses"
+    ],
+    "published_prices": [
+      "Fly line, gene at a chosen spot (PhiC31), balanced $346 per construct",
+      "Fly line, CRISPR change, balanced $376 per construct",
+      "Fly line, gene at a random spot (P-element), balanced $430 per construct"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.thebestgene.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#bestgene",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "biaffin",
     "lab": "Biaffin",
     "website": "biaffin.com",
@@ -640,6 +714,38 @@
     "source_page": "https://www.biaffin.com/services/biacore-spr-services/",
     "labweave_page": "https://labweave.co/labs/commercial/structure-binding#biaffin",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bio-basic",
+    "lab": "Bio Basic",
+    "website": "biobasic.com",
+    "location": "Markham, ON, Canada",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Genes, plasmids and mRNA"
+    ],
+    "runs": [
+      "Gene synthesis",
+      "Gene fragments",
+      "Gene cloning",
+      "Codon optimization",
+      "DNA preps"
+    ],
+    "published_prices": [
+      "Gene up to 500 base pairs $99 per gene",
+      "Gene, 500 to 3,000 base pairs $0.18 per base pair and up",
+      "Gene, 3,000 to 6,000 base pairs $0.23 per base pair and up",
+      "Gene, 6,000 to 10,000 base pairs $0.25 per base pair and up"
+    ],
+    "turnaround": "15 to 20 days for 500 bp to 3 kb genes",
+    "quality_standards": [
+      "ISO 13485"
+    ],
+    "source_page": "https://www.biobasic.com/gene-synthesis/",
+    "labweave_page": "https://labweave.co/labs/commercial/genes-plasmids-mrna#bio-basic",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "biobide",
@@ -726,6 +832,76 @@
     "source_page": "https://biognosys.com/services/",
     "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#biognosys",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bioivt",
+    "lab": "BioIVT",
+    "website": "bioivt.com",
+    "location": "Woodbury, NY, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Human tissue and body fluids",
+      "Blood products",
+      "Matched sets of samples from one donor",
+      "Samples collected for your study"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://bioivt.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#bioivt",
+    "last_verified": "2026-12-25"
+  },
+  {
+    "id": "biomatik",
+    "lab": "Biomatik",
+    "website": "biomatik.com",
+    "location": "Kitchener, ON, Canada",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Genes, plasmids and mRNA"
+    ],
+    "runs": [
+      "Custom gene synthesis",
+      "Plasmid containing the gene"
+    ],
+    "published_prices": [],
+    "turnaround": "2 to 3 weeks",
+    "quality_standards": [],
+    "source_page": "https://www.biomatik.com/pages/gene-synthesis",
+    "labweave_page": "https://labweave.co/labs/commercial/genes-plasmids-mrna#biomatik",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "biomex",
+    "lab": "BIOMEX",
+    "website": "biomex.de",
+    "location": "Heidelberg, Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "PBMC samples",
+      "FFPE blocks",
+      "Plasma from people with a disease",
+      "Leftover hospital lab samples"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.biomex.de/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#biomex",
+    "last_verified": "2026-12-25"
   },
   {
     "id": "bioneer",
@@ -898,6 +1074,30 @@
     "source_page": "https://c-tric.com/single-cell-multiomics/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#c-tric",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "cambridge-bioscience",
+    "lab": "Cambridge Bioscience",
+    "website": "bioscience.co.uk",
+    "location": "Bar Hill, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Fresh and frozen human serum",
+      "Human plasma",
+      "Human whole blood",
+      "Samples for cancer research"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.bioscience.co.uk/products/human-serum",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#cambridge-bioscience",
+    "last_verified": "2026-12-25"
   },
   {
     "id": "cantata-bio",
@@ -1099,6 +1299,33 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "chempep",
+    "lab": "ChemPep",
+    "website": "chempep.com",
+    "location": "Wellington, FL, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Custom peptide synthesis",
+      "Modified peptides",
+      "Peptides from milligrams to kilograms"
+    ],
+    "published_prices": [
+      "Peptide, over 95% pure, 5 mg $35.17 per amino acid",
+      "Peptide, over 95% pure, 20 mg $43.26 per amino acid",
+      "Peptide, not purified, 5 mg $11.76 per amino acid"
+    ],
+    "turnaround": "About 3 to 4 weeks",
+    "quality_standards": [],
+    "source_page": "https://chempep.com/custom-peptide-synthesis/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#chempep",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "chipfoundry",
     "lab": "ChipFoundry",
     "website": "chipfoundry.io",
@@ -1186,6 +1413,29 @@
     "source_page": "https://covalent.com/materials-testing/",
     "labweave_page": "https://labweave.co/labs/commercial/materials-testing#covalent-metrology",
     "last_verified": "2026-12-24"
+  },
+  {
+    "id": "creative-bioarray",
+    "lab": "Creative Bioarray",
+    "website": "creative-bioarray.com",
+    "location": "Shirley, NY, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "FFPE tissue blocks",
+      "Normal, tumor and diseased human tissue",
+      "Tissue microarrays"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.creative-bioarray.com/products/tissue-blocks-list-19.htm",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#creative-bioarray",
+    "last_verified": "2026-12-25"
   },
   {
     "id": "csem",
@@ -1283,14 +1533,16 @@
     "owner_source": [],
     "services": [
       "Sequencing",
-      "Proteomics and metabolomics"
+      "Proteomics and metabolomics",
+      "Human tissue and blood samples"
     ],
     "runs": [
       "Whole genome sequencing",
       "RNA sequencing from ultra-low input",
       "Exome and targeted sequencing",
       "Single-cell sequencing",
-      "Plasma and global proteomics"
+      "FFPE and dissociated tumor tissue",
+      "PBMCs, bone marrow and leukopaks"
     ],
     "published_prices": [],
     "turnaround": "",
@@ -1300,7 +1552,7 @@
     ],
     "source_page": "https://dls.com/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#discovery-life-sciences",
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-25"
   },
   {
     "id": "domainex",
@@ -1388,6 +1640,28 @@
     "source_page": "https://www.editco.bio/immortalized-crispr-cell-line-development",
     "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#editco-bio",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "elegen",
+    "lab": "Elegen",
+    "website": "elegenbio.com",
+    "location": "Menlo Park, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Genes, plasmids and mRNA"
+    ],
+    "runs": [
+      "Linear DNA",
+      "IVT-ready DNA templates"
+    ],
+    "published_prices": [],
+    "turnaround": "6 to 8 business days",
+    "quality_standards": [],
+    "source_page": "https://elegenbio.com/products/enfinia-linear-dna/",
+    "labweave_page": "https://labweave.co/labs/commercial/genes-plasmids-mrna#elegen",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "element-materials-technology",
@@ -1535,19 +1809,26 @@
       "https://en.wikipedia.org/wiki/Eurofins_Scientific"
     ],
     "services": [
-      "Sequencing"
+      "Sequencing",
+      "Genes, plasmids and mRNA"
     ],
     "runs": [
       "Sanger sequencing",
       "Nanopore whole plasmid sequencing",
       "GLP confirmatory Sanger sequencing",
       "GMP sequencing",
-      "Fragment analysis",
-      "Amplicon sequencing"
+      "Gene synthesis",
+      "Plasmid preparation, mini to giga",
+      "Custom mRNA"
     ],
     "published_prices": [
       "Nanopore sequencing (starting price) $15 per sample",
-      "Fragment analysis, Ready2Load tube $5.30 per sample"
+      "Fragment analysis, Ready2Load tube $5.30 per sample",
+      "Plasmid prep, midi, 100 to 300 micrograms $100 per prep",
+      "Plasmid prep, maxi, 300 micrograms to 1 mg $150 per prep",
+      "Plasmid prep, giga, 3 to 10 mg $475 per prep",
+      "Custom mRNA, 100 micrograms $825 per batch",
+      "Custom mRNA, 200 micrograms $1,175 per batch"
     ],
     "turnaround": "",
     "quality_standards": [
@@ -1556,7 +1837,7 @@
     ],
     "source_page": "https://eurofinsgenomics.com/en/contact/contact/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#eurofins-genomics",
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "id": "evitria",
@@ -1986,7 +2267,8 @@
       "https://investors.azenta.com/2026-10-30-Azenta-Announces-Strategic-Investments-to-Advance-the-Next-Generation-of-GENEWIZ-Gene-Synthesis-Capabilities"
     ],
     "services": [
-      "Sequencing"
+      "Sequencing",
+      "Genes, plasmids and mRNA"
     ],
     "runs": [
       "Next-generation sequencing",
@@ -2006,7 +2288,7 @@
     ],
     "source_page": "https://www.genewiz.com/en-gb/public/company/about-us",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#azenta",
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "id": "genomescan",
@@ -2285,13 +2567,36 @@
       "Digital slide archiving and image analysis"
     ],
     "published_prices": [],
-    "turnaround": "10 day turnaround for immunostaining",
+    "turnaround": "10 days for its panel of up to six markers",
     "quality_standards": [
       "GLP"
     ],
     "source_page": "https://home.histowiz.com/histology/",
     "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#histowiz",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "htcr-services",
+    "lab": "HTCR-Services",
+    "website": "htcr-services.com",
+    "location": "Planegg, Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Human tissue, fresh or preserved",
+      "Body fluids from the same donor",
+      "Isolated human cells"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.htcr-services.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#htcr-services",
+    "last_verified": "2026-12-25"
   },
   {
     "id": "hmt",
@@ -2512,6 +2817,31 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "innovative-research",
+    "lab": "Innovative Research",
+    "website": "innov-research.com",
+    "location": "Novi, MI, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Human plasma",
+      "Human serum",
+      "Human whole blood and blood cells"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001"
+    ],
+    "source_page": "https://www.innov-research.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#innovative-research",
+    "last_verified": "2026-12-25"
+  },
+  {
     "id": "inotiv",
     "lab": "Inotiv",
     "website": "inotiv.com",
@@ -2629,6 +2959,30 @@
     "source_page": "https://iqproteomics.com/facilities/",
     "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#iq-proteomics",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "ispecimen",
+    "lab": "iSpecimen",
+    "website": "ispecimen.com",
+    "location": "Woburn, MA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Whole blood",
+      "Serum and plasma",
+      "Tissue: fresh, frozen and FFPE",
+      "Stem and immune cells"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.ispecimen.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#ispecimen",
+    "last_verified": "2026-12-25"
   },
   {
     "id": "jordi-labs",
@@ -2819,6 +3173,35 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "lifetein",
+    "lab": "LifeTein",
+    "website": "lifetein.com",
+    "location": "Somerset, NJ, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Custom peptide synthesis",
+      "Modified and labeled peptides",
+      "Cyclic and stapled peptides",
+      "Peptides attached to a carrier protein",
+      "Rush peptides"
+    ],
+    "published_prices": [
+      "Peptide, over 95% pure, 1 to 4 mg $11.56 per amino acid",
+      "Peptide, over 95% pure, 15 to 20 mg $20.40 per amino acid",
+      "Peptide, not purified, 1 to 4 mg $3.20 per amino acid"
+    ],
+    "turnaround": "2 to 3 weeks for purified peptides",
+    "quality_standards": [],
+    "source_page": "https://lifetein.com/peptide-synthesis-price.html",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#lifetein",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "lionix-international",
     "lab": "LioniX International",
     "website": "lionix-international.com",
@@ -2871,6 +3254,30 @@
     "source_page": "https://www.lipotype.com/",
     "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#lipotype",
     "last_verified": "2026-12-24"
+  },
+  {
+    "id": "logical-biological",
+    "lab": "Logical Biological",
+    "website": "logicalbiological.com",
+    "location": "Sandwich, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Serum and plasma of many diseases",
+      "Matched sets of samples",
+      "Stool and urine",
+      "Samples collected for your study"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://logicalbiological.com/human-biospecimens/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#logical-biological",
+    "last_verified": "2026-12-25"
   },
   {
     "id": "lorad-chemical",
@@ -2931,6 +3338,30 @@
     "source_page": "https://www.lovelacebiomedical.org/about-us/",
     "labweave_page": "https://labweave.co/labs/commercial/animal-studies#lovelace-biomedical",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lubioscience",
+    "lab": "LubioScience",
+    "website": "lubio.ch",
+    "location": "Zürich, Switzerland",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Fresh and frozen human plasma",
+      "Human serum",
+      "Frozen tissue blocks",
+      "Snap-frozen normal and diseased tissue"
+    ],
+    "published_prices": [],
+    "turnaround": "24-hour delivery for stocked items",
+    "quality_standards": [],
+    "source_page": "https://www.lubio.ch/applications/blood-products",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#lubioscience",
+    "last_verified": "2026-12-25"
   },
   {
     "id": "lucideon",
@@ -3006,14 +3437,16 @@
       "Semiconductor and thin film analysis",
       "Elemental and surface analysis",
       "Food contact and medical device testing",
-      "Construction material testing"
+      "Construction material testing",
+      "Biobased carbon content"
     ],
     "published_prices": [
       "Tensile test of rigid plastics €210 per sample",
       "FTIR identification €170 per sample",
       "DSC thermal analysis €267 per sample",
       "CHNOS elemental analysis €175 per sample",
-      "Hardness of plastics €135 per sample"
+      "Hardness of plastics €135 per sample",
+      "Biobased carbon content, ASTM D6866 €407 per sample"
     ],
     "turnaround": "",
     "quality_standards": [
@@ -3756,6 +4189,30 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "origene",
+    "lab": "OriGene",
+    "website": "origene.com",
+    "location": "Rockville, MD, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Human cancer and normal tissue",
+      "FFPE blocks and sections",
+      "Frozen sections",
+      "RNA, DNA and protein from human tissue"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.origene.com/products/tissues",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#origene",
+    "last_verified": "2026-12-25"
+  },
+  {
     "id": "ozgene",
     "lab": "Ozgene",
     "website": "ozgene.com",
@@ -3902,6 +4359,29 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "plasmidfactory",
+    "lab": "PlasmidFactory",
+    "website": "plasmidfactory.com",
+    "location": "Bielefeld, Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Genes, plasmids and mRNA"
+    ],
+    "runs": [
+      "Plasmid DNA",
+      "Minicircle DNA",
+      "Linearised plasmid DNA"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.plasmidfactory.com/products/custom-dna/plasmid-dna/",
+    "labweave_page": "https://labweave.co/labs/commercial/genes-plasmids-mrna#plasmidfactory",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "plasmidsaurus",
     "lab": "Plasmidsaurus",
     "website": "plasmidsaurus.com",
@@ -3923,13 +4403,15 @@
     "published_prices": [
       "RNA-seq with analysis $50 academic, $80 industry per sample",
       "Whole-plasmid sequencing under 25 kb $15 per purified sample",
-      "Shotgun microbiome sequencing from $90 per sample"
+      "Shotgun microbiome sequencing from $90 per sample",
+      "Whole-plasmid sequencing, 25 to 125 kb $30 per plasmid",
+      "Whole-plasmid sequencing from a colony $20 per plasmid"
     ],
     "turnaround": "RNA-seq results in 3 days",
     "quality_standards": [],
     "source_page": "https://plasmidsaurus.com/plasmids",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#plasmidsaurus",
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "id": "poochon",
@@ -3985,6 +4467,30 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "precision-for-medicine",
+    "lab": "Precision for Medicine",
+    "website": "precisionformedicine.com",
+    "location": "Frederick, MD, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Samples from stock with patient data",
+      "Tissue and blood for cancer and immune disease",
+      "Bone marrow cells",
+      "Samples collected for your study"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.precisionformedicine.com/biospecimens",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#precision-for-medicine",
+    "last_verified": "2026-12-25"
+  },
+  {
     "id": "proimmune",
     "lab": "ProImmune",
     "website": "proimmune.com",
@@ -4012,6 +4518,58 @@
     "source_page": "https://www.proimmune.com/immunocytometry-assay-service",
     "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#proimmune",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "promab",
+    "lab": "ProMab Biotechnologies",
+    "website": "promab.com",
+    "location": "Richmond, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Mouse monoclonal antibodies, from immunization to frozen cells",
+      "Peptide made and attached to a carrier",
+      "Screening on blots, cells and tissue",
+      "Hybridoma adaptation to serum-free medium"
+    ],
+    "published_prices": [
+      "Mouse monoclonal antibody, 2 cell lines $6,995 per project",
+      "Peptide made and attached to a carrier $1000 per peptide",
+      "A third cell line $500 per cell line"
+    ],
+    "turnaround": "14 weeks for a mouse monoclonal antibody",
+    "quality_standards": [],
+    "source_page": "https://www.promab.com/mouse-monoclonal-antibodies",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#promab",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "proteogenex",
+    "lab": "ProteoGenex",
+    "website": "proteogenex.com",
+    "location": "Inglewood, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Fresh frozen tissue",
+      "FFPE tissue",
+      "Tissue microarrays",
+      "Whole blood, serum and plasma"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.proteogenex.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#proteogenex",
+    "last_verified": "2026-12-25"
   },
   {
     "id": "proteogenix",
@@ -4154,7 +4712,8 @@
       "https://www.digitaltoday.co.kr/aigongsi/4873/major-shareholder-macrogen-somagen-stock-sale"
     ],
     "services": [
-      "Sequencing"
+      "Sequencing",
+      "Histology and spatial"
     ],
     "runs": [
       "Whole genome sequencing",
@@ -4162,7 +4721,8 @@
       "Long-read sequencing",
       "Sanger sequencing",
       "Amplicon sequencing",
-      "mRNA sequencing"
+      "mRNA sequencing",
+      "Visium HD and Xenium spatial transcriptomics"
     ],
     "published_prices": [
       "10x Genomics Atera whole transcriptome analysis $16,000 per slide"
@@ -4212,7 +4772,8 @@
       "https://www.quintarabio.com/"
     ],
     "services": [
-      "Sequencing"
+      "Sequencing",
+      "Genes, plasmids and mRNA"
     ],
     "runs": [
       "Sanger sequencing",
@@ -4220,14 +4781,15 @@
       "Whole genome sequencing",
       "Amplicon sequencing",
       "Bulk RNA-seq",
-      "Single-cell sequencing"
+      "Plasmid preparation",
+      "Custom mRNA in lipid nanoparticles"
     ],
     "published_prices": [],
     "turnaround": "2-week turnaround for plasmid prep and mRNA-LNP",
     "quality_standards": [],
     "source_page": "https://www.quintarabio.com/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#quintara",
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "id": "rapid-novor",
@@ -4320,6 +4882,31 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "research-blood-components",
+    "lab": "Research Blood Components",
+    "website": "researchbloodcomponents.com",
+    "location": "Watertown, MA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Whole blood",
+      "Buffy coat",
+      "Platelets",
+      "Red blood cells",
+      "Plasma"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.researchbloodcomponents.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#research-blood-components",
+    "last_verified": "2026-12-25"
+  },
+  {
     "id": "revierlabor",
     "lab": "revierlabor GmbH",
     "website": "revierlabor.de",
@@ -4351,6 +4938,29 @@
     ],
     "source_page": "https://www.revierlabor.de/firmenprofil/auftragsanalytik/",
     "labweave_page": "https://labweave.co/labs/commercial/materials-testing#revierlabor",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "ribopro",
+    "lab": "RiboPro",
+    "website": "ribopro.eu",
+    "location": "Oss, Netherlands",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Genes, plasmids and mRNA"
+    ],
+    "runs": [
+      "Custom mRNA",
+      "Off-the-shelf reporter mRNA",
+      "LNP formulation"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.ribopro.eu/custom-mrna",
+    "labweave_page": "https://labweave.co/labs/commercial/genes-plasmids-mrna#ribopro",
     "last_verified": "2026-12-24"
   },
   {
@@ -4605,7 +5215,9 @@
       "Messenger RNA-seq, 25 million reads $164 per sample",
       "16S V3/V4 sequencing, 20 thousand reads $43 per sample",
       "Illumina genome sequencing, 1 Gbp $109 per sample",
-      "Nanopore sequencing, 600 Mbp $175 per sample"
+      "Nanopore sequencing, 600 Mbp $175 per sample",
+      "DNA extraction, added to sequencing $15 per sample",
+      "RNA extraction, added to RNA-seq $50 per sample"
     ],
     "turnaround": "14 business days",
     "quality_standards": [],
@@ -4643,6 +5255,57 @@
     "source_page": "https://www.seqmatic.com/services/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#seqmatic",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "seracare",
+    "lab": "SeraCare",
+    "website": "seracare.com",
+    "location": "Milford, MA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Human serum from healthy donors",
+      "Human plasma",
+      "Blood, plasma, urine and sputum collected for your study"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 13485"
+    ],
+    "source_page": "https://www.seracare.com/Plasma---Serum-Diluents---Derivatives-Human-Plasma---Serum",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#seracare",
+    "last_verified": "2026-12-25"
+  },
+  {
+    "id": "sgs-beta",
+    "lab": "SGS Beta",
+    "website": "radiocarbon.com",
+    "location": "Miami, FL, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "Radiocarbon dating of wood, charcoal, bone, shell and sediment",
+      "Biobased carbon content (ASTM D6866)",
+      "Stable isotope analysis",
+      "Uranium-thorium dating"
+    ],
+    "published_prices": [],
+    "turnaround": "Radiocarbon results in 3 to 14 business days",
+    "quality_standards": [
+      "ISO/IEC 17025"
+    ],
+    "source_page": "https://www.radiocarbon.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#sgs-beta",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "sgs-polymer-solutions",
@@ -4847,6 +5510,30 @@
     "last_verified": "2026-12-24"
   },
   {
+    "id": "stemcell-technologies",
+    "lab": "STEMCELL Technologies",
+    "website": "stemcell.com",
+    "location": "Vancouver, BC, Canada",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Frozen human primary cells with donor data",
+      "Blood products from healthy and diseased donors"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 13485"
+    ],
+    "source_page": "https://www.stemcell.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#stemcell-technologies",
+    "last_verified": "2026-12-25"
+  },
+  {
     "id": "syagrus-systems",
     "lab": "Syagrus Systems",
     "website": "syagrussystems.com",
@@ -4870,6 +5557,33 @@
     ],
     "source_page": "https://www.syagrussystems.com",
     "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#syagrus-systems",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "syd-labs",
+    "lab": "Syd Labs",
+    "website": "sydlabs.com",
+    "location": "Natick, MA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Antibody sequencing from hybridoma cells",
+      "Antibody cloning",
+      "Recombinant antibody production",
+      "Antibody humanization"
+    ],
+    "published_prices": [
+      "Full antibody sequence from hybridoma cells $800 per antibody",
+      "Full antibody sequence, bulk order $150 per antibody"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.sydlabs.com/antibody-sequencing-hybridoma-sequencing-p46.htm",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#syd-labs",
     "last_verified": "2026-12-24"
   },
   {
@@ -4963,6 +5677,39 @@
     "source_page": "https://synapcell.com/",
     "labweave_page": "https://labweave.co/labs/commercial/animal-studies#synapcell",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "synbio-technologies",
+    "lab": "Synbio Technologies",
+    "website": "synbio-tech.com",
+    "location": "Monmouth Junction, NJ, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Sequencing",
+      "Genes, plasmids and mRNA",
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Antibody sequencing from hybridoma cells",
+      "Heavy and light chain variable regions",
+      "Full-length antibody sequences",
+      "Gene synthesis",
+      "Oligos and primers",
+      "Custom mRNA"
+    ],
+    "published_prices": [
+      "Hybridoma antibody sequencing $700 per hybridoma",
+      "Hybridoma antibody sequencing, mixed cells $2,000 per project",
+      "Gene, 251 to 1,500 base pairs $0.20 per base pair",
+      "Gene, 1,501 to 3,000 base pairs $0.21 per base pair"
+    ],
+    "turnaround": "5 business days for a standard hybridoma",
+    "quality_standards": [],
+    "source_page": "https://synbio-tech.com/hybridoma-cells-antibody-sequencing",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#synbio-technologies",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "test-metals",
@@ -5141,6 +5888,32 @@
     "last_verified": "2026-12-22"
   },
   {
+    "id": "trilink-biotechnologies",
+    "lab": "TriLink BioTechnologies",
+    "website": "trilinkbiotech.com",
+    "location": "San Diego, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Genes, plasmids and mRNA"
+    ],
+    "runs": [
+      "Custom mRNA",
+      "Ready-made mRNA",
+      "Custom oligos and guide RNA",
+      "mRNA for clinical trials (GMP)"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001"
+    ],
+    "source_page": "https://www.trilinkbiotech.com/custom-mrna-synthesis",
+    "labweave_page": "https://labweave.co/labs/commercial/genes-plasmids-mrna#trilink-biotechnologies",
+    "last_verified": "2026-12-24"
+  },
+  {
     "id": "truly-labs",
     "lab": "Truly Labs",
     "website": "trulytranslational.com",
@@ -5180,6 +5953,7 @@
       "https://investors.twistbioscience.com/news-releases/news-release-details/twist-bioscience-corporation-announces-inducement-grants-11"
     ],
     "services": [
+      "Genes, plasmids and mRNA",
       "Antibodies and proteins",
       "Structure and binding"
     ],
@@ -5188,17 +5962,21 @@
       "VHH, scFv, Fab and bispecific formats",
       "SPR and BLI binding kinetics",
       "Epitope binning",
-      "Developability and thermostability panels"
+      "Developability and thermostability panels",
+      "Gene fragments",
+      "Genes in a plasmid"
     ],
     "published_prices": [
+      "Gene fragment, 500 to 1,800 base pairs 7 cents per base pair",
+      "Gene in a plasmid, 500 to 1,800 base pairs 9 cents per base pair, plus $35 for the plasmid",
       "Antibodies and proteins (HEK293 or CHO) $127 per antibody",
       "Antibodies and proteins (cell-free) $88 per antibody"
     ],
-    "turnaround": "5 business days for cell-free antibodies",
+    "turnaround": "2 to 4 working days for a gene fragment",
     "quality_standards": [],
     "source_page": "https://www.twistbioscience.com/products/antibody-discovery/high-throughput-antibody-production",
-    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#twist-bioscience",
-    "last_verified": "2026-12-22"
+    "labweave_page": "https://labweave.co/labs/commercial/genes-plasmids-mrna#twist-bioscience",
+    "last_verified": "2026-12-24"
   },
   {
     "id": "ufluidix",
@@ -5224,6 +6002,43 @@
     "quality_standards": [],
     "source_page": "https://www.ufluidix.com/services/",
     "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#ufluidix",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "vectorbuilder",
+    "lab": "VectorBuilder",
+    "website": "en.vectorbuilder.com",
+    "location": "Chicago, IL, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Cell line engineering",
+      "Genes, plasmids and mRNA"
+    ],
+    "runs": [
+      "AAV packaging, crude to ultra-purified",
+      "Lentivirus packaging",
+      "Plasmid preparation for the virus",
+      "Stable cell lines: gene knock-in, knockout and point mutation",
+      "Plasmid preparation, mini to giga",
+      "Custom mRNA, also in lipid nanoparticles"
+    ],
+    "published_prices": [
+      "AAV, not purified, 250 microliters $449 per virus",
+      "AAV, ultra-purified, 100 microliters $1,399 per virus",
+      "AAV, ultra-purified, 1 milliliter $3,099 per virus",
+      "Lentivirus, 100 microliters $269 per virus",
+      "Lentivirus, ultra-purified, 1 milliliter $1,699 per virus",
+      "Plasmid prep, midi, over 100 micrograms $99 per prep",
+      "Plasmid prep, maxi, over 300 micrograms $149 per prep",
+      "Plasmid prep, mega, over 1 mg $249 per prep",
+      "Plasmid prep, giga, over 10 mg $799 per prep"
+    ],
+    "turnaround": "6 to 12 days for a virus that is not purified",
+    "quality_standards": [],
+    "source_page": "https://en.vectorbuilder.com/products-services/service/aav-packaging.html",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#vectorbuilder",
     "last_verified": "2026-12-24"
   },
   {
@@ -5345,6 +6160,32 @@
     ],
     "source_page": "https://www.werkstoff-service.de/materialtestcenter/",
     "labweave_page": "https://labweave.co/labs/commercial/materials-testing#werkstoff-service",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "id": "wafer-space",
+    "lab": "wafer.space",
+    "website": "wafer.space",
+    "location": "Singapore, Singapore",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Nanofabrication and thin films"
+    ],
+    "runs": [
+      "Multi-project wafer runs at 180 nm",
+      "1,000 bare chips per slot",
+      "Chips bonded onto small boards"
+    ],
+    "published_prices": [
+      "1,000 chips of 1.94 x 2.53 mm, quarter slot $3,000 per 1,000 chips",
+      "1,000 chips of 3.93 x 5.12 mm, full slot $8,000 per 1,000 chips"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://wafer.space/technology/",
+    "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#wafer-space",
     "last_verified": "2026-12-24"
   },
   {
@@ -5519,6 +6360,28 @@
     "source_page": "https://www.zeclinics.com/about-us/",
     "labweave_page": "https://labweave.co/labs/commercial/animal-studies#zeclinics",
     "last_verified": "2026-12-22"
+  },
+  {
+    "id": "zen-bio",
+    "lab": "ZenBio",
+    "website": "zen-bio.com",
+    "location": "Durham, NC, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Human blood components",
+      "Human serum"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.zen-bio.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#zen-bio",
+    "last_verified": "2026-12-25"
   },
   {
     "id": "zyagen",
