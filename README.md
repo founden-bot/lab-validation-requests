@@ -379,3 +379,11 @@ This DOI always resolves to the newest archived version; each version on Zenodo 
 ## License
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quoted sentences are short excerpts from open-access papers, each attributed to its authors and linked to its DOI; the papers keep their own licenses.
+
+## AI Experiment Validation Planner & Python/R CLI
+
+Turn an AI prediction or computational biology finding into an ordered wet-lab validation plan matched to 226 US and European commercial CROs and university core facilities with published indicative prices, typical turnarounds, and quote links:
+
+- Interactive web planner (free, no account): https://labweave.co/labs/plan
+- Python CLI, R client, Google Colab notebook & keyless MCP server (MIT): https://github.com/founden-bot/labweave-mcp
+- Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans for saved plans, Word/Excel grant exports, and read-only lab share links: https://labweave.co/pricing#plans
