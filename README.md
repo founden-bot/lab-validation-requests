@@ -390,3 +390,6 @@ Turn an AI prediction or computational biology finding into an ordered wet-lab v
 - Interactive web planner (free, no account): https://labweave.co/labs/plan
 - Python CLI, R client, Google Colab notebook & keyless MCP server (MIT): https://github.com/founden-bot/labweave-mcp
 - Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans for saved plans, Word/Excel grant exports, and read-only lab share links: https://labweave.co/pricing#plans
+
+- **Q1 2027 306-CRO Directory (Figshare DataCite DOI, CC BY 4.0):** https://doi.org/10.6084/m9.figshare.35496832.v1 ([public dataset](https://figshare.com/articles/dataset/Untitled_Item/35496832))
+- **Q1 2027 306-CRO Transparency Benchmark Article (DEV.to):** https://dev.to/labweave/q1-2027-commercial-biotech-cro-directory-pricing-indications-turnaround-times-and-glpgmpiso-4il2
