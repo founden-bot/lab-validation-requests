@@ -11,7 +11,7 @@
     "rate_period": "",
     "rate_page": "https://www.mssr.ucla.edu/costsandservices/",
     "labweave_page": "https://labweave.co/labs/ucla-mssr",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "ucla-mssr",
@@ -25,7 +25,7 @@
     "rate_period": "",
     "rate_page": "https://www.mssr.ucla.edu/costsandservices/",
     "labweave_page": "https://labweave.co/labs/ucla-mssr",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "ucla-mssr",
@@ -39,7 +39,7 @@
     "rate_period": "",
     "rate_page": "https://www.mssr.ucla.edu/costsandservices/",
     "labweave_page": "https://labweave.co/labs/ucla-mssr",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "ucla-mssr",
@@ -53,7 +53,7 @@
     "rate_period": "",
     "rate_page": "https://www.mssr.ucla.edu/costsandservices/",
     "labweave_page": "https://labweave.co/labs/ucla-mssr",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "yale-stem-crispr",
@@ -67,7 +67,7 @@
     "rate_period": "updated July 2026",
     "rate_page": "https://research.yale.edu/cores/genome-editing-using-crisprcas9-technique",
     "labweave_page": "https://labweave.co/labs/yale-stem-crispr",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "yale-stem-crispr",
@@ -81,7 +81,7 @@
     "rate_period": "updated July 2026",
     "rate_page": "https://research.yale.edu/cores/genome-editing-using-crisprcas9-technique",
     "labweave_page": "https://labweave.co/labs/yale-stem-crispr",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "yale-stem-crispr",
@@ -95,7 +95,7 @@
     "rate_period": "updated July 2026",
     "rate_page": "https://research.yale.edu/cores/genome-editing-using-crisprcas9-technique",
     "labweave_page": "https://labweave.co/labs/yale-stem-crispr",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "unmc-tissue",
@@ -109,7 +109,7 @@
     "rate_period": "effective 1 July 2026 (FY27)",
     "rate_page": "https://www.unmc.edu/pathology/_documents/tsf_fee_schedule_fy27v2.pdf",
     "labweave_page": "https://labweave.co/labs/unmc-tissue",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "unmc-tissue",
@@ -123,7 +123,7 @@
     "rate_period": "effective 1 July 2026 (FY27)",
     "rate_page": "https://www.unmc.edu/pathology/_documents/tsf_fee_schedule_fy27v2.pdf",
     "labweave_page": "https://labweave.co/labs/unmc-tissue",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "unmc-tissue",
@@ -137,7 +137,7 @@
     "rate_period": "effective 1 July 2026 (FY27)",
     "rate_page": "https://www.unmc.edu/pathology/_documents/tsf_fee_schedule_fy27v2.pdf",
     "labweave_page": "https://labweave.co/labs/unmc-tissue",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "unmc-tissue",
@@ -151,63 +151,7 @@
     "rate_period": "effective 1 July 2026 (FY27)",
     "rate_page": "https://www.unmc.edu/pathology/_documents/tsf_fee_schedule_fy27v2.pdf",
     "labweave_page": "https://labweave.co/labs/unmc-tissue",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "utsw-histo-pathology-core",
-    "core": "Histo Pathology Core",
-    "institution": "UT Southwestern Medical Center",
-    "experiment_type": "Histology & IHC",
-    "service": "Automated paraffin processing & embedding",
-    "unit": "each",
-    "price_other_universities_usd": 20,
-    "price_companies_usd": 30,
-    "rate_period": "",
-    "rate_page": "https://www.utsouthwestern.edu/research/core-facilities/pricing/",
-    "labweave_page": "https://labweave.co/labs/utsw-histo-pathology-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "utsw-histo-pathology-core",
-    "core": "Histo Pathology Core",
-    "institution": "UT Southwestern Medical Center",
-    "experiment_type": "Histology & IHC",
-    "service": "Paraffin section & routine stain (H&E)",
-    "unit": "each",
-    "price_other_universities_usd": 15,
-    "price_companies_usd": 22.5,
-    "rate_period": "",
-    "rate_page": "https://www.utsouthwestern.edu/research/core-facilities/pricing/",
-    "labweave_page": "https://labweave.co/labs/utsw-histo-pathology-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "utsw-histo-pathology-core",
-    "core": "Histo Pathology Core",
-    "institution": "UT Southwestern Medical Center",
-    "experiment_type": "Histology & IHC",
-    "service": "Paraffin section & immunofluorescence/IHC",
-    "unit": "each",
-    "price_other_universities_usd": 106,
-    "price_companies_usd": 159,
-    "rate_period": "",
-    "rate_page": "https://www.utsouthwestern.edu/research/core-facilities/pricing/",
-    "labweave_page": "https://labweave.co/labs/utsw-histo-pathology-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "utsw-histo-pathology-core",
-    "core": "Histo Pathology Core",
-    "institution": "UT Southwestern Medical Center",
-    "experiment_type": "Histology & IHC",
-    "service": "Tissue microarray build, low density (under 51 cores)",
-    "unit": "each",
-    "price_other_universities_usd": 800,
-    "price_companies_usd": 1200,
-    "rate_period": "",
-    "rate_page": "https://www.utsouthwestern.edu/research/core-facilities/pricing/",
-    "labweave_page": "https://labweave.co/labs/utsw-histo-pathology-core",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "emory-winship-cancer-tissue-pathology",
@@ -221,7 +165,7 @@
     "rate_period": "effective 1 June 2026, revised 17 July 2026",
     "rate_page": "https://winshipcancer.emory.edu/research/shared-resources/_files/ctp-pricing-sheet.pdf",
     "labweave_page": "https://labweave.co/labs/emory-winship-cancer-tissue-pathology",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "emory-winship-cancer-tissue-pathology",
@@ -235,7 +179,7 @@
     "rate_period": "effective 1 June 2026, revised 17 July 2026",
     "rate_page": "https://winshipcancer.emory.edu/research/shared-resources/_files/ctp-pricing-sheet.pdf",
     "labweave_page": "https://labweave.co/labs/emory-winship-cancer-tissue-pathology",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "emory-winship-cancer-tissue-pathology",
@@ -249,7 +193,7 @@
     "rate_period": "effective 1 June 2026, revised 17 July 2026",
     "rate_page": "https://winshipcancer.emory.edu/research/shared-resources/_files/ctp-pricing-sheet.pdf",
     "labweave_page": "https://labweave.co/labs/emory-winship-cancer-tissue-pathology",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "emory-winship-cancer-tissue-pathology",
@@ -263,7 +207,7 @@
     "rate_period": "effective 1 June 2026, revised 17 July 2026",
     "rate_page": "https://winshipcancer.emory.edu/research/shared-resources/_files/ctp-pricing-sheet.pdf",
     "labweave_page": "https://labweave.co/labs/emory-winship-cancer-tissue-pathology",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "fredhutch-experimental-histopathology",
@@ -277,7 +221,7 @@
     "rate_period": "",
     "rate_page": "https://www.fredhutch.org/en/research/shared-resources/core-facilities/experimental-histopathology/rates-scheduling.html",
     "labweave_page": "https://labweave.co/labs/fredhutch-experimental-histopathology",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "fredhutch-experimental-histopathology",
@@ -291,7 +235,7 @@
     "rate_period": "",
     "rate_page": "https://www.fredhutch.org/en/research/shared-resources/core-facilities/experimental-histopathology/rates-scheduling.html",
     "labweave_page": "https://labweave.co/labs/fredhutch-experimental-histopathology",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "fredhutch-experimental-histopathology",
@@ -305,7 +249,7 @@
     "rate_period": "",
     "rate_page": "https://www.fredhutch.org/en/research/shared-resources/core-facilities/experimental-histopathology/rates-scheduling.html",
     "labweave_page": "https://labweave.co/labs/fredhutch-experimental-histopathology",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "fredhutch-experimental-histopathology",
@@ -319,7 +263,7 @@
     "rate_period": "",
     "rate_page": "https://www.fredhutch.org/en/research/shared-resources/core-facilities/experimental-histopathology/rates-scheduling.html",
     "labweave_page": "https://labweave.co/labs/fredhutch-experimental-histopathology",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "utdallas-imaging-histology-core",
@@ -333,7 +277,7 @@
     "rate_period": "",
     "rate_page": "https://cores.research.utdallas.edu/imaging-and-histology-core/services-and-rates/",
     "labweave_page": "https://labweave.co/labs/utdallas-imaging-histology-core",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "utdallas-imaging-histology-core",
@@ -347,7 +291,7 @@
     "rate_period": "",
     "rate_page": "https://cores.research.utdallas.edu/imaging-and-histology-core/services-and-rates/",
     "labweave_page": "https://labweave.co/labs/utdallas-imaging-histology-core",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "utdallas-imaging-histology-core",
@@ -361,63 +305,7 @@
     "rate_period": "",
     "rate_page": "https://cores.research.utdallas.edu/imaging-and-histology-core/services-and-rates/",
     "labweave_page": "https://labweave.co/labs/utdallas-imaging-histology-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "bu-spatial-biology-core",
-    "core": "BU Spatial Biology Core",
-    "institution": "Boston University",
-    "experiment_type": "Spatial & multiplex imaging",
-    "service": "Multiplex IF staining and imaging",
-    "unit": "per sample",
-    "price_other_universities_usd": 100,
-    "price_companies_usd": 109,
-    "rate_period": "",
-    "rate_page": "https://www.bumc.bu.edu/camed/research-impact/cores/spatial-biology-core",
-    "labweave_page": "https://labweave.co/labs/bu-spatial-biology-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "bu-spatial-biology-core",
-    "core": "BU Spatial Biology Core",
-    "institution": "Boston University",
-    "experiment_type": "Spatial & multiplex imaging",
-    "service": "Antibody panel staining (proteomic workflows)",
-    "unit": "per sample",
-    "price_other_universities_usd": 473,
-    "price_companies_usd": 514,
-    "rate_period": "",
-    "rate_page": "https://www.bumc.bu.edu/camed/research-impact/cores/spatial-biology-core",
-    "labweave_page": "https://labweave.co/labs/bu-spatial-biology-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "bu-spatial-biology-core",
-    "core": "BU Spatial Biology Core",
-    "institution": "Boston University",
-    "experiment_type": "Spatial & multiplex imaging",
-    "service": "Imaging mass cytometry, assisted",
-    "unit": "per hour",
-    "price_other_universities_usd": 271,
-    "price_companies_usd": 295,
-    "rate_period": "",
-    "rate_page": "https://www.bumc.bu.edu/camed/research-impact/cores/spatial-biology-core",
-    "labweave_page": "https://labweave.co/labs/bu-spatial-biology-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "bu-spatial-biology-core",
-    "core": "BU Spatial Biology Core",
-    "institution": "Boston University",
-    "experiment_type": "Spatial & multiplex imaging",
-    "service": "Visium CytAssist run, assisted",
-    "unit": "per run",
-    "price_other_universities_usd": 963,
-    "price_companies_usd": 1048,
-    "rate_period": "",
-    "rate_page": "https://www.bumc.bu.edu/camed/research-impact/cores/spatial-biology-core",
-    "labweave_page": "https://labweave.co/labs/bu-spatial-biology-core",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "emory-winship-animal-models",
@@ -431,7 +319,7 @@
     "rate_period": "effective 1 June 2026",
     "rate_page": "https://winshipcancer.emory.edu/research/shared-resources/_files/cams-services-and-pricing.pdf",
     "labweave_page": "https://labweave.co/labs/emory-winship-animal-models",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "emory-winship-animal-models",
@@ -445,7 +333,7 @@
     "rate_period": "effective 1 June 2026",
     "rate_page": "https://winshipcancer.emory.edu/research/shared-resources/_files/cams-services-and-pricing.pdf",
     "labweave_page": "https://labweave.co/labs/emory-winship-animal-models",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "emory-winship-animal-models",
@@ -459,7 +347,7 @@
     "rate_period": "effective 1 June 2026",
     "rate_page": "https://winshipcancer.emory.edu/research/shared-resources/_files/cams-services-and-pricing.pdf",
     "labweave_page": "https://labweave.co/labs/emory-winship-animal-models",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "emory-winship-animal-models",
@@ -473,7 +361,7 @@
     "rate_period": "effective 1 June 2026",
     "rate_page": "https://winshipcancer.emory.edu/research/shared-resources/_files/cams-services-and-pricing.pdf",
     "labweave_page": "https://labweave.co/labs/emory-winship-animal-models",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "northwestern-nuseq",
@@ -487,7 +375,7 @@
     "rate_period": "for FY27",
     "rate_page": "https://www.cgm.northwestern.edu/docs/nuseq/fy27-prices_finalusers.pdf",
     "labweave_page": "https://labweave.co/labs/northwestern-nuseq",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "northwestern-nuseq",
@@ -501,7 +389,7 @@
     "rate_period": "for FY27",
     "rate_page": "https://www.cgm.northwestern.edu/docs/nuseq/fy27-prices_finalusers.pdf",
     "labweave_page": "https://labweave.co/labs/northwestern-nuseq",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "northwestern-nuseq",
@@ -515,7 +403,7 @@
     "rate_period": "for FY27",
     "rate_page": "https://www.cgm.northwestern.edu/docs/nuseq/fy27-prices_finalusers.pdf",
     "labweave_page": "https://labweave.co/labs/northwestern-nuseq",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "northwestern-nuseq",
@@ -529,7 +417,7 @@
     "rate_period": "for FY27",
     "rate_page": "https://www.cgm.northwestern.edu/docs/nuseq/fy27-prices_finalusers.pdf",
     "labweave_page": "https://labweave.co/labs/northwestern-nuseq",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "mgh-dna-core",
@@ -543,63 +431,7 @@
     "rate_period": "for FY27, effective 1 October 2026",
     "rate_page": "https://dnacore.mgh.harvard.edu/new-cgi-bin/site/pages/sequencing_pages/seq.rates.amc.jsp",
     "labweave_page": "https://labweave.co/labs/mgh-dna-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "whitehead-proteomics",
-    "core": "Quantitative Proteomics Core",
-    "institution": "Whitehead Institute (MIT)",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "Proteomics, nanoLC-MS 60 min",
-    "unit": "per sample",
-    "price_other_universities_usd": 150,
-    "price_companies_usd": 200,
-    "rate_period": "",
-    "rate_page": "https://wi.mit.edu/core-facilities/proteomics",
-    "labweave_page": "https://labweave.co/labs/whitehead-proteomics",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "whitehead-proteomics",
-    "core": "Quantitative Proteomics Core",
-    "institution": "Whitehead Institute (MIT)",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "Proteomics, nanoLC-MS 120 min",
-    "unit": "per sample",
-    "price_other_universities_usd": 300,
-    "price_companies_usd": 400,
-    "rate_period": "",
-    "rate_page": "https://wi.mit.edu/core-facilities/proteomics",
-    "labweave_page": "https://labweave.co/labs/whitehead-proteomics",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "whitehead-proteomics",
-    "core": "Quantitative Proteomics Core",
-    "institution": "Whitehead Institute (MIT)",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "TMT labelling",
-    "unit": "per label",
-    "price_other_universities_usd": 300,
-    "price_companies_usd": 400,
-    "rate_period": "",
-    "rate_page": "https://wi.mit.edu/core-facilities/proteomics",
-    "labweave_page": "https://labweave.co/labs/whitehead-proteomics",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "whitehead-proteomics",
-    "core": "Quantitative Proteomics Core",
-    "institution": "Whitehead Institute (MIT)",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "Protein quantitation list (unlabeled)",
-    "unit": "per sample",
-    "price_other_universities_usd": 75,
-    "price_companies_usd": 100,
-    "rate_period": "",
-    "rate_page": "https://wi.mit.edu/core-facilities/proteomics",
-    "labweave_page": "https://labweave.co/labs/whitehead-proteomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "bu-proteomics-service-center",
@@ -613,7 +445,7 @@
     "rate_period": "",
     "rate_page": "https://www.bumc.bu.edu/camed/research-impact/cores/proteomics/",
     "labweave_page": "https://labweave.co/labs/bu-proteomics-service-center",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "bu-proteomics-service-center",
@@ -627,7 +459,7 @@
     "rate_period": "",
     "rate_page": "https://www.bumc.bu.edu/camed/research-impact/cores/proteomics/",
     "labweave_page": "https://labweave.co/labs/bu-proteomics-service-center",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "bu-proteomics-service-center",
@@ -641,7 +473,7 @@
     "rate_period": "",
     "rate_page": "https://www.bumc.bu.edu/camed/research-impact/cores/proteomics/",
     "labweave_page": "https://labweave.co/labs/bu-proteomics-service-center",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "sbp-proteomics",
@@ -655,7 +487,7 @@
     "rate_period": "",
     "rate_page": "https://sbpdiscovery.org/research/shared-resources/proteomics/",
     "labweave_page": "https://labweave.co/labs/sbp-proteomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "sbp-proteomics",
@@ -669,7 +501,7 @@
     "rate_period": "",
     "rate_page": "https://sbpdiscovery.org/research/shared-resources/proteomics/",
     "labweave_page": "https://labweave.co/labs/sbp-proteomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "sbp-proteomics",
@@ -683,7 +515,7 @@
     "rate_period": "",
     "rate_page": "https://sbpdiscovery.org/research/shared-resources/proteomics/",
     "labweave_page": "https://labweave.co/labs/sbp-proteomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "sbp-proteomics",
@@ -697,7 +529,7 @@
     "rate_period": "",
     "rate_page": "https://sbpdiscovery.org/research/shared-resources/proteomics/",
     "labweave_page": "https://labweave.co/labs/sbp-proteomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "scripps-metabolomics-mass-spec",
@@ -711,7 +543,7 @@
     "rate_period": "effective 1 September 2023",
     "rate_page": "https://masspec.scripps.edu/services",
     "labweave_page": "https://labweave.co/labs/scripps-metabolomics-mass-spec",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "scripps-metabolomics-mass-spec",
@@ -725,7 +557,7 @@
     "rate_period": "effective 1 September 2023",
     "rate_page": "https://masspec.scripps.edu/services",
     "labweave_page": "https://labweave.co/labs/scripps-metabolomics-mass-spec",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "scripps-metabolomics-mass-spec",
@@ -739,7 +571,7 @@
     "rate_period": "effective 1 September 2023",
     "rate_page": "https://masspec.scripps.edu/services",
     "labweave_page": "https://labweave.co/labs/scripps-metabolomics-mass-spec",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "fredhutch-translational-pathology",
@@ -753,7 +585,7 @@
     "rate_period": "",
     "rate_page": "https://www.fredhutch.org/en/research/divisions/translational-science-and-therapeutics-division/translational-pathology/rates-scheduling.html",
     "labweave_page": "https://labweave.co/labs/fredhutch-translational-pathology",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "fredhutch-translational-pathology",
@@ -767,7 +599,7 @@
     "rate_period": "",
     "rate_page": "https://www.fredhutch.org/en/research/divisions/translational-science-and-therapeutics-division/translational-pathology/rates-scheduling.html",
     "labweave_page": "https://labweave.co/labs/fredhutch-translational-pathology",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "fredhutch-translational-pathology",
@@ -781,7 +613,7 @@
     "rate_period": "",
     "rate_page": "https://www.fredhutch.org/en/research/divisions/translational-science-and-therapeutics-division/translational-pathology/rates-scheduling.html",
     "labweave_page": "https://labweave.co/labs/fredhutch-translational-pathology",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "fredhutch-translational-pathology",
@@ -795,175 +627,7 @@
     "rate_period": "",
     "rate_page": "https://www.fredhutch.org/en/research/divisions/translational-science-and-therapeutics-division/translational-pathology/rates-scheduling.html",
     "labweave_page": "https://labweave.co/labs/fredhutch-translational-pathology",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "harvard-tumor-cartography-core",
-    "core": "Tumor Cartography Core",
-    "institution": "Harvard Cancer Consortium (Mass General Brigham Cancer Institute)",
-    "experiment_type": "Histology & IHC",
-    "service": "Tier 1 chromogenic IHC stain",
-    "unit": "per slide",
-    "price_other_universities_usd": 169.92,
-    "price_companies_usd": 206.5,
-    "rate_period": "",
-    "rate_page": "https://www.hcc.harvard.edu/research-support/core-facilities/tumor-cartography-core",
-    "labweave_page": "https://labweave.co/labs/harvard-tumor-cartography-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "harvard-tumor-cartography-core",
-    "core": "Tumor Cartography Core",
-    "institution": "Harvard Cancer Consortium (Mass General Brigham Cancer Institute)",
-    "experiment_type": "Spatial & multiplex imaging",
-    "service": "Tier 2 fluorescent IHC, high-plex (4-6 Abs)",
-    "unit": "per slide",
-    "price_other_universities_usd": 324,
-    "price_companies_usd": 393.75,
-    "rate_period": "",
-    "rate_page": "https://www.hcc.harvard.edu/research-support/core-facilities/tumor-cartography-core",
-    "labweave_page": "https://labweave.co/labs/harvard-tumor-cartography-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "harvard-tumor-cartography-core",
-    "core": "Tumor Cartography Core",
-    "institution": "Harvard Cancer Consortium (Mass General Brigham Cancer Institute)",
-    "experiment_type": "Spatial & multiplex imaging",
-    "service": "Nanostring GeoMx (WTA)",
-    "unit": "per run",
-    "price_other_universities_usd": 21600,
-    "price_companies_usd": 26250,
-    "rate_period": "",
-    "rate_page": "https://www.hcc.harvard.edu/research-support/core-facilities/tumor-cartography-core",
-    "labweave_page": "https://labweave.co/labs/harvard-tumor-cartography-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "harvard-tumor-cartography-core",
-    "core": "Tumor Cartography Core",
-    "institution": "Harvard Cancer Consortium (Mass General Brigham Cancer Institute)",
-    "experiment_type": "Spatial & multiplex imaging",
-    "service": "10X Xenium",
-    "unit": "per run",
-    "price_other_universities_usd": 33840,
-    "price_companies_usd": 41125,
-    "rate_period": "",
-    "rate_page": "https://www.hcc.harvard.edu/research-support/core-facilities/tumor-cartography-core",
-    "labweave_page": "https://labweave.co/labs/harvard-tumor-cartography-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "emory-stem-cell-organoids",
-    "core": "Emory Stem Cell and Organoids Core",
-    "institution": "Emory University",
-    "experiment_type": "CRISPR cell models",
-    "service": "KO iPSC line (gene editing in human iPSC)",
-    "unit": "per line",
-    "price_other_universities_usd": 6276,
-    "price_companies_usd": "",
-    "rate_period": "effective 1 October 2026",
-    "rate_page": "https://www.cores.emory.edu/escc/services/prices.html",
-    "labweave_page": "https://labweave.co/labs/emory-stem-cell-organoids",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "emory-stem-cell-organoids",
-    "core": "Emory Stem Cell and Organoids Core",
-    "institution": "Emory University",
-    "experiment_type": "CRISPR cell models",
-    "service": "Knock-in point mutation iPSC line",
-    "unit": "per line",
-    "price_other_universities_usd": 6083,
-    "price_companies_usd": "",
-    "rate_period": "effective 1 October 2026",
-    "rate_page": "https://www.cores.emory.edu/escc/services/prices.html",
-    "labweave_page": "https://labweave.co/labs/emory-stem-cell-organoids",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "emory-stem-cell-organoids",
-    "core": "Emory Stem Cell and Organoids Core",
-    "institution": "Emory University",
-    "experiment_type": "Organoids & 3D models",
-    "service": "iPSC to cerebral organoids (generation)",
-    "unit": "per generation",
-    "price_other_universities_usd": 1888,
-    "price_companies_usd": "",
-    "rate_period": "effective 1 October 2026",
-    "rate_page": "https://www.cores.emory.edu/escc/services/prices.html",
-    "labweave_page": "https://labweave.co/labs/emory-stem-cell-organoids",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "emory-stem-cell-organoids",
-    "core": "Emory Stem Cell and Organoids Core",
-    "institution": "Emory University",
-    "experiment_type": "Organoids & 3D models",
-    "service": "Biopsy derived intestinal organoids",
-    "unit": "per service",
-    "price_other_universities_usd": 5225,
-    "price_companies_usd": "",
-    "rate_period": "effective 1 October 2026",
-    "rate_page": "https://www.cores.emory.edu/escc/services/prices.html",
-    "labweave_page": "https://labweave.co/labs/emory-stem-cell-organoids",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "uchicago-cellular-screening-center",
-    "core": "Cellular Screening Center",
-    "institution": "University of Chicago",
-    "experiment_type": "Compound & genetic screens",
-    "service": "384-well cell plate screened",
-    "unit": "per plate",
-    "price_other_universities_usd": 47.97,
-    "price_companies_usd": 56.97,
-    "rate_period": "",
-    "rate_page": "https://voices.uchicago.edu/cscenter/basic-page/fees",
-    "labweave_page": "https://labweave.co/labs/uchicago-cellular-screening-center",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "uchicago-cellular-screening-center",
-    "core": "Cellular Screening Center",
-    "institution": "University of Chicago",
-    "experiment_type": "Compound & genetic screens",
-    "service": "96-well cell plate screened",
-    "unit": "per plate",
-    "price_other_universities_usd": 25.6,
-    "price_companies_usd": 30.39,
-    "rate_period": "",
-    "rate_page": "https://voices.uchicago.edu/cscenter/basic-page/fees",
-    "labweave_page": "https://labweave.co/labs/uchicago-cellular-screening-center",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "uchicago-cellular-screening-center",
-    "core": "Cellular Screening Center",
-    "institution": "University of Chicago",
-    "experiment_type": "Compound & genetic screens",
-    "service": "Janus liquid handler",
-    "unit": "per hour",
-    "price_other_universities_usd": 255.72,
-    "price_companies_usd": 303.9,
-    "rate_period": "",
-    "rate_page": "https://voices.uchicago.edu/cscenter/basic-page/fees",
-    "labweave_page": "https://labweave.co/labs/uchicago-cellular-screening-center",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "uchicago-cellular-screening-center",
-    "core": "Cellular Screening Center",
-    "institution": "University of Chicago",
-    "experiment_type": "Compound & genetic screens",
-    "service": "IncuCyte SX5 live-cell imaging, daily rate",
-    "unit": "per day",
-    "price_other_universities_usd": 159.83,
-    "price_companies_usd": 189.95,
-    "rate_period": "",
-    "rate_page": "https://voices.uchicago.edu/cscenter/basic-page/fees",
-    "labweave_page": "https://labweave.co/labs/uchicago-cellular-screening-center",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "stanford-hts-nucleus",
@@ -977,7 +641,7 @@
     "rate_period": "for FY27 (1 September 2026 to 31 August 2027)",
     "rate_page": "https://med.stanford.edu/htbc/services/rates.html",
     "labweave_page": "https://labweave.co/labs/stanford-hts-nucleus",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "stanford-hts-nucleus",
@@ -991,7 +655,7 @@
     "rate_period": "for FY27 (1 September 2026 to 31 August 2027)",
     "rate_page": "https://med.stanford.edu/htbc/services/rates.html",
     "labweave_page": "https://labweave.co/labs/stanford-hts-nucleus",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "stanford-hts-nucleus",
@@ -1005,7 +669,7 @@
     "rate_period": "for FY27 (1 September 2026 to 31 August 2027)",
     "rate_page": "https://med.stanford.edu/htbc/services/rates.html",
     "labweave_page": "https://labweave.co/labs/stanford-hts-nucleus",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "stanford-hts-nucleus",
@@ -1019,7 +683,7 @@
     "rate_period": "for FY27 (1 September 2026 to 31 August 2027)",
     "rate_page": "https://med.stanford.edu/htbc/services/rates.html",
     "labweave_page": "https://labweave.co/labs/stanford-hts-nucleus",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "utdallas-mass-spec",
@@ -1033,7 +697,7 @@
     "rate_period": "",
     "rate_page": "https://cores.research.utdallas.edu/mass-spec-core/service-and-rates/",
     "labweave_page": "https://labweave.co/labs/utdallas-mass-spec",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "utdallas-mass-spec",
@@ -1047,7 +711,7 @@
     "rate_period": "",
     "rate_page": "https://cores.research.utdallas.edu/mass-spec-core/service-and-rates/",
     "labweave_page": "https://labweave.co/labs/utdallas-mass-spec",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "utdallas-mass-spec",
@@ -1061,7 +725,7 @@
     "rate_period": "",
     "rate_page": "https://cores.research.utdallas.edu/mass-spec-core/service-and-rates/",
     "labweave_page": "https://labweave.co/labs/utdallas-mass-spec",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "nd-mass-spec-proteomics",
@@ -1075,7 +739,7 @@
     "rate_period": "",
     "rate_page": "https://massspec.nd.edu/rates/",
     "labweave_page": "https://labweave.co/labs/nd-mass-spec-proteomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "nd-mass-spec-proteomics",
@@ -1089,7 +753,7 @@
     "rate_period": "",
     "rate_page": "https://massspec.nd.edu/rates/",
     "labweave_page": "https://labweave.co/labs/nd-mass-spec-proteomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "nd-mass-spec-proteomics",
@@ -1103,49 +767,7 @@
     "rate_period": "",
     "rate_page": "https://massspec.nd.edu/rates/",
     "labweave_page": "https://labweave.co/labs/nd-mass-spec-proteomics",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "fredhutch-proteomics-metabolomics",
-    "core": "Proteomics & Metabolomics Shared Resource",
-    "institution": "Fred Hutchinson Cancer Center",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "Orbitrap Eclipse instrument time",
-    "unit": "per hour",
-    "price_other_universities_usd": 224.45,
-    "price_companies_usd": 266.61,
-    "rate_period": "",
-    "rate_page": "https://www.fredhutch.org/en/research/shared-resources/core-facilities/proteomics-metabolomics/rates-scheduling.html",
-    "labweave_page": "https://labweave.co/labs/fredhutch-proteomics-metabolomics",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "fredhutch-proteomics-metabolomics",
-    "core": "Proteomics & Metabolomics Shared Resource",
-    "institution": "Fred Hutchinson Cancer Center",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "Sample prep",
-    "unit": "each",
-    "price_other_universities_usd": 81.6,
-    "price_companies_usd": 104.29,
-    "rate_period": "",
-    "rate_page": "https://www.fredhutch.org/en/research/shared-resources/core-facilities/proteomics-metabolomics/rates-scheduling.html",
-    "labweave_page": "https://labweave.co/labs/fredhutch-proteomics-metabolomics",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "fredhutch-proteomics-metabolomics",
-    "core": "Proteomics & Metabolomics Shared Resource",
-    "institution": "Fred Hutchinson Cancer Center",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "Data analysis",
-    "unit": "per hour",
-    "price_other_universities_usd": 159.82,
-    "price_companies_usd": 193.64,
-    "rate_period": "",
-    "rate_page": "https://www.fredhutch.org/en/research/shared-resources/core-facilities/proteomics-metabolomics/rates-scheduling.html",
-    "labweave_page": "https://labweave.co/labs/fredhutch-proteomics-metabolomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "yale-keck-ms-proteomics",
@@ -1159,7 +781,7 @@
     "rate_period": "effective 1 July 2026",
     "rate_page": "https://medicine.yale.edu/keck/proteomics/servicesfees",
     "labweave_page": "https://labweave.co/labs/yale-keck-ms-proteomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "yale-keck-ms-proteomics",
@@ -1173,7 +795,7 @@
     "rate_period": "effective 1 July 2026",
     "rate_page": "https://medicine.yale.edu/keck/proteomics/servicesfees",
     "labweave_page": "https://labweave.co/labs/yale-keck-ms-proteomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "yale-keck-ms-proteomics",
@@ -1187,133 +809,7 @@
     "rate_period": "effective 1 July 2026",
     "rate_page": "https://medicine.yale.edu/keck/proteomics/servicesfees",
     "labweave_page": "https://labweave.co/labs/yale-keck-ms-proteomics",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "berkeley-qb3-genomics",
-    "core": "QB3 Genomics",
-    "institution": "University of California, Berkeley",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "DNAseq by the sample (prep + 150PE data)",
-    "unit": "per sample",
-    "price_other_universities_usd": 175,
-    "price_companies_usd": 175,
-    "rate_period": "for work completed after 1 June 2026",
-    "rate_page": "https://qb3.berkeley.edu/?p=6524",
-    "labweave_page": "https://labweave.co/labs/berkeley-qb3-genomics",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "berkeley-qb3-genomics",
-    "core": "QB3 Genomics",
-    "institution": "University of California, Berkeley",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "RNAseq poly-A (prep + 150PE data)",
-    "unit": "per sample",
-    "price_other_universities_usd": 236,
-    "price_companies_usd": 236,
-    "rate_period": "for work completed after 1 June 2026",
-    "rate_page": "https://qb3.berkeley.edu/?p=6524",
-    "labweave_page": "https://labweave.co/labs/berkeley-qb3-genomics",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "berkeley-qb3-genomics",
-    "core": "QB3 Genomics",
-    "institution": "University of California, Berkeley",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "10x 3' library gel bead kit v2",
-    "unit": "per sample",
-    "price_other_universities_usd": 2300,
-    "price_companies_usd": 2300,
-    "rate_period": "for work completed after 1 June 2026",
-    "rate_page": "https://qb3.berkeley.edu/?p=6524",
-    "labweave_page": "https://labweave.co/labs/berkeley-qb3-genomics",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "berkeley-qb3-genomics",
-    "core": "QB3 Genomics",
-    "institution": "University of California, Berkeley",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "10x single cell chip",
-    "unit": "per sample",
-    "price_other_universities_usd": 506,
-    "price_companies_usd": 506,
-    "rate_period": "for work completed after 1 June 2026",
-    "rate_page": "https://qb3.berkeley.edu/?p=6524",
-    "labweave_page": "https://labweave.co/labs/berkeley-qb3-genomics",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "berkeley-qb3-genomics",
-    "core": "QB3 Genomics",
-    "institution": "University of California, Berkeley",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "mRNA library prep only (oligo-dT)",
-    "unit": "per sample",
-    "price_other_universities_usd": 173,
-    "price_companies_usd": 173,
-    "rate_period": "for work completed after 1 June 2026",
-    "rate_page": "https://qb3.berkeley.edu/?p=6524",
-    "labweave_page": "https://labweave.co/labs/berkeley-qb3-genomics",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "arizona-genetics-core",
-    "core": "Arizona Genetics Core",
-    "institution": "University of Arizona",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "NGS library prep, complex",
-    "unit": "per sample",
-    "price_other_universities_usd": 192,
-    "price_companies_usd": 240,
-    "rate_period": "effective 1 July 2026",
-    "rate_page": "https://cores.arizona.edu/facilities/azgc/pricing",
-    "labweave_page": "https://labweave.co/labs/arizona-genetics-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "arizona-genetics-core",
-    "core": "Arizona Genetics Core",
-    "institution": "University of Arizona",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "NGS library prep, standard",
-    "unit": "each",
-    "price_other_universities_usd": 132,
-    "price_companies_usd": 165,
-    "rate_period": "effective 1 July 2026",
-    "rate_page": "https://cores.arizona.edu/facilities/azgc/pricing",
-    "labweave_page": "https://labweave.co/labs/arizona-genetics-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "arizona-genetics-core",
-    "core": "Arizona Genetics Core",
-    "institution": "University of Arizona",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "NextSeq550 run (flow cell not included)",
-    "unit": "per run",
-    "price_other_universities_usd": 360,
-    "price_companies_usd": 450,
-    "rate_period": "effective 1 July 2026",
-    "rate_page": "https://cores.arizona.edu/facilities/azgc/pricing",
-    "labweave_page": "https://labweave.co/labs/arizona-genetics-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "arizona-genetics-core",
-    "core": "Arizona Genetics Core",
-    "institution": "University of Arizona",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "Low volume DNA (Sanger) sequencing",
-    "unit": "per sample",
-    "price_other_universities_usd": 7.5,
-    "price_companies_usd": 9.38,
-    "rate_period": "effective 1 July 2026",
-    "rate_page": "https://cores.arizona.edu/facilities/azgc/pricing",
-    "labweave_page": "https://labweave.co/labs/arizona-genetics-core",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "uga-genomics-bioinformatics-core",
@@ -1327,7 +823,7 @@
     "rate_period": "",
     "rate_page": "https://dna.uga.edu/miseq-and-nextseq-flow-cells/",
     "labweave_page": "https://labweave.co/labs/uga-genomics-bioinformatics-core",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "uga-genomics-bioinformatics-core",
@@ -1341,7 +837,7 @@
     "rate_period": "",
     "rate_page": "https://dna.uga.edu/miseq-and-nextseq-flow-cells/",
     "labweave_page": "https://labweave.co/labs/uga-genomics-bioinformatics-core",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "uga-genomics-bioinformatics-core",
@@ -1355,7 +851,7 @@
     "rate_period": "",
     "rate_page": "https://dna.uga.edu/miseq-and-nextseq-flow-cells/",
     "labweave_page": "https://labweave.co/labs/uga-genomics-bioinformatics-core",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "uga-genomics-bioinformatics-core",
@@ -1369,7 +865,7 @@
     "rate_period": "",
     "rate_page": "https://dna.uga.edu/miseq-and-nextseq-flow-cells/",
     "labweave_page": "https://labweave.co/labs/uga-genomics-bioinformatics-core",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "uoregon-gc3f-genomics",
@@ -1383,7 +879,7 @@
     "rate_period": "",
     "rate_page": "https://gc3f.uoregon.edu/rates",
     "labweave_page": "https://labweave.co/labs/uoregon-gc3f-genomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "uoregon-gc3f-genomics",
@@ -1397,7 +893,7 @@
     "rate_period": "",
     "rate_page": "https://gc3f.uoregon.edu/rates",
     "labweave_page": "https://labweave.co/labs/uoregon-gc3f-genomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "uoregon-gc3f-genomics",
@@ -1411,7 +907,7 @@
     "rate_period": "",
     "rate_page": "https://gc3f.uoregon.edu/rates",
     "labweave_page": "https://labweave.co/labs/uoregon-gc3f-genomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "uoregon-gc3f-genomics",
@@ -1425,7 +921,7 @@
     "rate_period": "",
     "rate_page": "https://gc3f.uoregon.edu/rates",
     "labweave_page": "https://labweave.co/labs/uoregon-gc3f-genomics",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "stanford-tktc",
@@ -1439,7 +935,7 @@
     "rate_period": "",
     "rate_page": "https://med.stanford.edu/tktc/faq.html",
     "labweave_page": "https://labweave.co/labs/stanford-tktc",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "stanford-tktc",
@@ -1453,7 +949,7 @@
     "rate_period": "",
     "rate_page": "https://med.stanford.edu/tktc/faq.html",
     "labweave_page": "https://labweave.co/labs/stanford-tktc",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "stanford-tktc",
@@ -1467,7 +963,7 @@
     "rate_period": "",
     "rate_page": "https://med.stanford.edu/tktc/faq.html",
     "labweave_page": "https://labweave.co/labs/stanford-tktc",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "stanford-tktc",
@@ -1481,7 +977,7 @@
     "rate_period": "",
     "rate_page": "https://med.stanford.edu/tktc/faq.html",
     "labweave_page": "https://labweave.co/labs/stanford-tktc",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "yale-comparative-pathology-research",
@@ -1495,7 +991,7 @@
     "rate_period": "effective July 2026",
     "rate_page": "https://research.yale.edu/cores/cpr",
     "labweave_page": "https://labweave.co/labs/yale-comparative-pathology-research",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "yale-comparative-pathology-research",
@@ -1509,7 +1005,7 @@
     "rate_period": "effective July 2026",
     "rate_page": "https://research.yale.edu/cores/cpr",
     "labweave_page": "https://labweave.co/labs/yale-comparative-pathology-research",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "yale-comparative-pathology-research",
@@ -1523,455 +1019,7 @@
     "rate_period": "effective July 2026",
     "rate_page": "https://research.yale.edu/cores/cpr",
     "labweave_page": "https://labweave.co/labs/yale-comparative-pathology-research",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "uchicago-proteomics-platform",
-    "core": "Proteomics Platform (OSRF Core Facilities)",
-    "institution": "University of Chicago",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "Protein identification / global proteomics",
-    "unit": "per sample",
-    "price_other_universities_usd": 400.25,
-    "price_companies_usd": 480.25,
-    "rate_period": "for the fiscal year beginning 1 July 2026",
-    "rate_page": "https://proteomics.bsd.uchicago.edu/rates/",
-    "labweave_page": "https://labweave.co/labs/uchicago-proteomics-platform",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "uchicago-proteomics-platform",
-    "core": "Proteomics Platform (OSRF Core Facilities)",
-    "institution": "University of Chicago",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "Label-free quantification",
-    "unit": "per sample",
-    "price_other_universities_usd": 532.3,
-    "price_companies_usd": 638.75,
-    "rate_period": "for the fiscal year beginning 1 July 2026",
-    "rate_page": "https://proteomics.bsd.uchicago.edu/rates/",
-    "labweave_page": "https://labweave.co/labs/uchicago-proteomics-platform",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "uchicago-proteomics-platform",
-    "core": "Proteomics Platform (OSRF Core Facilities)",
-    "institution": "University of Chicago",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "Phosphoproteomics: TiO2 or Fe-NTA",
-    "unit": "per sample",
-    "price_other_universities_usd": 567,
-    "price_companies_usd": 680.4,
-    "rate_period": "for the fiscal year beginning 1 July 2026",
-    "rate_page": "https://proteomics.bsd.uchicago.edu/rates/",
-    "labweave_page": "https://labweave.co/labs/uchicago-proteomics-platform",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "osu-ccic-msp",
-    "core": "Campus Chemical Instrument Center Mass Spectrometry and Proteomics (MSP) Facility",
-    "institution": "The Ohio State University",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "LC-MS/MS sequencing, high complexity (lysate)",
-    "unit": "per sample",
-    "price_other_universities_usd": 300,
-    "price_companies_usd": 425,
-    "rate_period": "effective 1 July 2025",
-    "rate_page": "https://ccic.osu.edu/mass-spectrometry-and-proteomics/msp-rates",
-    "labweave_page": "https://labweave.co/labs/osu-ccic-msp",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "osu-ccic-msp",
-    "core": "Campus Chemical Instrument Center Mass Spectrometry and Proteomics (MSP) Facility",
-    "institution": "The Ohio State University",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "LC-MS/MS sequencing, intermediate (IP samples)",
-    "unit": "per sample",
-    "price_other_universities_usd": 250,
-    "price_companies_usd": 350,
-    "rate_period": "effective 1 July 2025",
-    "rate_page": "https://ccic.osu.edu/mass-spectrometry-and-proteomics/msp-rates",
-    "labweave_page": "https://labweave.co/labs/osu-ccic-msp",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "osu-ccic-msp",
-    "core": "Campus Chemical Instrument Center Mass Spectrometry and Proteomics (MSP) Facility",
-    "institution": "The Ohio State University",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "Enzyme digestion (in solution)",
-    "unit": "per sample",
-    "price_other_universities_usd": 50,
-    "price_companies_usd": 80,
-    "rate_period": "effective 1 July 2025",
-    "rate_page": "https://ccic.osu.edu/mass-spectrometry-and-proteomics/msp-rates",
-    "labweave_page": "https://labweave.co/labs/osu-ccic-msp",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "osu-ccic-msp",
-    "core": "Campus Chemical Instrument Center Mass Spectrometry and Proteomics (MSP) Facility",
-    "institution": "The Ohio State University",
-    "experiment_type": "Proteomics & mass spec",
-    "service": "Native mass spectrometry",
-    "unit": "per sample",
-    "price_other_universities_usd": 60,
-    "price_companies_usd": 100,
-    "rate_period": "effective 1 July 2025",
-    "rate_page": "https://ccic.osu.edu/mass-spectrometry-and-proteomics/msp-rates",
-    "labweave_page": "https://labweave.co/labs/osu-ccic-msp",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "boisestate-sequencing-core",
-    "core": "Boise State Sequencing Core",
-    "institution": "Boise State University",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "RNA library prep, total RNA",
-    "unit": "per sample",
-    "price_other_universities_usd": 277.34,
-    "price_companies_usd": 302.92,
-    "rate_period": "",
-    "rate_page": "https://www.boisestate.edu/sequencing-core/home/rates/",
-    "labweave_page": "https://labweave.co/labs/boisestate-sequencing-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "boisestate-sequencing-core",
-    "core": "Boise State Sequencing Core",
-    "institution": "Boise State University",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "DNA library prep, whole genome",
-    "unit": "per sample",
-    "price_other_universities_usd": 147.16,
-    "price_companies_usd": 160.73,
-    "rate_period": "",
-    "rate_page": "https://www.boisestate.edu/sequencing-core/home/rates/",
-    "labweave_page": "https://labweave.co/labs/boisestate-sequencing-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "boisestate-sequencing-core",
-    "core": "Boise State Sequencing Core",
-    "institution": "Boise State University",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "NextSeq P2 flow cell, 100 cycle",
-    "unit": "per run",
-    "price_other_universities_usd": 4911.47,
-    "price_companies_usd": 5364.44,
-    "rate_period": "",
-    "rate_page": "https://www.boisestate.edu/sequencing-core/home/rates/",
-    "labweave_page": "https://labweave.co/labs/boisestate-sequencing-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "boisestate-sequencing-core",
-    "core": "Boise State Sequencing Core",
-    "institution": "Boise State University",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "Single cell RNA-seq, 1-12 samples, 10k cells",
-    "unit": "per run",
-    "price_other_universities_usd": 17369.13,
-    "price_companies_usd": 19106.04,
-    "rate_period": "",
-    "rate_page": "https://www.boisestate.edu/sequencing-core/home/rates/",
-    "labweave_page": "https://labweave.co/labs/boisestate-sequencing-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "utdallas-genome-center",
-    "core": "Genome Center",
-    "institution": "The University of Texas at Dallas",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "NextSeq 2000 P1 flow cell, 300 bp",
-    "unit": "per flow cell",
-    "price_other_universities_usd": 1423.7,
-    "price_companies_usd": 1609.4,
-    "rate_period": "",
-    "rate_page": "https://cores.research.utdallas.edu/genome-center/service-and-rates",
-    "labweave_page": "https://labweave.co/labs/utdallas-genome-center",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "utdallas-genome-center",
-    "core": "Genome Center",
-    "institution": "The University of Texas at Dallas",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "NextSeq 2000 P2 flow cell, 200 bp",
-    "unit": "per flow cell",
-    "price_other_universities_usd": 2666.85,
-    "price_companies_usd": 3014.7,
-    "rate_period": "",
-    "rate_page": "https://cores.research.utdallas.edu/genome-center/service-and-rates",
-    "labweave_page": "https://labweave.co/labs/utdallas-genome-center",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "utdallas-genome-center",
-    "core": "Genome Center",
-    "institution": "The University of Texas at Dallas",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "NextSeq 2000 P3 flow cell, 100 bp",
-    "unit": "per flow cell",
-    "price_other_universities_usd": 2971.6,
-    "price_companies_usd": 3359.2,
-    "rate_period": "",
-    "rate_page": "https://cores.research.utdallas.edu/genome-center/service-and-rates",
-    "labweave_page": "https://labweave.co/labs/utdallas-genome-center",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "wayne-state-genome-sciences-core",
-    "core": "Genome Sciences Core",
-    "institution": "Wayne State University",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "RNA-seq library prep",
-    "unit": "per sample",
-    "price_other_universities_usd": 140,
-    "price_companies_usd": 155,
-    "rate_period": "",
-    "rate_page": "https://genomesciencescore.wayne.edu/pricing",
-    "labweave_page": "https://labweave.co/labs/wayne-state-genome-sciences-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "wayne-state-genome-sciences-core",
-    "core": "Genome Sciences Core",
-    "institution": "Wayne State University",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "Single cell RNA-seq library prep",
-    "unit": "per sample",
-    "price_other_universities_usd": 2200,
-    "price_companies_usd": 2400,
-    "rate_period": "",
-    "rate_page": "https://genomesciencescore.wayne.edu/pricing",
-    "labweave_page": "https://labweave.co/labs/wayne-state-genome-sciences-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "wayne-state-genome-sciences-core",
-    "core": "Genome Sciences Core",
-    "institution": "Wayne State University",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "NovaSeq SP flow cell, 200 cycle",
-    "unit": "per flow cell",
-    "price_other_universities_usd": 3550,
-    "price_companies_usd": 3800,
-    "rate_period": "",
-    "rate_page": "https://genomesciencescore.wayne.edu/pricing",
-    "labweave_page": "https://labweave.co/labs/wayne-state-genome-sciences-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "ku-genome-sequencing-core",
-    "core": "Genome Sequencing Core",
-    "institution": "University of Kansas",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "DNA library prep (labor extra)",
-    "unit": "per sample",
-    "price_other_universities_usd": 116,
-    "price_companies_usd": 225,
-    "rate_period": "",
-    "rate_page": "https://gsc.ku.edu/library-prep-and-equipment-fees",
-    "labweave_page": "https://labweave.co/labs/ku-genome-sequencing-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "ku-genome-sequencing-core",
-    "core": "Genome Sequencing Core",
-    "institution": "University of Kansas",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "mRNA library prep (labor extra)",
-    "unit": "per sample",
-    "price_other_universities_usd": 124,
-    "price_companies_usd": 240,
-    "rate_period": "",
-    "rate_page": "https://gsc.ku.edu/library-prep-and-equipment-fees",
-    "labweave_page": "https://labweave.co/labs/ku-genome-sequencing-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "ku-genome-sequencing-core",
-    "core": "Genome Sequencing Core",
-    "institution": "University of Kansas",
-    "experiment_type": "Single-cell & sequencing",
-    "service": "Library or sample quality check",
-    "unit": "per sample",
-    "price_other_universities_usd": 19,
-    "price_companies_usd": 36,
-    "rate_period": "",
-    "rate_page": "https://gsc.ku.edu/library-prep-and-equipment-fees",
-    "labweave_page": "https://labweave.co/labs/ku-genome-sequencing-core",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "uiuc-chem-htsf",
-    "core": "High-Throughput Screening Facility (School of Chemical Sciences)",
-    "institution": "University of Illinois Urbana-Champaign",
-    "experiment_type": "Compound & genetic screens",
-    "service": "Cambridge compound library use (150,000 compounds)",
-    "unit": "per library use",
-    "price_other_universities_usd": 4400,
-    "price_companies_usd": "",
-    "rate_period": "",
-    "rate_page": "https://answers.illinois.edu/106257",
-    "labweave_page": "https://labweave.co/labs/uiuc-chem-htsf",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "uiuc-chem-htsf",
-    "core": "High-Throughput Screening Facility (School of Chemical Sciences)",
-    "institution": "University of Illinois Urbana-Champaign",
-    "experiment_type": "Compound & genetic screens",
-    "service": "Marvel, HTSF, NCI compound library use (26,000)",
-    "unit": "per library use",
-    "price_other_universities_usd": 400,
-    "price_companies_usd": "",
-    "rate_period": "",
-    "rate_page": "https://answers.illinois.edu/106257",
-    "labweave_page": "https://labweave.co/labs/uiuc-chem-htsf",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "uiuc-chem-htsf",
-    "core": "High-Throughput Screening Facility (School of Chemical Sciences)",
-    "institution": "University of Illinois Urbana-Champaign",
-    "experiment_type": "Compound & genetic screens",
-    "service": "Staff labor",
-    "unit": "per hour",
-    "price_other_universities_usd": 56,
-    "price_companies_usd": "",
-    "rate_period": "",
-    "rate_page": "https://answers.illinois.edu/106257",
-    "labweave_page": "https://labweave.co/labs/uiuc-chem-htsf",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "uiuc-chem-htsf",
-    "core": "High-Throughput Screening Facility (School of Chemical Sciences)",
-    "institution": "University of Illinois Urbana-Champaign",
-    "experiment_type": "Compound & genetic screens",
-    "service": "Liquid handler Platemate Plus",
-    "unit": "per hour",
-    "price_other_universities_usd": 52,
-    "price_companies_usd": "",
-    "rate_period": "",
-    "rate_page": "https://answers.illinois.edu/106257",
-    "labweave_page": "https://labweave.co/labs/uiuc-chem-htsf",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "berkeley-qb3-htsf",
-    "core": "QB3 High-Throughput Screening Facility (HTSF)",
-    "institution": "University of California, Berkeley",
-    "experiment_type": "Compound & genetic screens",
-    "service": "Opera Phenix automated microscope",
-    "unit": "per hour (30 min minimum)",
-    "price_other_universities_usd": 122,
-    "price_companies_usd": "",
-    "rate_period": "effective 1 July 2026",
-    "rate_page": "https://qb3.berkeley.edu/facility/ctaf-htsf/",
-    "labweave_page": "https://labweave.co/labs/berkeley-qb3-htsf",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "berkeley-qb3-htsf",
-    "core": "QB3 High-Throughput Screening Facility (HTSF)",
-    "institution": "University of California, Berkeley",
-    "experiment_type": "Compound & genetic screens",
-    "service": "Envision plate reader",
-    "unit": "per hour (8 min minimum)",
-    "price_other_universities_usd": 196,
-    "price_companies_usd": "",
-    "rate_period": "effective 1 July 2026",
-    "rate_page": "https://qb3.berkeley.edu/facility/ctaf-htsf/",
-    "labweave_page": "https://labweave.co/labs/berkeley-qb3-htsf",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "berkeley-qb3-htsf",
-    "core": "QB3 High-Throughput Screening Facility (HTSF)",
-    "institution": "University of California, Berkeley",
-    "experiment_type": "Compound & genetic screens",
-    "service": "Weekly screening access",
-    "unit": "per week",
-    "price_other_universities_usd": 1579,
-    "price_companies_usd": "",
-    "rate_period": "effective 1 July 2026",
-    "rate_page": "https://qb3.berkeley.edu/facility/ctaf-htsf/",
-    "labweave_page": "https://labweave.co/labs/berkeley-qb3-htsf",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "berkeley-qb3-htsf",
-    "core": "QB3 High-Throughput Screening Facility (HTSF)",
-    "institution": "University of California, Berkeley",
-    "experiment_type": "Compound & genetic screens",
-    "service": "Staff services",
-    "unit": "per hour",
-    "price_other_universities_usd": 176,
-    "price_companies_usd": "",
-    "rate_period": "effective 1 July 2026",
-    "rate_page": "https://qb3.berkeley.edu/facility/ctaf-htsf/",
-    "labweave_page": "https://labweave.co/labs/berkeley-qb3-htsf",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "salk-ctec",
-    "core": "Cell Technologies and Engineering Core (CTEC)",
-    "institution": "Salk Institute for Biological Studies",
-    "experiment_type": "CRISPR cell models",
-    "service": "Cellular gene editing",
-    "unit": "per project",
-    "price_other_universities_usd": 14926,
-    "price_companies_usd": 18658,
-    "rate_period": "effective 1 July 2025",
-    "rate_page": "https://www.salk.edu/science/core-facilities/cell-technologies-and-engineering-core/scheduling-and-rates/",
-    "labweave_page": "https://labweave.co/labs/salk-ctec",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "salk-ctec",
-    "core": "Cell Technologies and Engineering Core (CTEC)",
-    "institution": "Salk Institute for Biological Studies",
-    "experiment_type": "CRISPR cell models",
-    "service": "iPSC reprogramming + QC",
-    "unit": "per project",
-    "price_other_universities_usd": 14847,
-    "price_companies_usd": 18559,
-    "rate_period": "effective 1 July 2025",
-    "rate_page": "https://www.salk.edu/science/core-facilities/cell-technologies-and-engineering-core/scheduling-and-rates/",
-    "labweave_page": "https://labweave.co/labs/salk-ctec",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "salk-ctec",
-    "core": "Cell Technologies and Engineering Core (CTEC)",
-    "institution": "Salk Institute for Biological Studies",
-    "experiment_type": "CRISPR cell models",
-    "service": "CRISPR design",
-    "unit": "per project",
-    "price_other_universities_usd": 760,
-    "price_companies_usd": 950,
-    "rate_period": "effective 1 July 2025",
-    "rate_page": "https://www.salk.edu/science/core-facilities/cell-technologies-and-engineering-core/scheduling-and-rates/",
-    "labweave_page": "https://labweave.co/labs/salk-ctec",
-    "last_verified": "2026-12-28"
-  },
-  {
-    "lab_id": "salk-ctec",
-    "core": "Cell Technologies and Engineering Core (CTEC)",
-    "institution": "Salk Institute for Biological Studies",
-    "experiment_type": "CRISPR cell models",
-    "service": "CRISPR genotyping",
-    "unit": "per sample",
-    "price_other_universities_usd": 38,
-    "price_companies_usd": 48,
-    "rate_period": "effective 1 July 2025",
-    "rate_page": "https://www.salk.edu/science/core-facilities/cell-technologies-and-engineering-core/scheduling-and-rates/",
-    "labweave_page": "https://labweave.co/labs/salk-ctec",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   },
   {
     "lab_id": "uthscsa-greehey-xenograft",
@@ -1985,6 +1033,6 @@
     "rate_period": "",
     "rate_page": "https://gccri.uthscsa.edu/services/pdx",
     "labweave_page": "https://labweave.co/labs/uthscsa-greehey-xenograft",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-31"
   }
 ]

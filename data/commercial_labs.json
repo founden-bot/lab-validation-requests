@@ -38,8 +38,8 @@
       "https://2bind.com/legal-privacy/"
     ],
     "services": [
-      "Antibodies and proteins",
-      "Structure and binding"
+      "Structure and binding",
+      "Antibodies and proteins"
     ],
     "runs": [
       "Binding screens with purified protein and cells",
@@ -52,7 +52,7 @@
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://2bind.com/stand-alone-services/small-molecules/",
-    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#2bind",
+    "labweave_page": "https://labweave.co/labs/commercial/structure-binding#2bind",
     "last_verified": "2026-12-28"
   },
   {
@@ -79,6 +79,34 @@
     "source_page": "https://abzena.com/biologics/antibody-design-and-protein-engineering/",
     "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#abzena",
     "last_verified": "2026-12-28"
+  },
+  {
+    "id": "accurascience",
+    "lab": "AccuraScience",
+    "website": "accurascience.com",
+    "location": "United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Bioinformatics and data analysis"
+    ],
+    "runs": [
+      "RNA-seq data analysis",
+      "Single-cell and spatial data analysis",
+      "Genome and exome data analysis",
+      "ChIP-seq, ATAC-seq and methylation data analysis",
+      "Microbiome data analysis",
+      "Follow-up analysis of existing data"
+    ],
+    "published_prices": [
+      "Most data analysis projects $5,000 to $9,000 per project"
+    ],
+    "turnaround": "3 to 4 weeks for most projects",
+    "quality_standards": [],
+    "source_page": "https://www.accurascience.com",
+    "labweave_page": "https://labweave.co/labs/commercial/bioinformatics#accurascience",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "acenzia",
@@ -139,8 +167,8 @@
       "https://www.adaptyvbio.com/"
     ],
     "services": [
-      "Antibodies and proteins",
-      "Structure and binding"
+      "Structure and binding",
+      "Antibodies and proteins"
     ],
     "runs": [
       "Protein expression analysis at high throughput",
@@ -157,7 +185,7 @@
     "turnaround": "2 to 3 weeks for expression and thermostability",
     "quality_standards": [],
     "source_page": "https://www.adaptyvbio.com/services",
-    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#adaptyv-bio",
+    "labweave_page": "https://labweave.co/labs/commercial/structure-binding#adaptyv-bio",
     "last_verified": "2026-12-28"
   },
   {
@@ -331,12 +359,15 @@
       "mRNA",
       "Nanoplasmid DNA"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Plasmid prep, maxi $99 per prep",
+      "Plasmid prep, giga $386 per prep"
+    ],
     "turnaround": "48 hours for research-grade plasmid DNA maxi preps",
     "quality_standards": [],
     "source_page": "https://www.aldevron.com/custom-manufacturing/rna",
     "labweave_page": "https://labweave.co/labs/commercial/genes-plasmids-mrna#aldevron",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "allgenetics",
@@ -390,6 +421,64 @@
     "last_verified": "2026-12-28"
   },
   {
+    "id": "alphathera",
+    "lab": "AlphaThera",
+    "website": "alphathera.com",
+    "location": "Philadelphia, PA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Your antibody labeled at one fixed spot",
+      "Dyes, biotin, enzymes and DNA tags on antibodies",
+      "Drugs attached to antibodies (ADC reagents)",
+      "Labeled antibodies purified (FPLC)"
+    ],
+    "published_prices": [
+      "Label or drug put on your antibody, the work $75 per conjugate, plus the reagents",
+      "Labeled antibody purified (FPLC) $250 per conjugate"
+    ],
+    "turnaround": "2 to 3 weeks after your antibody arrives",
+    "quality_standards": [],
+    "source_page": "https://alphathera.com/antibody-conjugation-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#alphathera",
+    "last_verified": "2026-12-29"
+  },
+  {
+    "id": "alstem",
+    "lab": "ALSTEM",
+    "website": "alstembio.com",
+    "location": "Richmond, California, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Cell line engineering",
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "iPSC lines made from skin or blood cells",
+      "Stable cell line generation",
+      "Lentivirus and retrovirus packaging",
+      "Cell immortalization with hTERT or SV40 T antigen",
+      "Custom HiBiT tagging"
+    ],
+    "published_prices": [
+      "iPSC line from fibroblasts, episomal $7,000 per cell line",
+      "iPSC line from fibroblasts, retroviral $6,000 per cell line",
+      "iPSC line from blood cells (PBMC), episomal $9,000 per cell line",
+      "iPSC line from CD34+ cells, episomal $8,000 per cell line"
+    ],
+    "turnaround": "2 to 3 months for an iPSC line",
+    "quality_standards": [],
+    "source_page": "https://alstembio.com/web/services/iPSC.php",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#alstem",
+    "last_verified": "2026-12-29"
+  },
+  {
     "id": "altis-biosystems",
     "lab": "Altis Biosystems",
     "website": "altisbiosystems.com",
@@ -441,14 +530,19 @@
       "Stable cell line development",
       "Cryopreservation and cell banking"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "A patient's tumor grown in mice, one chemo drug tested $5,800 in total, in 14 to 18 weeks",
+      "A patient's tumor grown in mice, 3 chemo drugs tested $11,400 in total, in 14 to 18 weeks",
+      "A patient's tumor grown in mice, 5 chemo drugs tested $18,800 in total, in 14 to 18 weeks",
+      "A patient's tumor shipped and put into mice, first payment $2,500 per tumor"
+    ],
     "turnaround": "Stable cell line development in 28 days",
     "quality_standards": [
       "GLP"
     ],
     "source_page": "https://altogenlabs.com/",
     "labweave_page": "https://labweave.co/labs/commercial/animal-studies#altogen-labs",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "american-precision-dicing",
@@ -726,8 +820,8 @@
       "https://www.arctoris.com/"
     ],
     "services": [
-      "Antibodies and proteins",
       "Screening and medicinal chemistry",
+      "Antibodies and proteins",
       "Structure and binding"
     ],
     "runs": [
@@ -740,7 +834,7 @@
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://www.arctoris.com/",
-    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#arctoris",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#arctoris",
     "last_verified": "2026-12-28"
   },
   {
@@ -878,25 +972,54 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
-      "Sequencing"
+      "Sequencing",
+      "Proteomics and metabolomics",
+      "Human tissue and blood samples"
     ],
     "runs": [
       "Human and mouse whole genome sequencing",
-      "Messenger and total RNA sequencing",
-      "16S microbiome sequencing",
+      "Messenger, total and small RNA sequencing",
+      "Olink, Illumina and Seer protein profiling of plasma",
+      "DNA methylation arrays and sequencing",
+      "16S and shotgun microbiome sequencing",
+      "SNP arrays and chromosome checks",
+      "Exome sequencing",
+      "Freezer storage of samples",
       "Data analysis for sequencing"
     ],
     "published_prices": [
       "Human genome at 30x €590 per sample",
       "Mouse genome at 30x €450 per sample",
       "Messenger RNA-seq, 30 million read pairs €289 per sample",
-      "Total RNA-seq, 50 million read pairs €376 per sample"
+      "Total RNA-seq, 50 million read pairs €376 per sample",
+      "Olink Explore HT, over 5,400 proteins from 2 microliters of plasma €825 per sample",
+      "Olink Reveal, over 1,000 proteins from 4 microliters of plasma €299 per sample",
+      "Illumina Protein Prep, plasma or serum €499 per sample",
+      "Seer Proteograph XT with mass spectrometry, plasma €840 per sample",
+      "Methylation EPIC v2 array, over 935,000 sites, raw data €275 per sample",
+      "Methylation EPIC v2 array with analysis and report €350 per sample",
+      "Enzymatic methyl-seq of a whole genome, about 150 Gb €886 per sample",
+      "Small RNA sequencing, raw data €248 per sample",
+      "Human exome at 60x, raw data €280 per sample",
+      "Human exome at 60x with variants called €334 per sample",
+      "Any species, 30 Gb of short reads, raw data €279 per sample",
+      "Human genome by Nanopore long reads, one flow cell €2,205 per sample",
+      "16S V4 sequencing, raw data €83 per sample",
+      "16S V3/V4 sequencing, at least 50 thousand read pairs €115 per sample",
+      "Shotgun metagenomics, raw data €365 per sample",
+      "Human SNP array (Illumina GSA) €48 per sample",
+      "Axiom SNP array, 96-well plate €24 per sample",
+      "Chromosome check on an array, with a basic report €170 per sample",
+      "DNA extraction from tissue €24 per sample",
+      "RNA extraction with quality check €65 per sample",
+      "Freezer storage at -80°C, up to 200 samples €49 per month",
+      "Freezer storage at -80°C, up to 1,000 samples €149 per month"
     ],
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://www.atlasbiolabs.com/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#atlas-biolabs",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "atomica",
@@ -1302,6 +1425,30 @@
     "last_verified": "2026-12-28"
   },
   {
+    "id": "biolizard",
+    "lab": "BioLizard",
+    "website": "lizard.bio",
+    "location": "Ghent, Belgium",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Bioinformatics and data analysis"
+    ],
+    "runs": [
+      "Single-cell data analysis",
+      "Analysis pipelines",
+      "Dashboards for research data",
+      "Statistics for translational studies"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://lizard.bio/services/",
+    "labweave_page": "https://labweave.co/labs/commercial/bioinformatics#biolizard",
+    "last_verified": "2026-12-29"
+  },
+  {
     "id": "biomatik",
     "lab": "Biomatik",
     "website": "biomatik.com",
@@ -1322,6 +1469,30 @@
     "source_page": "https://www.biomatik.com/pages/gene-synthesis",
     "labweave_page": "https://labweave.co/labs/commercial/genes-plasmids-mrna#biomatik",
     "last_verified": "2026-12-28"
+  },
+  {
+    "id": "biomcare",
+    "lab": "Biomcare",
+    "website": "biomcare.com",
+    "location": "Aarhus, Denmark",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Sequencing",
+      "Bioinformatics and data analysis"
+    ],
+    "runs": [
+      "16S and shotgun metagenome sequencing",
+      "Soil and plant microbiome analysis",
+      "Microbiome data analysis and statistics"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://biomcare.com/services",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#biomcare",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "biomere",
@@ -1585,9 +1756,9 @@
       "https://bpsbioscience.com/about-us"
     ],
     "services": [
+      "Screening and medicinal chemistry",
       "Cell line engineering",
       "Antibodies and proteins",
-      "Screening and medicinal chemistry",
       "Structure and binding"
     ],
     "runs": [
@@ -1596,16 +1767,49 @@
       "Compound screening and IC50 determination",
       "Bio-layer interferometry binding kinetics",
       "Lentivirus, AAV and VSV tool production",
-      "PROTAC and protein degradation assays"
+      "PROTAC and protein degradation assays",
+      "Ready-made knockout cell lines"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Ready-made knockout line, HeLa without PARG $2,500 per ready-made line, 2 vials",
+      "Ready-made knockout line, HeLa without PARP1 $3,500 per ready-made line, 2 vials",
+      "Ready-made knockout line, A549 without EGFR $4,000 per ready-made line, 2 vials",
+      "Ready-made knockout line, Jurkat without B2M $6,850 per ready-made line, 2 vials",
+      "Ready-made knockout line, Jurkat without its T-cell receptor $8,920 per ready-made line, 2 vials",
+      "Ready-made knockout line, THP-1 without B2M and CIITA $9,500 per ready-made line, 2 vials",
+      "Ready-made knockout line that also reports, Jurkat without its T-cell receptor $13,500 per ready-made line, 2 vials"
+    ],
     "turnaround": "",
     "quality_standards": [
       "ISO 9001"
     ],
     "source_page": "https://bpsbioscience.com/custom-services",
-    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#bps-bioscience",
-    "last_verified": "2026-12-28"
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#bps-bioscience",
+    "last_verified": "2026-12-30"
+  },
+  {
+    "id": "bridge-informatics",
+    "lab": "Bridge Informatics",
+    "website": "bridgeinformatics.com",
+    "location": "Cambridge, MA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Bioinformatics and data analysis"
+    ],
+    "runs": [
+      "RNA-seq data analysis",
+      "Single-cell and spatial data analysis",
+      "Analysis pipelines",
+      "Cloud setup for research data"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://bridgeinformatics.com",
+    "labweave_page": "https://labweave.co/labs/commercial/bioinformatics#bridge-informatics",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "broad-clinical-labs",
@@ -1629,7 +1833,12 @@
       "Spatial transcriptomics profiling",
       "Plasma proteomic profiling"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Short reads of your own libraries, NovaSeq X Plus from $2,375 per 25B lane",
+      "Long reads of your own libraries, PacBio Revio from $1,300 per SMRT Cell",
+      "Short reads of your own libraries, Ultima UG 100 from $4,000 per wafer",
+      "Human exome with a light whole genome, clinical grade from $150 per sample"
+    ],
     "turnaround": "",
     "quality_standards": [
       "CLIA",
@@ -1637,7 +1846,7 @@
     ],
     "source_page": "https://broadclinicallabs.org/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#broad-clinical-labs",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "butterworth-laboratories",
@@ -2105,9 +2314,9 @@
       "https://find-and-update.company-information.service.gov.uk/company/LP021986"
     ],
     "services": [
+      "Screening and medicinal chemistry",
       "Histology and spatial",
-      "Antibodies and proteins",
-      "Screening and medicinal chemistry"
+      "Antibodies and proteins"
     ],
     "runs": [
       "GLP and GCP bioanalysis",
@@ -2124,7 +2333,7 @@
       "GMP"
     ],
     "source_page": "https://www.conceptlifesciences.com/services/biology/histology",
-    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#concept-life-sciences",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#concept-life-sciences",
     "last_verified": "2026-12-28"
   },
   {
@@ -2306,8 +2515,8 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
-      "Screening and medicinal chemistry",
-      "Structure and binding"
+      "Structure and binding",
+      "Screening and medicinal chemistry"
     ],
     "runs": [
       "Fragment screening services",
@@ -2319,8 +2528,32 @@
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://www.crelux.com/",
-    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#crelux",
+    "labweave_page": "https://labweave.co/labs/commercial/structure-binding#crelux",
     "last_verified": "2026-12-28"
+  },
+  {
+    "id": "cryoport-systems-france",
+    "lab": "Cryoport Systems France",
+    "website": "cell-and-co.com",
+    "location": "Clermont-Ferrand, France",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Cryogenic sample storage",
+      "PBMC isolation",
+      "Storage of drugs made for people (GMP)",
+      "Biobank design"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.cell-and-co.com/en/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#cryoport-systems-france",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "crystal-pharmatech",
@@ -2382,8 +2615,8 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
-      "Antibodies and proteins",
       "Structure and binding",
+      "Antibodies and proteins",
       "Materials testing and analysis"
     ],
     "runs": [
@@ -2402,7 +2635,7 @@
       "cGMP"
     ],
     "source_page": "https://curiaglobal.com/analytical-testing-services/analytical-testing/",
-    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#curia",
+    "labweave_page": "https://labweave.co/labs/commercial/structure-binding#curia",
     "last_verified": "2026-12-28"
   },
   {
@@ -2414,20 +2647,23 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
-      "Animal studies"
+      "Animal studies",
+      "Cell line engineering"
     ],
     "runs": [
       "Neuropathic pain models in mice and rats",
       "Craniofacial pain models",
       "Multidimensional behavioral pain analytics",
-      "Neurology CRO services"
+      "Neurology CRO services",
+      "Knockout cell lines, ready-made and custom",
+      "Knock-in, point mutation and overexpression cell lines"
     ],
     "published_prices": [],
-    "turnaround": "",
+    "turnaround": "As little as 4 weeks for a custom knockout cell line",
     "quality_standards": [],
     "source_page": "https://www.cyagen.com/cro-services/neuroscience/neuropathic-pain",
     "labweave_page": "https://labweave.co/labs/commercial/animal-studies#cyagen",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-30"
   },
   {
     "id": "dalton-bioanalytics",
@@ -2481,13 +2717,19 @@
       "Luminex in duplicate, one analyte $120 per sample, 30 or more",
       "qPCR with extraction $65 per sample, 20 or more",
       "ddPCR with extraction $80 per sample, 20 or more",
-      "Method validation under GLP or GCP $35k per assay"
+      "Method validation under GLP or GCP $35k per assay",
+      "LC-MS bioanalysis under GLP or GCP, one analyte $120 per sample, 30 or more",
+      "Setup of an existing ELISA or MSD kit $7,000 per assay",
+      "Setup of an existing Luminex kit $8,000 per assay",
+      "Setup of an established LC-MS method $15,000 per assay",
+      "Setup of a qPCR or ddPCR test $10,000 per assay",
+      "Tissue broken up before the test $30 per sample"
     ],
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://www.dash.bio/",
     "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#dash-bio",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "data2bio",
@@ -2515,6 +2757,34 @@
     "last_verified": "2026-12-28"
   },
   {
+    "id": "diamond-age-data-science",
+    "lab": "Diamond Age Data Science",
+    "website": "diamondage.com",
+    "location": "United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Bioinformatics and data analysis"
+    ],
+    "runs": [
+      "RNA-seq data analysis",
+      "Single-cell RNA-seq data analysis",
+      "Proteomics and metabolomics data analysis",
+      "Statistical modeling",
+      "Analysis pipelines"
+    ],
+    "published_prices": [
+      "RNA-seq data analysis, up to 64 samples $2,500 per project",
+      "Single-cell RNA-seq data analysis $5,000 per project, starting price"
+    ],
+    "turnaround": "5 to 7 business days for a standard RNA-seq analysis",
+    "quality_standards": [],
+    "source_page": "https://diamondage.com",
+    "labweave_page": "https://labweave.co/labs/commercial/bioinformatics#diamond-age-data-science",
+    "last_verified": "2026-12-29"
+  },
+  {
     "id": "diana-biotechnologies",
     "lab": "DIANA Biotechnologies",
     "website": "dianabiotech.com",
@@ -2534,14 +2804,14 @@
     "published_prices": [
       "CDK panel, 24 kinases €600 for one compound",
       "Kinase panel, 48 kinases €960 for one compound",
-      "Kinase panel, 230+ kinases €3000 for one compound",
+      "Kinase panel, 230+ kinases €3,000 for one compound",
       "Kinases you choose €35 per kinase, €700 minimum per order"
     ],
     "turnaround": "7 to 14 business days",
     "quality_standards": [],
     "source_page": "https://www.dianabiotech.com/segment/drug-discovery/family/inhibitor-profiling-service-kinases",
     "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#diana-biotechnologies",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "discovery-life-sciences",
@@ -2606,10 +2876,10 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
+      "Screening and medicinal chemistry",
       "Sequencing",
       "Proteomics and metabolomics",
       "Antibodies and proteins",
-      "Screening and medicinal chemistry",
       "Structure and binding",
       "Organoids and primary cells"
     ],
@@ -2627,8 +2897,36 @@
     "turnaround": "Purified antibodies usually within 2 to 3 weeks",
     "quality_standards": [],
     "source_page": "https://www.domainex.co.uk/",
-    "labweave_page": "https://labweave.co/labs/commercial/sequencing#domainex",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#domainex",
     "last_verified": "2026-12-28"
+  },
+  {
+    "id": "dreamgenics",
+    "lab": "Dreamgenics",
+    "website": "dreamgenics.com",
+    "location": "Oviedo, Spain",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Sequencing",
+      "Bioinformatics and data analysis"
+    ],
+    "runs": [
+      "Whole-genome and exome sequencing",
+      "RNA-seq",
+      "Single-cell RNA-seq",
+      "Sequencing data analysis from FASTQ files"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 9001",
+      "ISO 27001"
+    ],
+    "source_page": "https://www.dreamgenics.com",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#dreamgenics",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "e-phy-science",
@@ -2686,6 +2984,30 @@
     "last_verified": "2026-12-28"
   },
   {
+    "id": "ecseq-bioinformatics",
+    "lab": "ecSeq Bioinformatics",
+    "website": "ecseq.com",
+    "location": "Leipzig, Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Bioinformatics and data analysis"
+    ],
+    "runs": [
+      "RNA-seq data analysis",
+      "Circular RNA and fusion gene analysis",
+      "DNA methylation data analysis",
+      "Variant and mutation analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.ecseq.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/bioinformatics#ecseq-bioinformatics",
+    "last_verified": "2026-12-29"
+  },
+  {
     "id": "editco-bio",
     "lab": "EditCo Bio",
     "website": "editco.bio",
@@ -2706,11 +3028,11 @@
       "Primary cell engineering"
     ],
     "published_prices": [],
-    "turnaround": "As little as 7 weeks for custom HiBiT-tagged cell lines",
+    "turnaround": "As fast as 2 weeks for a pool of knockout cells, 8 weeks for clones",
     "quality_standards": [],
     "source_page": "https://www.editco.bio/immortalized-crispr-cell-line-development",
     "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#editco-bio",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-30"
   },
   {
     "id": "eldico-scientific",
@@ -2797,8 +3119,8 @@
       "https://www.emeraldcloudlab.com/"
     ],
     "services": [
-      "Antibodies and proteins",
-      "Screening and medicinal chemistry"
+      "Screening and medicinal chemistry",
+      "Antibodies and proteins"
     ],
     "runs": [
       "Remote experiments on over 200 instrument models",
@@ -2812,7 +3134,7 @@
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://www.emeraldcloudlab.com/",
-    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#emerald-cloud-lab",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#emerald-cloud-lab",
     "last_verified": "2026-12-28"
   },
   {
@@ -3080,12 +3402,51 @@
       "Targeted eDNA detection of species",
       "Water filters or water sent for filtration"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Sanger sequencing, one tube €6 per reaction",
+      "PCR product cleaned before Sanger sequencing €2.50 per tube",
+      "Sanger sequencing, plate of 96 purified samples €350 per plate, up to 5 plates",
+      "Sanger sequencing, plate of 96 bacterial clones, DNA prep included €495 per plate, up to 5 plates",
+      "Whole-plasmid sequencing, medium size €15 per sample",
+      "Whole-plasmid sequencing, large €30 per sample",
+      "PCR product read end to end by Nanopore €15 per sample",
+      "Bacterial genome sequencing by Nanopore €90 per sample"
+    ],
     "turnaround": "Standard turnaround is 7 business days",
     "quality_standards": [],
     "source_page": "https://eurofinsgenomics.eu/en/genotyping-gene-expression/edna-analysis/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#eurofins-genomics-europe",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
+  },
+  {
+    "id": "eve-technologies",
+    "lab": "Eve Technologies",
+    "website": "evetechnologies.com",
+    "location": "Calgary, Alberta, Canada",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Proteomics and metabolomics"
+    ],
+    "runs": [
+      "Cytokine and chemokine panels, up to 96 at once",
+      "Panels for mouse, rat, pig, dog and other species",
+      "Custom multiplex panels",
+      "MSD assays"
+    ],
+    "published_prices": [
+      "Human inflammation panel, 15 cytokines CA$40.99 per sample, tested once",
+      "Human cytokine panel, 48 at once CA$76.99 per sample, tested once",
+      "Human cytokine panel, 96 at once CA$146.99 per sample, tested once",
+      "Mouse cytokine panel, 14 at once CA$38.99 per sample, tested once",
+      "Mouse cytokine panel, 35 at once CA$58.99 per sample, tested once"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.evetechnologies.com/discovery-assays/",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#eve-technologies",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "evitria",
@@ -3128,8 +3489,8 @@
       "https://www.evotec.com/news/evotec-closes-sale-of-just-evotec-biologics-toulouse-site-to-sandoz"
     ],
     "services": [
-      "Animal studies",
       "Screening and medicinal chemistry",
+      "Animal studies",
       "Structure and binding",
       "Organoids and primary cells"
     ],
@@ -3144,7 +3505,7 @@
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://www.evotec.com/solutions/drug-discovery-preclinical-development/discovery",
-    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#evotec",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#evotec",
     "last_verified": "2026-12-28"
   },
   {
@@ -3185,8 +3546,8 @@
       "https://www.epl-inc.com/"
     ],
     "services": [
-      "Animal studies",
-      "Histology and spatial"
+      "Histology and spatial",
+      "Animal studies"
     ],
     "runs": [
       "Toxicologic pathology of animal studies",
@@ -3201,7 +3562,7 @@
       "GLP"
     ],
     "source_page": "https://www.epl-inc.com/",
-    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#epl",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#epl",
     "last_verified": "2026-12-28"
   },
   {
@@ -3240,10 +3601,10 @@
       "https://www.explicyte.com/legal-notice/"
     ],
     "services": [
+      "Organoids and primary cells",
       "Sequencing",
       "Proteomics and metabolomics",
-      "Histology and spatial",
-      "Organoids and primary cells"
+      "Histology and spatial"
     ],
     "runs": [
       "Tumor killing assays (ADCC, T-cell, antigen-specific)",
@@ -3260,7 +3621,7 @@
       "ISO 9001"
     ],
     "source_page": "https://www.explicyte.com/",
-    "labweave_page": "https://labweave.co/labs/commercial/sequencing#explicyte",
+    "labweave_page": "https://labweave.co/labs/commercial/organoids-primary-cells#explicyte",
     "last_verified": "2026-12-28"
   },
   {
@@ -3475,13 +3836,17 @@
       "Sanger sequencing, 96-well plate $360 per plate",
       "Full plasmid sequencing $14 per plasmid",
       "Plasmid purification $4.00 per sample",
-      "PCR $3.50 per sample"
+      "PCR $3.50 per sample",
+      "Plasmid purification, 96-well plate $192 per plate",
+      "Plasmid purification and sequencing, 96-well plate $492 per plate",
+      "PCR and cleanup, 96-well plate $240 per plate",
+      "PCR cleanup $1.50 per sample"
     ],
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://functionalbio.com/about/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#functional-biosciences",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "fusion-antibodies",
@@ -3656,6 +4021,41 @@
     "last_verified": "2026-12-28"
   },
   {
+    "id": "genetivision",
+    "lab": "GenetiVision",
+    "website": "genetivision.com",
+    "location": "Houston, TX, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Animal studies"
+    ],
+    "runs": [
+      "Fruit fly embryos injected with your DNA",
+      "New genes at a chosen spot (PhiC31), up to 100 kb",
+      "CRISPR changes in flies",
+      "Gene traps swapped in (MiMIC and RMCE)",
+      "Flies screened, mapped and balanced"
+    ],
+    "published_prices": [
+      "Fly line, new gene, injected larvae only $230 per construct, under 20 kb",
+      "Fly line, new gene, flies that carry it $305 per construct, under 20 kb",
+      "Fly line, new gene, stable line $360 per construct, under 20 kb",
+      "Fly line, new gene of 20 to 40 kb, stable line $475 per construct, DNA prep included",
+      "Fly line, new gene of 60 to 90 kb, stable line $980 per construct, DNA prep included",
+      "Fly line, CRISPR change with a visible marker, screened $580 per project",
+      "CRISPR injection into 240 fly embryos, DNA only $230 per injection",
+      "Gene trap swapped into a MiMIC or CRIMIC fly line $825 per project",
+      "P-element fly lines mapped and balanced, up to 3 $150 per construct"
+    ],
+    "turnaround": "Injected larvae in 7 to 10 business days",
+    "quality_standards": [],
+    "source_page": "https://www.genetivision.com/TransgenicServices.html",
+    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#genetivision",
+    "last_verified": "2026-12-29"
+  },
+  {
     "id": "azenta",
     "lab": "GENEWIZ from Azenta Life Sciences",
     "website": "genewiz.com",
@@ -3713,6 +4113,30 @@
     "source_page": "https://genomescan.nl/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#genomescan",
     "last_verified": "2026-12-28"
+  },
+  {
+    "id": "genosplice",
+    "lab": "GenoSplice",
+    "website": "genosplice.com",
+    "location": "Paris, France",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Bioinformatics and data analysis"
+    ],
+    "runs": [
+      "RNA-seq and splicing data analysis",
+      "Single-cell data analysis",
+      "Whole-genome data analysis",
+      "Figures and methods for a paper"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.genosplice.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/bioinformatics#genosplice",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "genoway",
@@ -3902,13 +4326,17 @@
       "Semi-quantitative XRD $300 per sample",
       "Quantitative XRD $375 per sample",
       "TGA up to 1,000°C $450 per sample",
-      "TGA and DSC up to 1,100°C $750 per sample"
+      "TGA and DSC up to 1,100°C $750 per sample",
+      "Carbon, hydrogen and nitrogen in a solid fuel $75 per sample",
+      "Heat of combustion (BTU) $40 per sample",
+      "Mercury, direct $80 per sample",
+      "Full make-up of a solid fuel: elements, ash, water and heat $215 per sample"
     ],
     "turnaround": "15 to 20 business days for routine non-radiochemistry analyses",
     "quality_standards": [],
     "source_page": "https://www.hazenresearch.com/capabilities/analytical-laboratories",
     "labweave_page": "https://labweave.co/labs/commercial/materials-testing#hazen-research",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "hicomp",
@@ -3950,8 +4378,8 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
-      "Animal studies",
       "Histology and spatial",
+      "Animal studies",
       "Antibodies and proteins"
     ],
     "runs": [
@@ -3969,7 +4397,7 @@
       "GCP"
     ],
     "source_page": "https://www.histologix.com/services/",
-    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#histologix",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#histologix",
     "last_verified": "2026-12-28"
   },
   {
@@ -3998,6 +4426,48 @@
     "source_page": "https://www.histoservinc.com/",
     "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#histoserv",
     "last_verified": "2026-12-28"
+  },
+  {
+    "id": "histospring",
+    "lab": "HistoSpring",
+    "website": "histospring.com",
+    "location": "Springfield, MA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Histology and spatial",
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Tissue processing, embedding and sections",
+      "Special stains",
+      "Antibody stains (IHC) on a Bond machine",
+      "Fluorescent stains with one or more antibodies",
+      "Slide scans at 20x and 40x",
+      "Image analysis with HALO AI",
+      "Cells cut out of tissue by laser",
+      "Breast and ovarian tissue bank"
+    ],
+    "published_prices": [
+      "Tissue processed and put into a block $12.50 per block",
+      "H&E stain on your own slide $5 per slide",
+      "Slice cut from a paraffin block $5 per slide",
+      "IHC stain by machine, antibody and reagents extra $40 per slide",
+      "Fluorescent stain, one antibody, by machine $52 per slide",
+      "Fluorescent stain for several targets (TSA), by machine $60 per slide",
+      "Slide scan at 20x, small area $15.60 per slide",
+      "Slide scan at 40x, small area $17.80 per slide",
+      "Slide scan at 40x, large area $27 per slide",
+      "Image analysis of scanned slides (HALO AI) $180 per hour",
+      "Cells cut out of a slide by laser (LCM) $130 per hour",
+      "Slices cut from a frozen block $75 per hour"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://histospring.com/about/",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#histospring",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "histowiz",
@@ -4042,7 +4512,8 @@
     "runs": [
       "ISO 10993-18 extractables and leachables testing",
       "GLP-compliant medical device testing",
-      "Chemical tests for legal and quality compliance"
+      "Chemical tests for legal and quality compliance",
+      "Children's product tests for the US: lead, phthalates and toy safety"
     ],
     "published_prices": [],
     "turnaround": "",
@@ -4168,11 +4639,11 @@
       "https://ichorlifesciences.com/about"
     ],
     "services": [
+      "Structure and binding",
       "Animal studies",
       "Histology and spatial",
       "Antibodies and proteins",
-      "Screening and medicinal chemistry",
-      "Structure and binding"
+      "Screening and medicinal chemistry"
     ],
     "runs": [
       "Protein expression in mammalian, insect and bacterial systems",
@@ -4187,7 +4658,7 @@
     "turnaround": "Within 2 weeks",
     "quality_standards": [],
     "source_page": "https://ichorlifesciences.com/",
-    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#ichor-life-sciences",
+    "labweave_page": "https://labweave.co/labs/commercial/structure-binding#ichor-life-sciences",
     "last_verified": "2026-12-28"
   },
   {
@@ -4201,8 +4672,8 @@
       "https://www.icosagen.com/news/icosagen-completes-e45-million-expansion-bringing-therapeutic-protein-discovery-development-and-gmp-manufacturing-together-under-one-roof/"
     ],
     "services": [
-      "Cell line engineering",
-      "Antibodies and proteins"
+      "Antibodies and proteins",
+      "Cell line engineering"
     ],
     "runs": [
       "Antibody discovery and engineering",
@@ -4215,7 +4686,7 @@
     "turnaround": "3.5 weeks from sequence to protein",
     "quality_standards": [],
     "source_page": "https://www.icosagen.com/",
-    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#icosagen",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#icosagen",
     "last_verified": "2026-12-28"
   },
   {
@@ -4316,7 +4787,17 @@
       "Tissue trimming, processing and embedding (FFPE/OCT) $13 per block (regular block)",
       "FFPE sectioning $7 per slide (regular slide, 2 sections)",
       "Special staining (Group 1) $13 per slide (regular slide)",
-      "Immunohistochemistry (IHC) staining, manual $46 per slide (regular slide)"
+      "Immunohistochemistry (IHC) staining, manual $46 per slide (regular slide)",
+      "Frozen (OCT) sectioning $9 per slide (regular slide, 2 sections)",
+      "Special staining (Group 2: Gram, Prussian blue, silver, Giemsa) $19 per slide (regular slide)",
+      "Special staining (Group 3: pentachrome, melanin, TRAP) $38 per slide (regular slide)",
+      "Golgi stain with a layered scan $253 per slide (regular slide)",
+      "TUNEL stain for dying cells, fluorescent $69 per slide (regular slide)",
+      "IHC stain for two targets, by hand $92 per slide (regular slide)",
+      "Bone decalcification $13 per sample",
+      "Slide scan at 20x $13 per slide (regular slide)",
+      "Slide scan at 40x $38 per slide (regular slide)",
+      "Fluorescent slide scan at 20x $32 per color and slide, DAPI included"
     ],
     "turnaround": "About 10 business days after project confirmation, rush options on feasibility review",
     "quality_standards": [
@@ -4324,7 +4805,7 @@
     ],
     "source_page": "https://www.ihisto.io/about-us",
     "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#ihisto",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "ihp-solutions",
@@ -4345,20 +4826,20 @@
       "Wafer-level measurements"
     ],
     "published_prices": [
-      "SGB25RH multi-project wafer area €3050 per mm2",
-      "SG13C multi-project wafer area €4500 per mm2",
-      "SG13S multi-project wafer area €6300 per mm2",
-      "SG13G2 multi-project wafer area €7300 per mm2",
-      "SG13G3 multi-project wafer area €9000 per mm2",
-      "SG25H7_EPIC multi-project wafer area €9000 per mm2",
-      "SG13 back-end-only multi-project wafer area €1300 per mm2",
-      "SG25 H7PIC photonics multi-project wafer area €3800 per mm2"
+      "SGB25RH multi-project wafer area €3,050 per mm2",
+      "SG13C multi-project wafer area €4,500 per mm2",
+      "SG13S multi-project wafer area €6,300 per mm2",
+      "SG13G2 multi-project wafer area €7,300 per mm2",
+      "SG13G3 multi-project wafer area €9,000 per mm2",
+      "SG25H7_EPIC multi-project wafer area €9,000 per mm2",
+      "SG13 back-end-only multi-project wafer area €1,300 per mm2",
+      "SG25 H7PIC photonics multi-project wafer area €3,800 per mm2"
     ],
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://www.ihp-microelectronics.com/services/research-and-prototyping-service",
     "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#ihp-solutions",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "imavita",
@@ -4448,21 +4929,27 @@
       "https://www.genetargeting.com/"
     ],
     "services": [
-      "Animal studies"
+      "Animal studies",
+      "Sequencing"
     ],
     "runs": [
       "Knockout mouse models",
       "Knockin mouse models",
       "Conditional knockout mice",
       "Humanized mouse models",
-      "Phenotyping and PK/PD studies in mice"
+      "Phenotyping and PK/PD studies in mice",
+      "Mouse genotyping by PCR"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Mouse genotyping, one PCR $10 per tail",
+      "Mouse genotyping, two PCRs $15 per tail",
+      "Mouse genotyping, one PCR and DNA sequencing $20 per tail"
+    ],
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://www.genetargeting.com/about-itl/",
     "labweave_page": "https://labweave.co/labs/commercial/animal-studies#ingenious-targeting",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "innoser",
@@ -4561,12 +5048,16 @@
       "Peptide libraries and arrays",
       "Peptides with a wide range of modifications"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Peptide, over 95% pure, 1 to 4 mg £8.86 per amino acid",
+      "Peptide, over 95% pure, 15 to 19 mg £12.71 per amino acid",
+      "Peptide, not purified, 1 to 4 mg £3.29 per amino acid"
+    ],
     "turnaround": "10 to 20 days",
     "quality_standards": [],
     "source_page": "https://insightbio.com/CustomServices/CustomPeptideServices",
     "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#insight-biotechnology",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "intertek",
@@ -4577,8 +5068,8 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
-      "Proteomics and metabolomics",
-      "Materials testing and analysis"
+      "Materials testing and analysis",
+      "Proteomics and metabolomics"
     ],
     "runs": [
       "Extractables and leachables assessment",
@@ -4589,12 +5080,18 @@
       "Post-translational modification studies",
       "Higher-order structure of proteins",
       "NMR spectroscopy",
-      "Molecular structure elucidation"
+      "Molecular structure elucidation",
+      "Toy and children's product tests for the US and Europe"
     ],
     "published_prices": [
       "Carbon, hydrogen, nitrogen $57 per sample",
       "Direct oxygen $57 per sample",
-      "FTIR $275 per sample"
+      "FTIR $275 per sample",
+      "Sulfur $52 per sample",
+      "All common metals by ICP-OES, 40 to 60 elements $695 per sample",
+      "All common metals by ICP-MS, 63 elements $988 per sample",
+      "Anions by ion chromatography, 7 of them $266 per sample",
+      "Water by Karl Fischer (coulometric) $79 per sample"
     ],
     "turnaround": "",
     "quality_standards": [
@@ -4602,8 +5099,8 @@
       "GLP"
     ],
     "source_page": "https://www.intertek.com/pharmaceutical/analysis/extractables-leachables/",
-    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#intertek",
-    "last_verified": "2026-12-28"
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#intertek",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "invivo-biosystems",
@@ -4858,12 +5355,25 @@
       "Honey and pollen identification",
       "Quantitative PCR for single species"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Water eDNA, one group of species, sampling kit included $95 per sample",
+      "Water eDNA, two groups of species, sampling kit included $155 per sample",
+      "Water eDNA, three groups of species, sampling kit included $210 per sample",
+      "One species by qPCR, with a test they already have $55 per sample",
+      "Animal diet from droppings, one group of species $90 per sample",
+      "Air eDNA, one group of species, filter included $120 per sample",
+      "Honey and pollen, the plants in it $95 per sample",
+      "Plant health, one group of bacteria, fungi or water molds $95 per sample",
+      "Fecal source tracking, six possible hosts and E. coli $135 per sample",
+      "Two species by qPCR, with tests they already have $100 per sample",
+      "Animal diet from droppings, two groups of species $150 per sample",
+      "Setup of a published qPCR test for a new species $1,050 per test"
+    ],
     "turnaround": "",
     "quality_standards": [],
-    "source_page": "https://jonahventures.com/",
+    "source_page": "https://jonahventures.com/pricing/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#jonah-ventures",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "jordi-labs",
@@ -4952,6 +5462,7 @@
     "owner_source": [],
     "services": [
       "Animal studies",
+      "Cell line engineering",
       "Screening and medicinal chemistry"
     ],
     "runs": [
@@ -4959,14 +5470,25 @@
       "Mammalian gene mutation (mouse lymphoma assay)",
       "Chromosome aberration test",
       "Micronucleus test",
-      "Rodent bone marrow micronucleus"
+      "Rodent bone marrow micronucleus",
+      "Human and mouse cell line authentication",
+      "Mycoplasma test",
+      "G-banded karyotyping"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Human cell line, STR data only $80 per sample",
+      "Human cell line, signed STR profile $110 per sample",
+      "Human cell line, compared with a database profile $240 per sample",
+      "Mouse cell line, STR data only $100 per sample",
+      "Mouse cell line, signed STR profile $130 per sample",
+      "Mycoplasma test by qPCR $48 per sample",
+      "G-banded karyotype, human cells $500 per sample"
+    ],
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://www.labcorp.com/biopharma/nonclinical/disciplines/toxicology/genetic",
     "labweave_page": "https://labweave.co/labs/commercial/animal-studies#labcorp",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "lc-sciences",
@@ -5005,9 +5527,9 @@
       "https://www.leadxpro.com/"
     ],
     "services": [
+      "Structure and binding",
       "Antibodies and proteins",
-      "Screening and medicinal chemistry",
-      "Structure and binding"
+      "Screening and medicinal chemistry"
     ],
     "runs": [
       "Protein expression and purification",
@@ -5020,7 +5542,7 @@
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://leadxpro.com/services/",
-    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#leadxpro",
+    "labweave_page": "https://labweave.co/labs/commercial/structure-binding#leadxpro",
     "last_verified": "2026-12-28"
   },
   {
@@ -5470,11 +5992,22 @@
       "Acute toxicity studies in rats"
     ],
     "published_prices": [
-      "Ames test, 5 strains $8300 per product",
-      "Eye irritation, lab-grown tissue $3520 per product",
-      "Phototoxicity on cells (3T3) $5600 per product",
-      "Skin allergy on human cells (h-CLAT) $8900 per product",
-      "Acute oral toxicity, 3 to 5 rats $2700 per product"
+      "Ames test, 5 strains $8,300 per product",
+      "Eye irritation, lab-grown tissue $3,520 per product",
+      "Phototoxicity on cells (3T3) $5,600 per product",
+      "Skin allergy on human cells (h-CLAT) $8,900 per product",
+      "Acute oral toxicity, 3 to 5 rats $2,700 per product",
+      "Skin irritation, lab-grown skin (EpiDerm) $4,280 per product",
+      "Skin corrosion, lab-grown skin (EpiDerm) $3,810 per product",
+      "Skin corrosion, Corrositex $1,900 per product",
+      "Eye damage on cow corneas (BCOP) $2,900 per product",
+      "Skin allergy, KeratinoSens, not GLP $7,400 per product",
+      "Skin allergy in mice, lymph nodes (LLNA) $9,700 per product",
+      "Skin allergy in guinea pigs (Buehler) $14,100 per product",
+      "Skin allergy in guinea pigs (maximization test) $17,400 per product",
+      "Acute skin toxicity, limit test in 10 rats $2,600 per product",
+      "Skin irritation in 3 rabbits, 3 days $2,380 per product",
+      "Eye irritation in 3 rabbits, 3 days $2,100 per product"
     ],
     "turnaround": "",
     "quality_standards": [
@@ -5482,7 +6015,7 @@
     ],
     "source_page": "https://mbresearch.com/",
     "labweave_page": "https://labweave.co/labs/commercial/animal-studies#mb-research-labs",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "md-biosciences",
@@ -5655,13 +6188,20 @@
     ],
     "published_prices": [
       "Lipid profiling, over 300 species, cells or biofluids €150 per sample",
-      "Targeted nucleotide panel, 102 metabolites, cells or biofluids €95 per sample"
+      "Targeted nucleotide panel, 102 metabolites, cells or biofluids €95 per sample",
+      "Untargeted metabolomics, cells or biofluids €120 per sample",
+      "Amino acids and acylcarnitines, 55 metabolites, cells or biofluids €75 per sample",
+      "Short-chain fatty acids, 7 of them, cells or biofluids €80 per sample",
+      "Short-chain fatty acids, 7 of them, feces €100 per sample",
+      "Free fatty acids, 26 of them, cells or biofluids €80 per sample",
+      "Steroid and thyroid hormones, 24 of them, cells or biofluids €75 per sample",
+      "Isotope tracing, cells or biofluids €105 per sample"
     ],
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://www.metabonet.com/",
     "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#metabonet",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "metrion-biosciences",
@@ -5674,8 +6214,8 @@
       "https://www.metrionbiosciences.com/"
     ],
     "services": [
-      "Screening and medicinal chemistry",
-      "Electrophysiology"
+      "Electrophysiology",
+      "Screening and medicinal chemistry"
     ],
     "runs": [
       "Ion channel screening assays",
@@ -5688,7 +6228,7 @@
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://metrionbiosciences.com/contact/",
-    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#metrion-biosciences",
+    "labweave_page": "https://labweave.co/labs/commercial/electrophysiology#metrion-biosciences",
     "last_verified": "2026-12-28"
   },
   {
@@ -5896,13 +6436,18 @@
       "Oxygen, single $70 per sample",
       "Sulfur, single $45 per sample",
       "Fluorine, single $70 per sample",
-      "Total ash, single $30 per sample"
+      "Total ash, single $30 per sample",
+      "Chlorine, single $45 per sample",
+      "Bromine, single $45 per sample",
+      "Phosphorus, single $70 per sample",
+      "Iodine, single $70 per sample",
+      "CHN analysis, duplicate $86 per sample"
     ],
     "turnaround": "3 to 4 business days",
     "quality_standards": [],
     "source_page": "https://midwestmicrolab.com/",
     "labweave_page": "https://labweave.co/labs/commercial/materials-testing#midwest-microlab",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "mikroanalytisches-labor-kolbe",
@@ -6030,6 +6575,32 @@
     "last_verified": "2026-12-28"
   },
   {
+    "id": "mouse-genotype",
+    "lab": "Mouse Genotype",
+    "website": "mousegenotype.com",
+    "location": "Escondido, California, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Sequencing"
+    ],
+    "runs": [
+      "Mouse genotyping by PCR",
+      "DNA extraction from tail, ear, toe and embryo samples",
+      "New genotyping tests set up for you"
+    ],
+    "published_prices": [
+      "Mouse genotyping, DNA work and one PCR $6.50 per sample",
+      "Mouse genotyping, each further PCR $2.50 per sample"
+    ],
+    "turnaround": "3 days",
+    "quality_standards": [],
+    "source_page": "https://www.mousegenotype.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#mouse-genotype",
+    "last_verified": "2026-12-29"
+  },
+  {
     "id": "mr-dna",
     "lab": "MR DNA (Molecular Research LP)",
     "website": "mrdnalab.com",
@@ -6051,12 +6622,18 @@
       "Amplicon sequencing",
       "16S ribosomal sequencing"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Any genome, 10 million read pairs, raw data $250 per sample",
+      "Any genome, 30 million read pairs, raw data $300 per sample",
+      "Bacterial genome by PacBio long reads, light from $500 per sample",
+      "Long reads added to close the gaps in a bacterial genome $600 per sample",
+      "Bacterial genome put together and its genes marked $50 per genome"
+    ],
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://www.mrdnalab.com/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#mr-dna",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "ms-bioworks",
@@ -6204,8 +6781,8 @@
       "https://www.neuroscienceassociates.com/contact/"
     ],
     "services": [
-      "Animal studies",
-      "Histology and spatial"
+      "Histology and spatial",
+      "Animal studies"
     ],
     "runs": [
       "Brain and spinal cord tissue sectioning",
@@ -6219,7 +6796,7 @@
       "GLP"
     ],
     "source_page": "https://www.neuroscienceassociates.com/",
-    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#neuroscience-associates",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#neuroscience-associates",
     "last_verified": "2026-12-28"
   },
   {
@@ -6297,6 +6874,34 @@
     "last_verified": "2026-12-28"
   },
   {
+    "id": "northgene",
+    "lab": "NorthGene",
+    "website": "northgene.co.uk",
+    "location": "Deeside, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Cell line engineering"
+    ],
+    "runs": [
+      "Cell line authentication with 24 STR markers",
+      "Mycoplasma testing",
+      "Sterility testing",
+      "Mixture and species analysis"
+    ],
+    "published_prices": [
+      "Cell line authentication from £95 per sample"
+    ],
+    "turnaround": "5 working days for cell line authentication",
+    "quality_standards": [
+      "ISO 17025"
+    ],
+    "source_page": "https://www.northgene.co.uk/cell-line-authentication/",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#northgene",
+    "last_verified": "2026-12-29"
+  },
+  {
     "id": "novalix",
     "lab": "Novalix",
     "website": "novalix.com",
@@ -6339,12 +6944,14 @@
       "RNA sequencing",
       "Metagenome sequencing"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Whole-plasmid sequencing, Europe €9.90 per plasmid, the next day"
+    ],
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://eu.novogene.com/services/genomics/animal-plant-whole-genome-sequencing",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#novogene",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "novoprolabs",
@@ -6363,12 +6970,14 @@
       "Glycopeptide synthesis",
       "Fmoc solid-phase synthesis"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Peptide library, to find where an antibody binds from $25 per peptide"
+    ],
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://novoprolabs.com/custom-peptide-synthesis/",
     "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#novoprolabs",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "nsl-analytical",
@@ -6434,8 +7043,8 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
-      "Structure and binding",
-      "Materials testing and analysis"
+      "Materials testing and analysis",
+      "Structure and binding"
     ],
     "runs": [
       "NMR spectroscopy",
@@ -6447,13 +7056,17 @@
     "published_prices": [
       "H-1 NMR, routine $53 per sample",
       "P-31 NMR, routine $53 per sample",
-      "CHN analysis, single $43 per sample"
+      "CHN analysis, single $43 per sample",
+      "C-13 NMR, routine $70 per sample",
+      "F-19 NMR, routine $72 per sample",
+      "2D NMR (COSY, HSQC, HMBC or NOESY) $250 per experiment",
+      "Mass by ESI-MS, direct injection $45 per sample"
     ],
     "turnaround": "24 hours for routine H-1 and P-31 NMR",
     "quality_standards": [],
     "source_page": "https://www.numegalabs.com/pricing.html",
-    "labweave_page": "https://labweave.co/labs/commercial/structure-binding#numega-resonance-labs",
-    "last_verified": "2026-12-28"
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#numega-resonance-labs",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "nuvisan",
@@ -6513,6 +7126,31 @@
     "source_page": "https://olink.com/services/olink-analysis-services",
     "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#olink",
     "last_verified": "2026-12-28"
+  },
+  {
+    "id": "omiics",
+    "lab": "Omiics",
+    "website": "omiics.com",
+    "location": "Aarhus, Denmark",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Sequencing",
+      "Bioinformatics and data analysis"
+    ],
+    "runs": [
+      "Total RNA-seq",
+      "Small RNA and tRNA sequencing",
+      "Circular RNA analysis",
+      "Low-input RNA-seq"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://omiics.com",
+    "labweave_page": "https://labweave.co/labs/commercial/sequencing#omiics",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "oncodesign-services",
@@ -6682,6 +7320,36 @@
     "last_verified": "2026-12-28"
   },
   {
+    "id": "pacific-immunology",
+    "lab": "Pacific Immunology",
+    "website": "pacificimmunology.com",
+    "location": "Ramona, CA, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Antibodies and proteins"
+    ],
+    "runs": [
+      "Polyclonal antibodies from rabbits, chickens or goats",
+      "Antibodies against a peptide it makes for you",
+      "Antibodies purified on their own target",
+      "Antibodies that see a phosphorylated site",
+      "Antibody labeling and purification"
+    ],
+    "published_prices": [
+      "Polyclonal antibody against your own protein from $1,195 per project, in 13 weeks",
+      "Polyclonal antibody against a peptide, peptide included from $1,695 per project, in 13 weeks",
+      "Peptide antibody from 2 rabbits, purified on its target $2,095 per project, in 13 weeks",
+      "Antibody for a phosphorylated site, from 2 rabbits, purified $2,995 per project, in 13 weeks"
+    ],
+    "turnaround": "13 weeks for a polyclonal antibody",
+    "quality_standards": [],
+    "source_page": "https://www.pacificimmunology.com/services/custom-antibody-production-services/",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#pacific-immunology",
+    "last_verified": "2026-12-29"
+  },
+  {
     "id": "packgene",
     "lab": "PackGene",
     "website": "packgene.com",
@@ -6698,12 +7366,15 @@
       "Research-grade plasmid preparation",
       "Cell culture, small animal and NHP grade AAV"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Vectors built for you, 10 a month, any size $299 per month",
+      "Vectors built for you, 30 a month, any size $999 per month"
+    ],
     "turnaround": "7 business days",
     "quality_standards": [],
     "source_page": "https://www.packgene.com/",
     "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#packgene",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "panome-bio",
@@ -6716,8 +7387,8 @@
       "https://www.panomebio.com/"
     ],
     "services": [
-      "Cell line engineering",
-      "Proteomics and metabolomics"
+      "Proteomics and metabolomics",
+      "Cell line engineering"
     ],
     "runs": [
       "Untargeted metabolomics and lipidomics",
@@ -6729,7 +7400,7 @@
     "turnaround": "As little as 4-6 weeks",
     "quality_standards": [],
     "source_page": "https://panomebio.com/",
-    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#panome-bio",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#panome-bio",
     "last_verified": "2026-12-28"
   },
   {
@@ -6855,20 +7526,32 @@
       "Whole-plasmid sequencing",
       "RNA-seq with analysis",
       "16S, 18S and ITS microbiome sequencing",
-      "Shotgun metagenomics"
+      "Shotgun metagenomics",
+      "Genomes of bacteria, yeast, plants and animals, put together",
+      "Check of a CRISPR edit"
     ],
     "published_prices": [
       "RNA-seq with analysis $50 academic, $80 industry per sample",
       "Whole-plasmid sequencing under 25 kb $15 per purified sample",
       "Shotgun microbiome sequencing from $90 per sample",
       "Whole-plasmid sequencing, 25 to 125 kb $30 per plasmid",
-      "Whole-plasmid sequencing from a colony $20 per plasmid"
+      "Whole-plasmid sequencing from a colony $20 per plasmid",
+      "Bacterial genome, assembled, up to 7 Mb $90 per sample, in 1 business day",
+      "Bacterial genome by long and short reads, assembled $165 per sample, in 6 to 8 business days",
+      "Yeast genome, assembled, up to 20 Mb $150 per sample, in 1 business day",
+      "Genome of 20 to 60 Mb, such as a fungus $250 per sample",
+      "Genome of 75 to 250 Mb, such as a fly $500 per sample",
+      "Genome of 300 to 750 Mb, such as a small plant $1,000 per sample, assembled in 1 to 4 weeks",
+      "Genome of 1 to 3.3 Gb, one full flow cell $1,750 per sample",
+      "How well a CRISPR edit worked, down to 1% $30 per sample, the next day",
+      "How well a CRISPR edit worked, down to 0.1% $60 per sample, the next day",
+      "Full 16S gene by long reads, 5 thousand reads $45 per sample, in 1 business day"
     ],
     "turnaround": "RNA-seq results in 3 days",
     "quality_standards": [],
     "source_page": "https://plasmidsaurus.com/plasmids",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#plasmidsaurus",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "poochon",
@@ -6879,8 +7562,8 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
-      "Sequencing",
-      "Proteomics and metabolomics"
+      "Proteomics and metabolomics",
+      "Sequencing"
     ],
     "runs": [
       "Sanger DNA sequencing",
@@ -6895,7 +7578,7 @@
     "turnaround": "3 business days for a la carte protein services such as SDS-PAGE",
     "quality_standards": [],
     "source_page": "https://www.poochonscientific.com/services/protein-mass-spectrometry/a-la-carte/",
-    "labweave_page": "https://labweave.co/labs/commercial/sequencing#poochon",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#poochon",
     "last_verified": "2026-12-28"
   },
   {
@@ -7020,13 +7703,32 @@
     "published_prices": [
       "Proton (1H) NMR, no interpretation $95 per sample",
       "Carbon (13C) NMR of a small molecule, no interpretation $326 per sample",
-      "Purity of a small molecule by quantitative NMR $250 per sample"
+      "Purity of a small molecule by quantitative NMR $250 per sample",
+      "DEPT NMR, no interpretation $125 per sample",
+      "Alcohol content of a drink $45 per sample",
+      "Aloe vera, identity only $225 per sample",
+      "Krill oil or lecithin raw material, phospholipids $365 per sample",
+      "Alginate by ASTM F2259 $360 per sample",
+      "Chitosan by ASTM F2260 $360 per sample",
+      "NMR overnight, small or weak samples $450 per run",
+      "Alcohol and organic acids in a drink $85 per sample",
+      "Full chemical fingerprint of a drink, over 40 values $225 per sample",
+      "Hand sanitizer, ethanol and methanol $60 per sample",
+      "Hemp flower, cannabinoids by HPLC $95 per sample",
+      "CBD oil or tincture, CBD content $135 per sample",
+      "Turmeric, curcuminoids $200 per sample",
+      "Tea, catechins and caffeine $250 per sample",
+      "Coffee, chlorogenic acids and caffeine $250 per sample",
+      "Hops, alpha and beta acids $200 per sample",
+      "Peppers, capsaicin $200 per sample",
+      "Broccoli extract, sulforaphane $200 per sample",
+      "Aloe vera powder, full analysis $275 per sample"
     ],
     "turnaround": "3 to 5 business days",
     "quality_standards": [],
     "source_page": "https://process-nmr.com/",
     "labweave_page": "https://labweave.co/labs/commercial/materials-testing#process-nmr-associates",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "proimmune",
@@ -7076,14 +7778,14 @@
     ],
     "published_prices": [
       "Mouse monoclonal antibody, 2 cell lines $6,995 per project",
-      "Peptide made and attached to a carrier $1000 per peptide",
+      "Peptide made and attached to a carrier $1,000 per peptide",
       "A third cell line $500 per cell line"
     ],
     "turnaround": "14 weeks for a mouse monoclonal antibody",
     "quality_standards": [],
     "source_page": "https://www.promab.com/mouse-monoclonal-antibodies",
     "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#promab",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "promega",
@@ -7173,8 +7875,8 @@
       "https://www.proteogenix.science/privacy-policy/"
     ],
     "services": [
-      "Cell line engineering",
       "Antibodies and proteins",
+      "Cell line engineering",
       "Structure and binding"
     ],
     "runs": [
@@ -7195,7 +7897,7 @@
       "ISO 14001"
     ],
     "source_page": "https://www.proteogenix.science/",
-    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#proteogenix",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#proteogenix",
     "last_verified": "2026-12-28"
   },
   {
@@ -7276,9 +7978,9 @@
       "https://www.proteros.com/imprint/"
     ],
     "services": [
+      "Structure and binding",
       "Antibodies and proteins",
-      "Screening and medicinal chemistry",
-      "Structure and binding"
+      "Screening and medicinal chemistry"
     ],
     "runs": [
       "X-ray crystallography",
@@ -7291,7 +7993,7 @@
     "turnaround": "",
     "quality_standards": [],
     "source_page": "https://www.proteros.com/structural-biology-services",
-    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#proteros",
+    "labweave_page": "https://labweave.co/labs/commercial/structure-binding#proteros",
     "last_verified": "2026-12-28"
   },
   {
@@ -7406,12 +8108,25 @@
       "Plasmid preparation",
       "Custom mRNA in lipid nanoparticles"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Whole-plasmid sequencing, common plasmid under 12 kb $4.99 per plasmid, overnight",
+      "Whole-plasmid sequencing, any plasmid under 25 kb $15 per plasmid, overnight",
+      "PCR product read end to end, about 1 thousand reads $4.99 per sample, overnight",
+      "PCR product read end to end, about 2 thousand reads $15 per sample, overnight",
+      "Bacterial genome by Nanopore, 30 to 50 times over from $90 per sample, in 1 to 2 business days",
+      "Yeast genome by Nanopore, 30 to 50 times over $150 per sample",
+      "16S gene of one strain, to name it from $20 per sample, in 2 to 4 business days",
+      "16S V3/V4 sequencing of a community from $30 per sample, in 2 to 4 business days",
+      "Full 16S gene of a community, by long reads from $30 per sample, in 2 to 4 business days",
+      "Sanger sequencing, one sample from $4 per sample, overnight",
+      "Sanger sequencing, full plate with primers mixed in $349 per plate",
+      "Sanger sequencing straight from a yeast colony from $15 per sample, overnight"
+    ],
     "turnaround": "2-week turnaround for plasmid prep and mRNA-LNP",
     "quality_standards": [],
     "source_page": "https://www.quintarabio.com/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#quintara",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "rapid-novor",
@@ -7425,8 +8140,8 @@
       "https://www.rapidnovor.com/about/"
     ],
     "services": [
-      "Proteomics and metabolomics",
       "Antibodies and proteins",
+      "Proteomics and metabolomics",
       "Structure and binding"
     ],
     "runs": [
@@ -7442,7 +8157,7 @@
     "turnaround": "2 to 3 weeks for most REmAb projects",
     "quality_standards": [],
     "source_page": "https://www.rapidnovor.com/about/partner-program/",
-    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#rapid-novor",
+    "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#rapid-novor",
     "last_verified": "2026-12-28"
   },
   {
@@ -7454,8 +8169,8 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
-      "Cell line engineering",
       "Proteomics and metabolomics",
+      "Cell line engineering",
       "Antibodies and proteins"
     ],
     "runs": [
@@ -7476,7 +8191,7 @@
       "GMP"
     ],
     "source_page": "https://www.raybiotech.com/cro-services",
-    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#raybiotech",
+    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#raybiotech",
     "last_verified": "2026-12-28"
   },
   {
@@ -7488,8 +8203,8 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
-      "Animal studies",
-      "Screening and medicinal chemistry"
+      "Screening and medicinal chemistry",
+      "Animal studies"
     ],
     "runs": [
       "Kinase screening",
@@ -7505,7 +8220,7 @@
       "ISO 9001"
     ],
     "source_page": "https://www.reactionbiology.com/about/our-company/",
-    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#reaction-biology",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#reaction-biology",
     "last_verified": "2026-12-28"
   },
   {
@@ -7794,12 +8509,71 @@
       "Peptide library services",
       "GMP and API peptides"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Peptide library, 1 mg of each peptide or more from $25 per peptide",
+      "Polyclonal antibody, antigen design included from $1,295 per project, in 57 days"
+    ],
     "turnaround": "1 to 2 weeks crude, 2 to 4 weeks purified",
     "quality_standards": [],
     "source_page": "https://rssynthesis.com/custom-peptide-synthesis/",
     "labweave_page": "https://labweave.co/labs/commercial/antibodies-proteins#rs-synthesis",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
+  },
+  {
+    "id": "saffron-scientific",
+    "lab": "Saffron Scientific Histology Services",
+    "website": "saffronscientific.com",
+    "location": "Carbondale, IL, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Histology and spatial"
+    ],
+    "runs": [
+      "Tissue of animals, plants and people put into blocks",
+      "H&E and special stains",
+      "Frozen sections",
+      "Bone and teeth softened and cut",
+      "Animal tissue read by a veterinary pathologist"
+    ],
+    "published_prices": [
+      "Tissue to a block with one H&E slide $13 per block",
+      "Tissue put into a block, no slide $10 per block",
+      "Slice cut from a paraffin block, first slide $4 per slide, $3 for each next one",
+      "H&E, safranin O, oil red O or toluidine blue stain $5 per slide",
+      "Special stain, such as trichrome, Gram or Giemsa $12 per slide",
+      "Special stain, such as silver (GMS) or iron $15 per slide",
+      "Animal tissue read by a pathologist, 1 or 2 sites $60 per case"
+    ],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.saffronscientific.com/about/",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#saffron-scientific",
+    "last_verified": "2026-12-29"
+  },
+  {
+    "id": "sampled",
+    "lab": "Sampled",
+    "website": "sampled.com",
+    "location": "Piscataway, NJ, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Storage of biological samples from room temperature to liquid nitrogen",
+      "PBMC isolation",
+      "Sample tracking"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://sampled.com/services/store/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#sampled",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "sapient",
@@ -7840,8 +8614,8 @@
       "https://www.saromics.com/"
     ],
     "services": [
-      "Screening and medicinal chemistry",
-      "Structure and binding"
+      "Structure and binding",
+      "Screening and medicinal chemistry"
     ],
     "runs": [
       "X-ray crystallography of protein-ligand complexes",
@@ -7854,7 +8628,7 @@
     "turnaround": "2 to 8 weeks for ligand-complex structure determination",
     "quality_standards": [],
     "source_page": "https://www.saromics.com/saromics-biostructures-contact/",
-    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#saromics-biostructures",
+    "labweave_page": "https://labweave.co/labs/commercial/structure-binding#saromics-biostructures",
     "last_verified": "2026-12-28"
   },
   {
@@ -7883,6 +8657,31 @@
     "last_verified": "2026-12-28"
   },
   {
+    "id": "sciberg",
+    "lab": "SciBerg",
+    "website": "sciberg.com",
+    "location": "Mannheim, Germany",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Bioinformatics and data analysis"
+    ],
+    "runs": [
+      "RNA-seq data analysis",
+      "Single-cell RNA-seq data analysis",
+      "Genome and exome variant analysis",
+      "ChIP-seq and ATAC-seq data analysis",
+      "Figures and methods for a paper"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.sciberg.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/bioinformatics#sciberg",
+    "last_verified": "2026-12-29"
+  },
+  {
     "id": "science-foundry",
     "lab": "Science Foundry",
     "website": "science.xyz",
@@ -7900,14 +8699,39 @@
       "Custom process development",
       "Volume wafer production"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Shared MEMS wafer run, standard process from $13,520 per run"
+    ],
     "turnaround": "",
     "quality_standards": [
       "ISO9001:2015"
     ],
     "source_page": "https://science.xyz/services/foundry/mems/standard-technologies",
     "labweave_page": "https://labweave.co/labs/commercial/nanofabrication#science-foundry",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
+  },
+  {
+    "id": "scisafe",
+    "lab": "SciSafe",
+    "website": "scisafe.com",
+    "location": "East Brunswick, NJ, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Storage of biological samples from room temperature to liquid nitrogen",
+      "Sample management",
+      "Cold chain shipping"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.scisafe.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#scisafe",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "seqcenter",
@@ -7935,13 +8759,19 @@
       "Messenger RNA-seq, 25 million reads $160 per sample",
       "Total RNA-seq, 100 million reads $260 per sample",
       "Human or mouse genome at 30x $500 per sample",
-      "16S or ITS sequencing, 20 thousand reads $45 per sample"
+      "16S or ITS sequencing, 20 thousand reads $45 per sample",
+      "Messenger RNA-seq, 100 million reads $235 per sample",
+      "Total RNA-seq of bacteria, 12 million reads $160 per sample",
+      "Bacterial genome under 5 million letters $65 per sample",
+      "Yeast genome, 650 million letters read $90 per sample",
+      "Human or mouse genome at 60x $900 per sample",
+      "16S or ITS sequencing, 100 thousand reads $75 per sample"
     ],
     "turnaround": "2 weeks or less",
     "quality_standards": [],
     "source_page": "https://www.seqcenter.com/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#seqcenter",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "seqcoast-genomics",
@@ -8006,6 +8836,32 @@
     "source_page": "https://www.seqmatic.com/services/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#seqmatic",
     "last_verified": "2026-12-28"
+  },
+  {
+    "id": "sequentia-biotech",
+    "lab": "Sequentia Biotech",
+    "website": "sequentiabiotech.com",
+    "location": "Barcelona, Spain",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Bioinformatics and data analysis"
+    ],
+    "runs": [
+      "RNA-seq data analysis",
+      "Microbiome and metagenome data analysis",
+      "Proteomics data analysis",
+      "Software for sequencing data"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [
+      "ISO 13485"
+    ],
+    "source_page": "https://www.sequentiabiotech.com/bioinformatics-consulting/",
+    "labweave_page": "https://labweave.co/labs/commercial/bioinformatics#sequentia-biotech",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "seracare",
@@ -8121,8 +8977,8 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
-      "Proteomics and metabolomics",
-      "Materials testing and analysis"
+      "Materials testing and analysis",
+      "Proteomics and metabolomics"
     ],
     "runs": [
       "Extractables and leachables for medical devices",
@@ -8131,7 +8987,8 @@
       "Simulated use studies",
       "Toxicological risk assessment",
       "Peptide mapping by mass spectrometry",
-      "Glycosylation and modification analysis"
+      "Glycosylation and modification analysis",
+      "Children's product tests under the US CPSIA rules"
     ],
     "published_prices": [],
     "turnaround": "",
@@ -8140,7 +8997,7 @@
       "cGMP"
     ],
     "source_page": "https://www.sgs.com/en-us/services/extractables-and-leachables-in-medical-devices",
-    "labweave_page": "https://labweave.co/labs/commercial/proteomics-metabolomics#sgs-usa",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#sgs-usa",
     "last_verified": "2026-12-28"
   },
   {
@@ -8275,6 +9132,39 @@
     "last_verified": "2026-12-28"
   },
   {
+    "id": "spectral-data-services",
+    "lab": "Spectral Data Services",
+    "website": "sdsnmr.com",
+    "location": "Champaign, IL, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Materials testing and analysis"
+    ],
+    "runs": [
+      "NMR of liquids, solids and gases",
+      "Purity by NMR (qNMR)",
+      "Solid-state NMR of crystal forms and polymers",
+      "NMR testing under GMP and GLP",
+      "Method validation"
+    ],
+    "published_prices": [
+      "NMR at 270 MHz, basic reading included $130 per hour, $100 minimum",
+      "NMR at 360 MHz, basic reading included $145 per hour, $100 minimum",
+      "NMR at 400 MHz, basic reading included $150 per hour, $100 minimum",
+      "NMR overnight, rush $170 per hour"
+    ],
+    "turnaround": "Less than 5 business days",
+    "quality_standards": [
+      "GLP",
+      "GMP"
+    ],
+    "source_page": "https://www.sdsnmr.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/materials-testing#spectral-data-services",
+    "last_verified": "2026-12-29"
+  },
+  {
     "id": "spectral-service",
     "lab": "Spectral Service",
     "website": "spectralservice.de",
@@ -8342,8 +9232,8 @@
       "https://ampersandcapital.com/about/"
     ],
     "services": [
-      "Animal studies",
-      "Histology and spatial"
+      "Histology and spatial",
+      "Animal studies"
     ],
     "runs": [
       "Necropsy support",
@@ -8359,7 +9249,7 @@
       "GLP"
     ],
     "source_page": "https://www.stagebio.com/company-overview",
-    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#stagebio",
+    "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#stagebio",
     "last_verified": "2026-12-28"
   },
   {
@@ -8525,9 +9415,9 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
+      "Screening and medicinal chemistry",
       "Cell line engineering",
       "Antibodies and proteins",
-      "Screening and medicinal chemistry",
       "Structure and binding",
       "Organoids and primary cells",
       "Electrophysiology"
@@ -8547,7 +9437,7 @@
       "ISO 27001"
     ],
     "source_page": "https://www.sygnaturediscovery.com/",
-    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#sygnature-discovery",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#sygnature-discovery",
     "last_verified": "2026-12-28"
   },
   {
@@ -8562,8 +9452,8 @@
       "https://keensight.com/contact"
     ],
     "services": [
-      "Animal studies",
-      "Screening and medicinal chemistry"
+      "Screening and medicinal chemistry",
+      "Animal studies"
     ],
     "runs": [
       "Medicinal and synthetic chemistry for hit-to-lead",
@@ -8581,7 +9471,7 @@
       "AAALAC"
     ],
     "source_page": "https://symeres.com/",
-    "labweave_page": "https://labweave.co/labs/commercial/animal-studies#symeres",
+    "labweave_page": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#symeres",
     "last_verified": "2026-12-28"
   },
   {
@@ -8618,8 +9508,8 @@
     "owner_country": "",
     "owner_source": [],
     "services": [
-      "Sequencing",
       "Genes, plasmids and mRNA",
+      "Sequencing",
       "Antibodies and proteins"
     ],
     "runs": [
@@ -8639,8 +9529,42 @@
     "turnaround": "5 business days for a standard hybridoma",
     "quality_standards": [],
     "source_page": "https://synbio-tech.com/hybridoma-cells-antibody-sequencing",
-    "labweave_page": "https://labweave.co/labs/commercial/sequencing#synbio-technologies",
+    "labweave_page": "https://labweave.co/labs/commercial/genes-plasmids-mrna#synbio-technologies",
     "last_verified": "2026-12-28"
+  },
+  {
+    "id": "teiko",
+    "lab": "Teiko",
+    "website": "teiko-labs.com",
+    "location": "Salt Lake City, UT, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Organoids and primary cells"
+    ],
+    "runs": [
+      "Immune cells of trial patients counted by mass and spectral cytometry",
+      "Panels of 25 or 41 markers",
+      "Panels built from your own list of markers",
+      "Gating, statistics and clusters in an online dashboard",
+      "Blood collection kits that keep cells for months"
+    ],
+    "published_prices": [
+      "Blood cell panel you put together, starting price from $470 per sample, from 20 samples a run",
+      "Full 25- or 41-marker panel, with gating and statistics $1,750 per sample, from 20 samples a run",
+      "Full panel with clusters and maps (UMAP) $2,500 per sample, from 20 samples a run",
+      "Ten basic immune cell markers (TBNK), full panel measured $1,000 per sample, from 20 samples a run",
+      "New mass cytometry panel built and tested from $15,000 per panel",
+      "Blood collection and preservation kit $100 per kit"
+    ],
+    "turnaround": "",
+    "quality_standards": [
+      "CLIA"
+    ],
+    "source_page": "https://teiko-labs.com/pricing",
+    "labweave_page": "https://labweave.co/labs/commercial/organoids-primary-cells#teiko",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "test-metals",
@@ -8676,6 +9600,33 @@
     "source_page": "https://www.testmetals.com/_files/ugd/89ac51_904c30ef81224923be693231ac1683a4.pdf?index=true",
     "labweave_page": "https://labweave.co/labs/commercial/materials-testing#test-metals",
     "last_verified": "2026-12-28"
+  },
+  {
+    "id": "bioinformatics-cro",
+    "lab": "The Bioinformatics CRO",
+    "website": "bioinformaticscro.com",
+    "location": "Orlando, FL, United States",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Bioinformatics and data analysis"
+    ],
+    "runs": [
+      "RNA-seq data analysis",
+      "Single-cell and spatial data analysis",
+      "Genome and exome variant analysis",
+      "GWAS",
+      "Tumor and normal mutation calling",
+      "ChIP-seq peak calling",
+      "Proteomics data analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.bioinformaticscro.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/bioinformatics#bioinformatics-cro",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "elshire-group",
@@ -9034,6 +9985,33 @@
     "last_verified": "2026-12-28"
   },
   {
+    "id": "ubigene",
+    "lab": "Ubigene",
+    "website": "ubigene.us",
+    "location": "Guangzhou, China",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Cell line engineering"
+    ],
+    "runs": [
+      "Knockout cell lines, ready-made and custom",
+      "Knock-in and point mutation cell lines",
+      "CRISPR gene editing of iPSCs",
+      "CRISPR libraries and screens"
+    ],
+    "published_prices": [
+      "Knockout cell line made to order, a cell pool or one clone $1,980 per cell line",
+      "Ready-made knockout cell line $1,490 per ready-made line"
+    ],
+    "turnaround": "As fast as 4 weeks for a knockout line made to order",
+    "quality_standards": [],
+    "source_page": "https://www.ubigene.us/product/KO-Cell-Line",
+    "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#ubigene",
+    "last_verified": "2026-12-30"
+  },
+  {
     "id": "ufluidix",
     "lab": "uFluidix",
     "website": "ufluidix.com",
@@ -9081,6 +10059,29 @@
     "source_page": "https://www.inverness.uhi.ac.uk/research/institute-for-biodiversity-and-freshwater-conservation/consultancy-services/",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#uhi-freshwater-conservation",
     "last_verified": "2026-12-28"
+  },
+  {
+    "id": "uk-biocentre",
+    "lab": "UK Biocentre",
+    "website": "ukbiocentre.com",
+    "location": "Milton Keynes, United Kingdom",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Human tissue and blood samples"
+    ],
+    "runs": [
+      "Sample storage at -80°C and in liquid nitrogen",
+      "Sample processing",
+      "Sample collection and shipping"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://www.ukbiocentre.com/",
+    "labweave_page": "https://labweave.co/labs/commercial/human-tissue-blood-samples#uk-biocentre",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "vector-biolabs",
@@ -9150,13 +10151,25 @@
       "Protein from bacteria, small test first from $600 per protein, in 1 to 2 weeks",
       "Protein from bacteria, plasmid with your gene from $139 per plasmid, in 5 to 10 days",
       "Protein from human cells, 0.1 to 0.5 milligram, purified from $1,800 per protein, in 3 to 4 weeks",
-      "Protein from insect cells, 0.1 to 0.5 milligram, purified from $2,400 per protein, in 7 to 8 weeks"
+      "Protein from insect cells, 0.1 to 0.5 milligram, purified from $2,400 per protein, in 7 to 8 weeks",
+      "AAV, not purified, 1 milliliter $649 per virus",
+      "AAV, not purified, 1 milliliter, strongest $1,099 per virus",
+      "AAV, ultra-purified, 500 microliters $1,999 per virus",
+      "AAV, ultra-purified, 5 milliliters from $9,899 per virus",
+      "AAV for animal studies, 1x10^13 copies from $4,699 per virus, in 10 to 20 days",
+      "AAV from insect cells, 1 milliliter $5,599 per virus, in 35 to 49 days",
+      "Lentivirus, 250 microliters $449 per virus",
+      "Lentivirus, 1 milliliter $649 per virus",
+      "Lentivirus, 1 milliliter, strongest $1,099 per virus",
+      "Lentivirus in 96-well plates $99 per well",
+      "Plasmid prep, mini, over 10 micrograms $39 per prep",
+      "Knockout cell line, piece of the gene cut out, one clone from $5,999 per cell line, in 6 to 12 weeks"
     ],
     "turnaround": "6 to 12 days for a virus that is not purified",
     "quality_standards": [],
     "source_page": "https://en.vectorbuilder.com/products-services/service/aav-packaging.html",
     "labweave_page": "https://labweave.co/labs/commercial/cell-line-engineering#vectorbuilder",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "veranova",
@@ -9285,12 +10298,16 @@
       "IHC, IF and RNAscope in situ hybridization",
       "Histopathology images and analysis"
     ],
-    "published_prices": [],
+    "published_prices": [
+      "Tissue processed and put into a block from $5.80 per sample",
+      "Slice cut from a block from $5.30 per slide",
+      "H&E stain from $4.60 per slide"
+    ],
     "turnaround": "4 to 7 days for IHC services",
     "quality_standards": [],
     "source_page": "https://vitrovivo.com/laser-capture-microdissection-services/",
     "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#vitrovivo-biotech",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "vivexia",
@@ -9367,6 +10384,30 @@
     "source_page": "https://vizgen.com/services/spatial-transcriptomics-analysis-services/",
     "labweave_page": "https://labweave.co/labs/commercial/histology-spatial#vizgen",
     "last_verified": "2026-12-28"
+  },
+  {
+    "id": "vugene",
+    "lab": "VUGENE",
+    "website": "vugene.com",
+    "location": "Vilnius, Lithuania",
+    "ownership": "",
+    "owner_country": "",
+    "owner_source": [],
+    "services": [
+      "Bioinformatics and data analysis"
+    ],
+    "runs": [
+      "Transcriptomics data analysis",
+      "Single-cell data analysis",
+      "Proteomics and metabolomics data analysis",
+      "Multi-omics data analysis"
+    ],
+    "published_prices": [],
+    "turnaround": "",
+    "quality_standards": [],
+    "source_page": "https://vugene.com",
+    "labweave_page": "https://labweave.co/labs/commercial/bioinformatics#vugene",
+    "last_verified": "2026-12-29"
   },
   {
     "id": "werkstoff-service",
@@ -9537,9 +10578,10 @@
       "Species lists for monitoring projects"
     ],
     "published_prices": [
-      "Water eDNA, basic analysis, one filter with its kit US$127 per sample",
-      "Water eDNA, comprehensive analysis, one filter with its kit US$195 per sample",
-      "Water eDNA, basic analysis, six filters with their kit US$762 per site of six"
+      "Water eDNA, basic analysis, one filter US$127 per sample",
+      "Water eDNA, comprehensive analysis, one filter US$195 per sample",
+      "Water eDNA, basic analysis, six filters US$762 per site of six",
+      "Water sampling kit, one filter US$13 per sample"
     ],
     "turnaround": "",
     "quality_standards": [
@@ -9547,7 +10589,7 @@
     ],
     "source_page": "https://wilderlab.co/about-wilderlab",
     "labweave_page": "https://labweave.co/labs/commercial/sequencing#wilderlab",
-    "last_verified": "2026-12-28"
+    "last_verified": "2026-12-29"
   },
   {
     "id": "x-ray-mineral-services",
