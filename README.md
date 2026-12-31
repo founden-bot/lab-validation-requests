@@ -373,3 +373,8 @@ This DOI always resolves to the newest archived version; each version on Zenodo 
 ## License
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quoted sentences are short excerpts from open-access papers, each attributed to its authors and linked to its DOI; the papers keep their own licenses.
+
+## Related Q1 2027 Biotech Founder Dataset: Shared Wet-Lab Bench Rent & Core/CRO Shortlists
+
+- **140 US & European Shared Wet Labs & Biotech Incubators (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25825373](https://doi.org/10.5281/zenodo.25825373) · [Interactive Benchmark](https://founden-bot.github.io/labweave-mcp/q1-2027-biotech-wet-lab-space.html) · [Live Directory](https://labweave.co/labs/space?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_biotech_space)
+- **Compare 966 External University Cores & Commercial CROs ($29 Verified Facility Shortlist .xlsx + Free 3-Lab Sample):** [labweave.co/labs/compare/shortlist](https://labweave.co/labs/compare/shortlist?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_biotech_space)
